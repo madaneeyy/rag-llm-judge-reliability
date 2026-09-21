@@ -1,0 +1,229 @@
+{
+  "assignment_sha256": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164",
+  "experiment_id": "EXP0_MEMERAG_0_4",
+  "query_index_sha256": "b78b53349ad05096e9769fdc8521ce92459c78a481251d863f2184508f56a9f2",
+  "validation": {
+    "errors": [],
+    "max_queries_per_context_group": 3,
+    "max_queries_per_exact_context_hash": 2,
+    "n_context_groups": 736,
+    "outer_summary": [
+      {
+        "inner": {
+          "0": {
+            "dev_queries": 113,
+            "dev_sentences": 205
+          },
+          "1": {
+            "dev_queries": 127,
+            "dev_sentences": 231
+          },
+          "2": {
+            "dev_queries": 121,
+            "dev_sentences": 224
+          },
+          "3": {
+            "dev_queries": 120,
+            "dev_sentences": 233
+          },
+          "4": {
+            "dev_queries": 119,
+            "dev_sentences": 185
+          }
+        },
+        "outer_fold": 0,
+        "test_by_language": {
+          "DE": 30,
+          "EN": 30,
+          "ES": 30,
+          "FR": 30,
+          "HI": 30
+        },
+        "test_queries": 150,
+        "test_sentences": 274,
+        "train_by_language": {
+          "DE": 120,
+          "EN": 120,
+          "ES": 120,
+          "FR": 120,
+          "HI": 120
+        },
+        "train_queries": 600,
+        "train_sentences": 1078
+      },
+      {
+        "inner": {
+          "0": {
+            "dev_queries": 116,
+            "dev_sentences": 221
+          },
+          "1": {
+            "dev_queries": 130,
+            "dev_sentences": 195
+          },
+          "2": {
+            "dev_queries": 117,
+            "dev_sentences": 218
+          },
+          "3": {
+            "dev_queries": 117,
+            "dev_sentences": 223
+          },
+          "4": {
+            "dev_queries": 120,
+            "dev_sentences": 218
+          }
+        },
+        "outer_fold": 1,
+        "test_by_language": {
+          "DE": 30,
+          "EN": 30,
+          "ES": 30,
+          "FR": 30,
+          "HI": 30
+        },
+        "test_queries": 150,
+        "test_sentences": 277,
+        "train_by_language": {
+          "DE": 120,
+          "EN": 120,
+          "ES": 120,
+          "FR": 120,
+          "HI": 120
+        },
+        "train_queries": 600,
+        "train_sentences": 1075
+      },
+      {
+        "inner": {
+          "0": {
+            "dev_queries": 115,
+            "dev_sentences": 210
+          },
+          "1": {
+            "dev_queries": 122,
+            "dev_sentences": 224
+          },
+          "2": {
+            "dev_queries": 120,
+            "dev_sentences": 205
+          },
+          "3": {
+            "dev_queries": 115,
+            "dev_sentences": 205
+          },
+          "4": {
+            "dev_queries": 128,
+            "dev_sentences": 237
+          }
+        },
+        "outer_fold": 2,
+        "test_by_language": {
+          "DE": 30,
+          "EN": 30,
+          "ES": 30,
+          "FR": 30,
+          "HI": 30
+        },
+        "test_queries": 150,
+        "test_sentences": 271,
+        "train_by_language": {
+          "DE": 120,
+          "EN": 120,
+          "ES": 120,
+          "FR": 120,
+          "HI": 120
+        },
+        "train_queries": 600,
+        "train_sentences": 1081
+      },
+      {
+        "inner": {
+          "0": {
+            "dev_queries": 112,
+            "dev_sentences": 196
+          },
+          "1": {
+            "dev_queries": 125,
+            "dev_sentences": 236
+          },
+          "2": {
+            "dev_queries": 122,
+            "dev_sentences": 223
+          },
+          "3": {
+            "dev_queries": 112,
+            "dev_sentences": 207
+          },
+          "4": {
+            "dev_queries": 129,
+            "dev_sentences": 229
+          }
+        },
+        "outer_fold": 3,
+        "test_by_language": {
+          "DE": 30,
+          "EN": 30,
+          "ES": 30,
+          "FR": 30,
+          "HI": 30
+        },
+        "test_queries": 150,
+        "test_sentences": 261,
+        "train_by_language": {
+          "DE": 120,
+          "EN": 120,
+          "ES": 120,
+          "FR": 120,
+          "HI": 120
+        },
+        "train_queries": 600,
+        "train_sentences": 1091
+      },
+      {
+        "inner": {
+          "0": {
+            "dev_queries": 120,
+            "dev_sentences": 216
+          },
+          "1": {
+            "dev_queries": 120,
+            "dev_sentences": 222
+          },
+          "2": {
+            "dev_queries": 120,
+            "dev_sentences": 218
+          },
+          "3": {
+            "dev_queries": 120,
+            "dev_sentences": 212
+          },
+          "4": {
+            "dev_queries": 120,
+            "dev_sentences": 215
+          }
+        },
+        "outer_fold": 4,
+        "test_by_language": {
+          "DE": 30,
+          "EN": 30,
+          "ES": 30,
+          "FR": 30,
+          "HI": 30
+        },
+        "test_queries": 150,
+        "test_sentences": 269,
+        "train_by_language": {
+          "DE": 120,
+          "EN": 120,
+          "ES": 120,
+          "FR": 120,
+          "HI": 120
+        },
+        "train_queries": 600,
+        "train_sentences": 1083
+      }
+    ],
+    "shared_exact_context_hash_count": 16
+  }
+}

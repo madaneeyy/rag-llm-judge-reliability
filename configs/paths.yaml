@@ -1,0 +1,37 @@
+# Project paths are relative to the fixed project root:
+# D:\rag-llm-judge-reliability
+
+project_root: "D:/rag-llm-judge-reliability"
+
+data:
+  raw_memerag: "data/raw/memerag"
+  raw_said: "data/raw/said"
+  processed: "data/processed"
+
+splits:
+  assignments: "splits/memerag_ext_nested_assignments.parquet"
+  manifest: "splits/memerag_ext_nested_manifest.json"
+
+outputs:
+  raw: "outputs/raw"
+  processed: "outputs/processed"
+  analysis: "outputs/analysis"
+
+experiments:
+  manifests: "experiments/manifests"
+  runs:
+    baseline: "experiments/runs/baseline"
+    fajc: "experiments/runs/fajc"
+    ape: "experiments/runs/ape"
+
+reports:
+  dataset_audit: "reports/dataset_audit"
+  baseline: "reports/baseline"
+  fajc: "reports/fajc"
+  ape: "reports/ape"
+  final: "reports/final"
+
+paper:
+  figures: "paper/figures"
+  tables: "paper/tables"
+  manuscript: "paper/manuscript"

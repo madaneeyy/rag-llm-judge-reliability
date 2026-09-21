@@ -1,0 +1,294 @@
+[
+  {
+    "language": "en",
+    "raw_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\en.jsonl",
+    "majority_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\en_majority.jsonl",
+    "raw_queries": 150,
+    "majority_queries": 150,
+    "sentences": 226,
+    "strict_majority": {
+      "factuality": 226,
+      "relevance": 226,
+      "fine_grained_factuality": 170
+    },
+    "unique_plurality": {
+      "fine_grained_factuality": 20
+    },
+    "top_ties": {
+      "fine_grained_factuality": 36
+    },
+    "supplied_matches_top": {
+      "factuality": 226,
+      "relevance": 226,
+      "fine_grained_factuality": 225
+    },
+    "supplied_not_top": {
+      "fine_grained_factuality": 1
+    },
+    "label_mismatches": [
+      {
+        "query_id": 2261,
+        "sentence_id": 2,
+        "field": "fine_grained_factuality",
+        "raw_values": [
+          "Logical conclusion",
+          "Wrong reasoning",
+          "Logical conclusion",
+          "Contradiction",
+          "Adds new information"
+        ],
+        "expected_unique_plurality": "Logical conclusion",
+        "supplied_value": "Wrong reasoning",
+        "top_count": 2
+      }
+    ],
+    "structural_mismatches": [],
+    "raw_label_length_errors": [],
+    "anomalies": [
+      {
+        "query_id": 2261,
+        "sentence_id": 2,
+        "field": "fine_grained_factuality",
+        "raw_values": [
+          "Logical conclusion",
+          "Wrong reasoning",
+          "Logical conclusion",
+          "Contradiction",
+          "Adds new information"
+        ],
+        "top_labels": [
+          "Logical conclusion"
+        ],
+        "top_count": 2,
+        "vote_structure": "unique_plurality",
+        "supplied_value": "Wrong reasoning"
+      }
+    ]
+  },
+  {
+    "language": "de",
+    "raw_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\de.jsonl",
+    "majority_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\de_majority.jsonl",
+    "raw_queries": 150,
+    "majority_queries": 150,
+    "sentences": 272,
+    "strict_majority": {
+      "factuality": 272,
+      "relevance": 267,
+      "fine_grained_factuality": 225
+    },
+    "unique_plurality": {
+      "fine_grained_factuality": 23
+    },
+    "top_ties": {
+      "relevance": 5,
+      "fine_grained_factuality": 24
+    },
+    "supplied_matches_top": {
+      "factuality": 272,
+      "relevance": 272,
+      "fine_grained_factuality": 270
+    },
+    "supplied_not_top": {
+      "fine_grained_factuality": 2
+    },
+    "label_mismatches": [
+      {
+        "query_id": "3140050#0",
+        "sentence_id": 1,
+        "field": "fine_grained_factuality",
+        "raw_values": [
+          "Logical conclusion",
+          "Adds new information",
+          "Logical conclusion",
+          "Nuance shift",
+          "Contradiction"
+        ],
+        "expected_unique_plurality": "Logical conclusion",
+        "supplied_value": "Adds new information",
+        "top_count": 2
+      },
+      {
+        "query_id": "9617132#0",
+        "sentence_id": 0,
+        "field": "fine_grained_factuality",
+        "raw_values": [
+          "Mis-referencing",
+          "Direct paraphrase",
+          "Contradiction",
+          "Adds new information",
+          "Direct paraphrase"
+        ],
+        "expected_unique_plurality": "Direct paraphrase",
+        "supplied_value": "Mis-referencing",
+        "top_count": 2
+      }
+    ],
+    "structural_mismatches": [],
+    "raw_label_length_errors": [],
+    "anomalies": [
+      {
+        "query_id": "3140050#0",
+        "sentence_id": 1,
+        "field": "fine_grained_factuality",
+        "raw_values": [
+          "Logical conclusion",
+          "Adds new information",
+          "Logical conclusion",
+          "Nuance shift",
+          "Contradiction"
+        ],
+        "top_labels": [
+          "Logical conclusion"
+        ],
+        "top_count": 2,
+        "vote_structure": "unique_plurality",
+        "supplied_value": "Adds new information"
+      },
+      {
+        "query_id": "9617132#0",
+        "sentence_id": 0,
+        "field": "fine_grained_factuality",
+        "raw_values": [
+          "Mis-referencing",
+          "Direct paraphrase",
+          "Contradiction",
+          "Adds new information",
+          "Direct paraphrase"
+        ],
+        "top_labels": [
+          "Direct paraphrase"
+        ],
+        "top_count": 2,
+        "vote_structure": "unique_plurality",
+        "supplied_value": "Mis-referencing"
+      }
+    ]
+  },
+  {
+    "language": "es",
+    "raw_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\es.jsonl",
+    "majority_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\es_majority.jsonl",
+    "raw_queries": 150,
+    "majority_queries": 150,
+    "sentences": 276,
+    "strict_majority": {
+      "factuality": 276,
+      "relevance": 276,
+      "fine_grained_factuality": 215
+    },
+    "unique_plurality": {
+      "fine_grained_factuality": 16
+    },
+    "top_ties": {
+      "fine_grained_factuality": 45
+    },
+    "supplied_matches_top": {
+      "factuality": 276,
+      "relevance": 276,
+      "fine_grained_factuality": 276
+    },
+    "supplied_not_top": {},
+    "label_mismatches": [],
+    "structural_mismatches": [],
+    "raw_label_length_errors": [],
+    "anomalies": []
+  },
+  {
+    "language": "fr",
+    "raw_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\fr.jsonl",
+    "majority_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\fr_majority.jsonl",
+    "raw_queries": 150,
+    "majority_queries": 150,
+    "sentences": 370,
+    "strict_majority": {
+      "factuality": 370,
+      "relevance": 369,
+      "fine_grained_factuality": 309
+    },
+    "unique_plurality": {
+      "fine_grained_factuality": 21
+    },
+    "top_ties": {
+      "fine_grained_factuality": 40,
+      "relevance": 1
+    },
+    "supplied_matches_top": {
+      "factuality": 370,
+      "relevance": 370,
+      "fine_grained_factuality": 369
+    },
+    "supplied_not_top": {
+      "fine_grained_factuality": 1
+    },
+    "label_mismatches": [
+      {
+        "query_id": "12387616#0",
+        "sentence_id": 5,
+        "field": "fine_grained_factuality",
+        "raw_values": [
+          "Other mistake",
+          "Other",
+          "Other",
+          "Adds new information",
+          "Wrong reasoning"
+        ],
+        "expected_unique_plurality": "Other",
+        "supplied_value": "Other mistake",
+        "top_count": 2
+      }
+    ],
+    "structural_mismatches": [],
+    "raw_label_length_errors": [],
+    "anomalies": [
+      {
+        "query_id": "12387616#0",
+        "sentence_id": 5,
+        "field": "fine_grained_factuality",
+        "raw_values": [
+          "Other mistake",
+          "Other",
+          "Other",
+          "Adds new information",
+          "Wrong reasoning"
+        ],
+        "top_labels": [
+          "Other"
+        ],
+        "top_count": 2,
+        "vote_structure": "unique_plurality",
+        "supplied_value": "Other mistake"
+      }
+    ]
+  },
+  {
+    "language": "hi",
+    "raw_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\hi.jsonl",
+    "majority_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\hi_majority.jsonl",
+    "raw_queries": 150,
+    "majority_queries": 150,
+    "sentences": 208,
+    "strict_majority": {
+      "factuality": 208,
+      "relevance": 205,
+      "fine_grained_factuality": 160
+    },
+    "unique_plurality": {
+      "fine_grained_factuality": 19
+    },
+    "top_ties": {
+      "fine_grained_factuality": 29,
+      "relevance": 3
+    },
+    "supplied_matches_top": {
+      "factuality": 208,
+      "relevance": 208,
+      "fine_grained_factuality": 208
+    },
+    "supplied_not_top": {},
+    "label_mismatches": [],
+    "structural_mismatches": [],
+    "raw_label_length_errors": [],
+    "anomalies": []
+  }
+]

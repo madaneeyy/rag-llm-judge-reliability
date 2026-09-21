@@ -1,0 +1,34 @@
+{
+  "expected_api_cost_usd": 0.0,
+  "experiment_id": "EXP1_1B_BASELINE_SMOKE_AUDIT",
+  "failed_records": 0,
+  "jsonl": "D:\\rag-llm-judge-reliability\\experiments\\runs\\baseline\\smoke\\smoke_20260921T073300Z.jsonl",
+  "judge_counts": {
+    "gemini_3_5_flash_lite": 5,
+    "groq_gpt_oss_120b": 5
+  },
+  "languages_by_judge": {
+    "gemini_3_5_flash_lite": [
+      "DE",
+      "EN",
+      "ES",
+      "FR",
+      "HI"
+    ],
+    "groq_gpt_oss_120b": [
+      "DE",
+      "EN",
+      "ES",
+      "FR",
+      "HI"
+    ]
+  },
+  "manifest": "D:\\rag-llm-judge-reliability\\experiments\\runs\\baseline\\smoke\\smoke_20260921T073300Z_manifest.json",
+  "metadata_warnings": [
+    "Legacy Gemini judge_id `gemini_3_8_flash` was present, but the recorded model is correctly `gemini-3.5-flash-lite`. This is a metadata-label issue, not a model-identity mismatch.",
+    "The smoke JSONL does not retain the exact transmitted prompt/input, so non-leakage of gold labels cannot be independently proven from the smoke artifact alone. The smoke runner source must enforce that property for the future full-run audit."
+  ],
+  "scientific_accuracy_computed": false,
+  "status": "PASS",
+  "successful_records": 10
+}

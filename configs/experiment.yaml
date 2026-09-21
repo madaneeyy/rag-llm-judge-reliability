@@ -1,0 +1,83 @@
+experiment:
+  name: LLM-Judge Reliability for RAG
+  protocol_version: v4.1-zero-cost-live
+  random_seed: 42
+  data:
+    dataset: MEMERAG-EXT
+    canonical_path: data/processed/memerag_ext_canonical.parquet
+    split_path: splits/memerag_ext_nested_assignments.parquet
+    split_manifest_path: splits/memerag_ext_nested_manifest.json
+  judge_protocol:
+    api_output: json_schema
+    temperature: null
+    tools_enabled: false
+    web_search_enabled: false
+    external_retrieval_enabled: false
+    preserve_raw_response: true
+    record_usage: true
+    record_latency: true
+    retry:
+      max_attempts: 3
+      exponential_backoff_seconds: 2
+      max_backoff_seconds: 30
+    timeout_seconds: 120
+  primary_live_judges:
+  - judge_id: local_qwen3_8b
+    access_class: local_open_weight_small
+    provider: local
+    model: qwen3:8b
+    enabled: true
+    api_cost_expected_usd: 0.0
+  - judge_id: groq_gpt_oss_120b
+    access_class: hosted_open_weight_large
+    provider: groq
+    model: openai/gpt-oss-120b
+    enabled: true
+    api_cost_expected_usd: 0.0
+    quota_source: Groq Free tier; verify active account limits before batch runs
+  - judge_id: gemini_3_5_flash_lite
+    access_class: closed_api_free_tier
+    provider: google_gemini
+    model: gemini-3.5-flash-lite
+    enabled: true
+    api_cost_expected_usd: 0.0
+    quota_source: Google Gemini API Free tier; verify active project limits before
+      batch runs
+    replacement_note: Replaces gemini-3.8-flash after repeated provider 503 availability
+      failures; 3.5 Flash-Lite passed the one-call Interactions API compatibility
+      probe.
+  secondary_live_replication:
+  - judge_id: local_llama_3_1_8b
+    access_class: local_open_weight_small_replication
+    provider: local
+    model: llama3.1:8b
+    enabled: false
+    api_cost_expected_usd: 0.0
+  external_reused_reference:
+    enabled: true
+    source_file: data/raw/said/metric_scores_compact.json
+    note: Reused precomputed SAID judge outputs are secondary external reference data
+      only. They are not pooled with primary live-call results because prompt, pipeline,
+      decoding, and coverage may differ.
+  methods:
+    baseline: true
+    fajc: true
+    ape: true
+  evaluation:
+    outer_folds: 5
+    inner_folds: 5
+    outer_test_locked: true
+    gold_label_used_for_method_development: false
+    primary_memerag_label: gold_factuality
+    primary_memerag_failure_strata:
+    - Adds new information
+    - Contradiction
+    rare_failure_strata_status: exploratory_only
+  infrastructure_decisions:
+    gemini_model_change:
+      previous: gemini-3.8-flash
+      current: gemini-3.5-flash-lite
+      reason: gemini-3.8-flash repeatedly returned HTTP 503 during the pre-experiment
+        compatibility probe; gemini-2.5-flash-lite returned 404 for new users. gemini-3.5-flash-lite
+        passed the compatibility probe.
+      before_scientific_run: true

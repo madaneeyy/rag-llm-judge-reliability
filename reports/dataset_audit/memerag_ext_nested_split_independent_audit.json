@@ -1,0 +1,648 @@
+{
+  "assignment_sha256": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164",
+  "context_group_size_distribution": {
+    "1": 724,
+    "2": 10,
+    "3": 2
+  },
+  "experiment_id": "EXP0_MEMERAG_0_4B",
+  "forbidden_gold_columns_present": [],
+  "inner_folds": {
+    "0": {
+      "0": {
+        "dev_by_language": {
+          "DE": 20,
+          "EN": 24,
+          "ES": 23,
+          "FR": 23,
+          "HI": 23
+        },
+        "dev_queries": 113,
+        "dev_sentences": 205
+      },
+      "1": {
+        "dev_by_language": {
+          "DE": 35,
+          "EN": 21,
+          "ES": 22,
+          "FR": 24,
+          "HI": 25
+        },
+        "dev_queries": 127,
+        "dev_sentences": 231
+      },
+      "2": {
+        "dev_by_language": {
+          "DE": 23,
+          "EN": 24,
+          "ES": 29,
+          "FR": 21,
+          "HI": 24
+        },
+        "dev_queries": 121,
+        "dev_sentences": 224
+      },
+      "3": {
+        "dev_by_language": {
+          "DE": 21,
+          "EN": 23,
+          "ES": 24,
+          "FR": 26,
+          "HI": 26
+        },
+        "dev_queries": 120,
+        "dev_sentences": 233
+      },
+      "4": {
+        "dev_by_language": {
+          "DE": 21,
+          "EN": 28,
+          "ES": 22,
+          "FR": 26,
+          "HI": 22
+        },
+        "dev_queries": 119,
+        "dev_sentences": 185
+      }
+    },
+    "1": {
+      "0": {
+        "dev_by_language": {
+          "DE": 23,
+          "EN": 18,
+          "ES": 25,
+          "FR": 26,
+          "HI": 24
+        },
+        "dev_queries": 116,
+        "dev_sentences": 221
+      },
+      "1": {
+        "dev_by_language": {
+          "DE": 30,
+          "EN": 27,
+          "ES": 23,
+          "FR": 26,
+          "HI": 24
+        },
+        "dev_queries": 130,
+        "dev_sentences": 195
+      },
+      "2": {
+        "dev_by_language": {
+          "DE": 23,
+          "EN": 26,
+          "ES": 21,
+          "FR": 24,
+          "HI": 23
+        },
+        "dev_queries": 117,
+        "dev_sentences": 218
+      },
+      "3": {
+        "dev_by_language": {
+          "DE": 24,
+          "EN": 24,
+          "ES": 22,
+          "FR": 21,
+          "HI": 26
+        },
+        "dev_queries": 117,
+        "dev_sentences": 223
+      },
+      "4": {
+        "dev_by_language": {
+          "DE": 20,
+          "EN": 25,
+          "ES": 29,
+          "FR": 23,
+          "HI": 23
+        },
+        "dev_queries": 120,
+        "dev_sentences": 218
+      }
+    },
+    "2": {
+      "0": {
+        "dev_by_language": {
+          "DE": 24,
+          "EN": 26,
+          "ES": 24,
+          "FR": 21,
+          "HI": 20
+        },
+        "dev_queries": 115,
+        "dev_sentences": 210
+      },
+      "1": {
+        "dev_by_language": {
+          "DE": 30,
+          "EN": 26,
+          "ES": 23,
+          "FR": 19,
+          "HI": 24
+        },
+        "dev_queries": 122,
+        "dev_sentences": 224
+      },
+      "2": {
+        "dev_by_language": {
+          "DE": 24,
+          "EN": 21,
+          "ES": 24,
+          "FR": 28,
+          "HI": 23
+        },
+        "dev_queries": 120,
+        "dev_sentences": 205
+      },
+      "3": {
+        "dev_by_language": {
+          "DE": 20,
+          "EN": 23,
+          "ES": 22,
+          "FR": 23,
+          "HI": 27
+        },
+        "dev_queries": 115,
+        "dev_sentences": 205
+      },
+      "4": {
+        "dev_by_language": {
+          "DE": 22,
+          "EN": 24,
+          "ES": 27,
+          "FR": 29,
+          "HI": 26
+        },
+        "dev_queries": 128,
+        "dev_sentences": 237
+      }
+    },
+    "3": {
+      "0": {
+        "dev_by_language": {
+          "DE": 21,
+          "EN": 24,
+          "ES": 20,
+          "FR": 22,
+          "HI": 25
+        },
+        "dev_queries": 112,
+        "dev_sentences": 196
+      },
+      "1": {
+        "dev_by_language": {
+          "DE": 29,
+          "EN": 26,
+          "ES": 20,
+          "FR": 23,
+          "HI": 27
+        },
+        "dev_queries": 125,
+        "dev_sentences": 236
+      },
+      "2": {
+        "dev_by_language": {
+          "DE": 22,
+          "EN": 25,
+          "ES": 26,
+          "FR": 27,
+          "HI": 22
+        },
+        "dev_queries": 122,
+        "dev_sentences": 223
+      },
+      "3": {
+        "dev_by_language": {
+          "DE": 23,
+          "EN": 22,
+          "ES": 24,
+          "FR": 22,
+          "HI": 21
+        },
+        "dev_queries": 112,
+        "dev_sentences": 207
+      },
+      "4": {
+        "dev_by_language": {
+          "DE": 25,
+          "EN": 23,
+          "ES": 30,
+          "FR": 26,
+          "HI": 25
+        },
+        "dev_queries": 129,
+        "dev_sentences": 229
+      }
+    },
+    "4": {
+      "0": {
+        "dev_by_language": {
+          "DE": 24,
+          "EN": 24,
+          "ES": 24,
+          "FR": 24,
+          "HI": 24
+        },
+        "dev_queries": 120,
+        "dev_sentences": 216
+      },
+      "1": {
+        "dev_by_language": {
+          "DE": 24,
+          "EN": 24,
+          "ES": 24,
+          "FR": 24,
+          "HI": 24
+        },
+        "dev_queries": 120,
+        "dev_sentences": 222
+      },
+      "2": {
+        "dev_by_language": {
+          "DE": 24,
+          "EN": 24,
+          "ES": 24,
+          "FR": 24,
+          "HI": 24
+        },
+        "dev_queries": 120,
+        "dev_sentences": 218
+      },
+      "3": {
+        "dev_by_language": {
+          "DE": 24,
+          "EN": 24,
+          "ES": 24,
+          "FR": 24,
+          "HI": 24
+        },
+        "dev_queries": 120,
+        "dev_sentences": 212
+      },
+      "4": {
+        "dev_by_language": {
+          "DE": 24,
+          "EN": 24,
+          "ES": 24,
+          "FR": 24,
+          "HI": 24
+        },
+        "dev_queries": 120,
+        "dev_sentences": 215
+      }
+    }
+  },
+  "largest_context_groups": [
+    {
+      "context_group_id": 605,
+      "languages": [
+        "HI"
+      ],
+      "outer_fold": 0,
+      "queries": 3,
+      "query_keys": [
+        "HI::1181233#0",
+        "HI::789214#0",
+        "HI::811871#0"
+      ]
+    },
+    {
+      "context_group_id": 716,
+      "languages": [
+        "HI"
+      ],
+      "outer_fold": 1,
+      "queries": 3,
+      "query_keys": [
+        "HI::71502#0",
+        "HI::791181#0",
+        "HI::9978#0"
+      ]
+    },
+    {
+      "context_group_id": 56,
+      "languages": [
+        "DE"
+      ],
+      "outer_fold": 1,
+      "queries": 2,
+      "query_keys": [
+        "DE::280416#0",
+        "DE::7137275#0"
+      ]
+    },
+    {
+      "context_group_id": 235,
+      "languages": [
+        "EN"
+      ],
+      "outer_fold": 0,
+      "queries": 2,
+      "query_keys": [
+        "EN::3437",
+        "EN::3889"
+      ]
+    },
+    {
+      "context_group_id": 261,
+      "languages": [
+        "EN"
+      ],
+      "outer_fold": 3,
+      "queries": 2,
+      "query_keys": [
+        "EN::436",
+        "EN::533"
+      ]
+    },
+    {
+      "context_group_id": 206,
+      "languages": [
+        "EN"
+      ],
+      "outer_fold": 4,
+      "queries": 2,
+      "query_keys": [
+        "EN::285",
+        "EN::943"
+      ]
+    },
+    {
+      "context_group_id": 39,
+      "languages": [
+        "DE"
+      ],
+      "outer_fold": 2,
+      "queries": 2,
+      "query_keys": [
+        "DE::165072#0",
+        "DE::8232704#0"
+      ]
+    },
+    {
+      "context_group_id": 534,
+      "languages": [
+        "FR"
+      ],
+      "outer_fold": 3,
+      "queries": 2,
+      "query_keys": [
+        "FR::353078#0",
+        "FR::7845461#0"
+      ]
+    },
+    {
+      "context_group_id": 642,
+      "languages": [
+        "HI"
+      ],
+      "outer_fold": 3,
+      "queries": 2,
+      "query_keys": [
+        "HI::229285#0",
+        "HI::231294#0"
+      ]
+    },
+    {
+      "context_group_id": 684,
+      "languages": [
+        "HI"
+      ],
+      "outer_fold": 4,
+      "queries": 2,
+      "query_keys": [
+        "HI::47669#0",
+        "HI::7065#0"
+      ]
+    },
+    {
+      "context_group_id": 686,
+      "languages": [
+        "HI"
+      ],
+      "outer_fold": 2,
+      "queries": 2,
+      "query_keys": [
+        "HI::494772#0",
+        "HI::51793#0"
+      ]
+    },
+    {
+      "context_group_id": 709,
+      "languages": [
+        "HI"
+      ],
+      "outer_fold": 4,
+      "queries": 2,
+      "query_keys": [
+        "HI::655796#0",
+        "HI::71704#0"
+      ]
+    },
+    {
+      "context_group_id": 7,
+      "languages": [
+        "DE"
+      ],
+      "outer_fold": 0,
+      "queries": 1,
+      "query_keys": [
+        "DE::10833479#0"
+      ]
+    },
+    {
+      "context_group_id": 8,
+      "languages": [
+        "DE"
+      ],
+      "outer_fold": 2,
+      "queries": 1,
+      "query_keys": [
+        "DE::10839578#0"
+      ]
+    },
+    {
+      "context_group_id": 9,
+      "languages": [
+        "DE"
+      ],
+      "outer_fold": 3,
+      "queries": 1,
+      "query_keys": [
+        "DE::10997554#0"
+      ]
+    },
+    {
+      "context_group_id": 10,
+      "languages": [
+        "DE"
+      ],
+      "outer_fold": 3,
+      "queries": 1,
+      "query_keys": [
+        "DE::11007591#0"
+      ]
+    },
+    {
+      "context_group_id": 11,
+      "languages": [
+        "DE"
+      ],
+      "outer_fold": 2,
+      "queries": 1,
+      "query_keys": [
+        "DE::111019#0"
+      ]
+    },
+    {
+      "context_group_id": 12,
+      "languages": [
+        "DE"
+      ],
+      "outer_fold": 4,
+      "queries": 1,
+      "query_keys": [
+        "DE::1123175#0"
+      ]
+    },
+    {
+      "context_group_id": 13,
+      "languages": [
+        "DE"
+      ],
+      "outer_fold": 3,
+      "queries": 1,
+      "query_keys": [
+        "DE::11262972#0"
+      ]
+    },
+    {
+      "context_group_id": 14,
+      "languages": [
+        "DE"
+      ],
+      "outer_fold": 2,
+      "queries": 1,
+      "query_keys": [
+        "DE::11310397#0"
+      ]
+    }
+  ],
+  "n_context_groups": 736,
+  "n_queries": 750,
+  "notes": [
+    "This is an independent audit; no fold assignments were changed.",
+    "True document/source isolation remains unprovable because MEMERAG-EXT lacks source IDs."
+  ],
+  "outer_folds": [
+    {
+      "outer_fold": 0,
+      "test_by_language": {
+        "DE": 30,
+        "EN": 30,
+        "ES": 30,
+        "FR": 30,
+        "HI": 30
+      },
+      "test_queries": 150,
+      "test_sentences": 274,
+      "train_by_language": {
+        "DE": 120,
+        "EN": 120,
+        "ES": 120,
+        "FR": 120,
+        "HI": 120
+      },
+      "train_queries": 600,
+      "train_sentences": 1078
+    },
+    {
+      "outer_fold": 1,
+      "test_by_language": {
+        "DE": 30,
+        "EN": 30,
+        "ES": 30,
+        "FR": 30,
+        "HI": 30
+      },
+      "test_queries": 150,
+      "test_sentences": 277,
+      "train_by_language": {
+        "DE": 120,
+        "EN": 120,
+        "ES": 120,
+        "FR": 120,
+        "HI": 120
+      },
+      "train_queries": 600,
+      "train_sentences": 1075
+    },
+    {
+      "outer_fold": 2,
+      "test_by_language": {
+        "DE": 30,
+        "EN": 30,
+        "ES": 30,
+        "FR": 30,
+        "HI": 30
+      },
+      "test_queries": 150,
+      "test_sentences": 271,
+      "train_by_language": {
+        "DE": 120,
+        "EN": 120,
+        "ES": 120,
+        "FR": 120,
+        "HI": 120
+      },
+      "train_queries": 600,
+      "train_sentences": 1081
+    },
+    {
+      "outer_fold": 3,
+      "test_by_language": {
+        "DE": 30,
+        "EN": 30,
+        "ES": 30,
+        "FR": 30,
+        "HI": 30
+      },
+      "test_queries": 150,
+      "test_sentences": 261,
+      "train_by_language": {
+        "DE": 120,
+        "EN": 120,
+        "ES": 120,
+        "FR": 120,
+        "HI": 120
+      },
+      "train_queries": 600,
+      "train_sentences": 1091
+    },
+    {
+      "outer_fold": 4,
+      "test_by_language": {
+        "DE": 30,
+        "EN": 30,
+        "ES": 30,
+        "FR": 30,
+        "HI": 30
+      },
+      "test_queries": 150,
+      "test_sentences": 269,
+      "train_by_language": {
+        "DE": 120,
+        "EN": 120,
+        "ES": 120,
+        "FR": 120,
+        "HI": 120
+      },
+      "train_queries": 600,
+      "train_sentences": 1083
+    }
+  ],
+  "query_index_sha256": "b78b53349ad05096e9769fdc8521ce92459c78a481251d863f2184508f56a9f2",
+  "status": "PASS"
+}
