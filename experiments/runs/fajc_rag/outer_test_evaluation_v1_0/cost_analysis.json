@@ -1,0 +1,486 @@
+{
+  "per_judge": {
+    "local_qwen3_8b": {
+      "vanilla_baseline_all_rows": {
+        "successful_requests": 1352,
+        "attempts_used_total": 1352,
+        "latency_seconds_total": 4237.236966368005,
+        "latency_seconds_mean": 3.1340510106272226,
+        "latency_seconds_median": 2.760709209500419,
+        "latency_records": 1352,
+        "input_tokens": {
+          "total": 2256858.0,
+          "records_with_field": 1352,
+          "records": 1352
+        },
+        "output_tokens": {
+          "total": 81399.0,
+          "records_with_field": 1352,
+          "records": 1352
+        },
+        "total_tokens": {
+          "total": 2338257.0,
+          "records_with_field": 1352,
+          "records": 1352
+        },
+        "recorded_expected_api_cost_usd": 0.0
+      },
+      "baseline_on_routed_rows": {
+        "successful_requests": 587,
+        "attempts_used_total": 587,
+        "latency_seconds_total": 1885.0892126790104,
+        "latency_seconds_mean": 3.211395592298144,
+        "latency_seconds_median": 2.828247689001728,
+        "latency_records": 587,
+        "input_tokens": {
+          "total": 995879.0,
+          "records_with_field": 587,
+          "records": 587
+        },
+        "output_tokens": {
+          "total": 35604.0,
+          "records_with_field": 587,
+          "records": 587
+        },
+        "total_tokens": {
+          "total": 1031483.0,
+          "records_with_field": 587,
+          "records": 587
+        },
+        "recorded_expected_api_cost_usd": 0.0
+      },
+      "baseline_on_none_rows": {
+        "successful_requests": 765,
+        "attempts_used_total": 765,
+        "latency_seconds_total": 2352.1477536889943,
+        "latency_seconds_mean": 3.0747029459986854,
+        "latency_seconds_median": 2.7238035009995656,
+        "latency_records": 765,
+        "input_tokens": {
+          "total": 1260979.0,
+          "records_with_field": 765,
+          "records": 765
+        },
+        "output_tokens": {
+          "total": 45795.0,
+          "records_with_field": 765,
+          "records": 765
+        },
+        "total_tokens": {
+          "total": 1306774.0,
+          "records_with_field": 765,
+          "records": 765
+        },
+        "recorded_expected_api_cost_usd": 0.0
+      },
+      "specialists_routed_rows": {
+        "successful_requests": 587,
+        "attempts_used_total": 611,
+        "latency_seconds_total": 50708.93779989993,
+        "latency_seconds_mean": 86.38660613270858,
+        "latency_seconds_median": 63.288431500001025,
+        "latency_records": 587,
+        "input_tokens": {
+          "total": null,
+          "records_with_field": 0,
+          "records": 587
+        },
+        "output_tokens": {
+          "total": null,
+          "records_with_field": 0,
+          "records": 587
+        },
+        "total_tokens": {
+          "total": null,
+          "records_with_field": 0,
+          "records": 587
+        },
+        "recorded_expected_api_cost_usd": null
+      },
+      "specialist_ani": {
+        "successful_requests": 411,
+        "attempts_used_total": 426,
+        "latency_seconds_total": 26249.77993449995,
+        "latency_seconds_mean": 63.868077699513265,
+        "latency_seconds_median": 60.726427999994485,
+        "latency_records": 411,
+        "input_tokens": {
+          "total": null,
+          "records_with_field": 0,
+          "records": 411
+        },
+        "output_tokens": {
+          "total": null,
+          "records_with_field": 0,
+          "records": 411
+        },
+        "total_tokens": {
+          "total": null,
+          "records_with_field": 0,
+          "records": 411
+        },
+        "recorded_expected_api_cost_usd": null
+      },
+      "specialist_con": {
+        "successful_requests": 176,
+        "attempts_used_total": 185,
+        "latency_seconds_total": 24459.15786539998,
+        "latency_seconds_mean": 138.9724878715908,
+        "latency_seconds_median": 64.85836075000043,
+        "latency_records": 176,
+        "input_tokens": {
+          "total": null,
+          "records_with_field": 0,
+          "records": 176
+        },
+        "output_tokens": {
+          "total": null,
+          "records_with_field": 0,
+          "records": 176
+        },
+        "total_tokens": {
+          "total": null,
+          "records_with_field": 0,
+          "records": 176
+        },
+        "recorded_expected_api_cost_usd": null
+      },
+      "request_failure_records": {
+        "baseline": 0,
+        "baseline_run_events": 0,
+        "specialist_ani": 1,
+        "specialist_con": 0
+      },
+      "llm_calls": {
+        "vanilla": 1352,
+        "fajc_as_executed_in_study": 1939,
+        "fajc_as_deployed_under_REPLACE_V1": 1352,
+        "additional_calls_as_executed": 587,
+        "additional_call_ratio_as_executed": 0.4341715976331361
+      }
+    },
+    "gemini_3_5_flash_lite": {
+      "vanilla_baseline_all_rows": {
+        "successful_requests": 1352,
+        "attempts_used_total": 1357,
+        "latency_seconds_total": 11181.95131499969,
+        "latency_seconds_mean": 8.270674049555984,
+        "latency_seconds_median": 3.205567000004521,
+        "latency_records": 1352,
+        "input_tokens": {
+          "total": null,
+          "records_with_field": 0,
+          "records": 1352
+        },
+        "output_tokens": {
+          "total": null,
+          "records_with_field": 0,
+          "records": 1352
+        },
+        "total_tokens": {
+          "total": 2089447.0,
+          "records_with_field": 1352,
+          "records": 1352
+        },
+        "recorded_expected_api_cost_usd": 0.0
+      },
+      "baseline_on_routed_rows": {
+        "successful_requests": 587,
+        "attempts_used_total": 589,
+        "latency_seconds_total": 4731.973372899728,
+        "latency_seconds_mean": 8.061283429130713,
+        "latency_seconds_median": 3.3293012999929488,
+        "latency_records": 587,
+        "input_tokens": {
+          "total": null,
+          "records_with_field": 0,
+          "records": 587
+        },
+        "output_tokens": {
+          "total": null,
+          "records_with_field": 0,
+          "records": 587
+        },
+        "total_tokens": {
+          "total": 929137.0,
+          "records_with_field": 587,
+          "records": 587
+        },
+        "recorded_expected_api_cost_usd": 0.0
+      },
+      "baseline_on_none_rows": {
+        "successful_requests": 765,
+        "attempts_used_total": 768,
+        "latency_seconds_total": 6449.97794209996,
+        "latency_seconds_mean": 8.431343715163347,
+        "latency_seconds_median": 3.082684900000004,
+        "latency_records": 765,
+        "input_tokens": {
+          "total": null,
+          "records_with_field": 0,
+          "records": 765
+        },
+        "output_tokens": {
+          "total": null,
+          "records_with_field": 0,
+          "records": 765
+        },
+        "total_tokens": {
+          "total": 1160310.0,
+          "records_with_field": 765,
+          "records": 765
+        },
+        "recorded_expected_api_cost_usd": 0.0
+      },
+      "specialists_routed_rows": {
+        "successful_requests": 587,
+        "attempts_used_total": 594,
+        "latency_seconds_total": 2283.5939346001323,
+        "latency_seconds_mean": 3.8902792752983517,
+        "latency_seconds_median": 3.114847499999996,
+        "latency_records": 587,
+        "input_tokens": {
+          "total": 861332.0,
+          "records_with_field": 587,
+          "records": 587
+        },
+        "output_tokens": {
+          "total": 33626.0,
+          "records_with_field": 587,
+          "records": 587
+        },
+        "total_tokens": {
+          "total": 1068836.0,
+          "records_with_field": 587,
+          "records": 587
+        },
+        "recorded_expected_api_cost_usd": null
+      },
+      "specialist_ani": {
+        "successful_requests": 411,
+        "attempts_used_total": 417,
+        "latency_seconds_total": 1362.1055890999921,
+        "latency_seconds_mean": 3.3141255209245553,
+        "latency_seconds_median": 3.0030665999997836,
+        "latency_records": 411,
+        "input_tokens": {
+          "total": 651757.0,
+          "records_with_field": 411,
+          "records": 411
+        },
+        "output_tokens": {
+          "total": 22991.0,
+          "records_with_field": 411,
+          "records": 411
+        },
+        "total_tokens": {
+          "total": 823355.0,
+          "records_with_field": 411,
+          "records": 411
+        },
+        "recorded_expected_api_cost_usd": null
+      },
+      "specialist_con": {
+        "successful_requests": 176,
+        "attempts_used_total": 177,
+        "latency_seconds_total": 921.48834550014,
+        "latency_seconds_mean": 5.23572923579625,
+        "latency_seconds_median": 4.524397699999099,
+        "latency_records": 176,
+        "input_tokens": {
+          "total": 209575.0,
+          "records_with_field": 176,
+          "records": 176
+        },
+        "output_tokens": {
+          "total": 10635.0,
+          "records_with_field": 176,
+          "records": 176
+        },
+        "total_tokens": {
+          "total": 245481.0,
+          "records_with_field": 176,
+          "records": 176
+        },
+        "recorded_expected_api_cost_usd": null
+      },
+      "request_failure_records": {
+        "baseline": 46,
+        "baseline_run_events": 3,
+        "specialist_ani": 1,
+        "specialist_con": 1
+      },
+      "llm_calls": {
+        "vanilla": 1352,
+        "fajc_as_executed_in_study": 1939,
+        "fajc_as_deployed_under_REPLACE_V1": 1352,
+        "additional_calls_as_executed": 587,
+        "additional_call_ratio_as_executed": 0.4341715976331361
+      }
+    },
+    "groq_gpt_oss_120b": {
+      "vanilla_baseline_all_rows": {
+        "successful_requests": 1352,
+        "attempts_used_total": 1362,
+        "latency_seconds_total": 13312.671220399685,
+        "latency_seconds_mean": 9.846650310946513,
+        "latency_seconds_median": 10.47221529998933,
+        "latency_records": 1352,
+        "input_tokens": {
+          "total": 1831135.0,
+          "records_with_field": 1352,
+          "records": 1352
+        },
+        "output_tokens": {
+          "total": 469206.0,
+          "records_with_field": 1352,
+          "records": 1352
+        },
+        "total_tokens": {
+          "total": 2300341.0,
+          "records_with_field": 1352,
+          "records": 1352
+        },
+        "recorded_expected_api_cost_usd": 0.0
+      },
+      "baseline_on_routed_rows": {
+        "successful_requests": 587,
+        "attempts_used_total": 594,
+        "latency_seconds_total": 5808.685968699698,
+        "latency_seconds_mean": 9.89554679505911,
+        "latency_seconds_median": 10.40778819998377,
+        "latency_records": 587,
+        "input_tokens": {
+          "total": 804935.0,
+          "records_with_field": 587,
+          "records": 587
+        },
+        "output_tokens": {
+          "total": 218851.0,
+          "records_with_field": 587,
+          "records": 587
+        },
+        "total_tokens": {
+          "total": 1023786.0,
+          "records_with_field": 587,
+          "records": 587
+        },
+        "recorded_expected_api_cost_usd": 0.0
+      },
+      "baseline_on_none_rows": {
+        "successful_requests": 765,
+        "attempts_used_total": 768,
+        "latency_seconds_total": 7503.985251699987,
+        "latency_seconds_mean": 9.809131047973839,
+        "latency_seconds_median": 10.505300399999896,
+        "latency_records": 765,
+        "input_tokens": {
+          "total": 1026200.0,
+          "records_with_field": 765,
+          "records": 765
+        },
+        "output_tokens": {
+          "total": 250355.0,
+          "records_with_field": 765,
+          "records": 765
+        },
+        "total_tokens": {
+          "total": 1276555.0,
+          "records_with_field": 765,
+          "records": 765
+        },
+        "recorded_expected_api_cost_usd": 0.0
+      },
+      "specialists_routed_rows": {
+        "successful_requests": 587,
+        "attempts_used_total": 588,
+        "latency_seconds_total": 3828.8893725003586,
+        "latency_seconds_mean": 6.522809833901803,
+        "latency_seconds_median": 3.1896512000093935,
+        "latency_records": 587,
+        "input_tokens": {
+          "total": 945552.0,
+          "records_with_field": 587,
+          "records": 587
+        },
+        "output_tokens": {
+          "total": 225453.0,
+          "records_with_field": 587,
+          "records": 587
+        },
+        "total_tokens": {
+          "total": 1171005.0,
+          "records_with_field": 587,
+          "records": 587
+        },
+        "recorded_expected_api_cost_usd": null
+      },
+      "specialist_ani": {
+        "successful_requests": 411,
+        "attempts_used_total": 412,
+        "latency_seconds_total": 2860.5234559003443,
+        "latency_seconds_mean": 6.95991108491568,
+        "latency_seconds_median": 4.822200499999781,
+        "latency_records": 411,
+        "input_tokens": {
+          "total": 708612.0,
+          "records_with_field": 411,
+          "records": 411
+        },
+        "output_tokens": {
+          "total": 165235.0,
+          "records_with_field": 411,
+          "records": 411
+        },
+        "total_tokens": {
+          "total": 873847.0,
+          "records_with_field": 411,
+          "records": 411
+        },
+        "recorded_expected_api_cost_usd": null
+      },
+      "specialist_con": {
+        "successful_requests": 176,
+        "attempts_used_total": 176,
+        "latency_seconds_total": 968.3659166000143,
+        "latency_seconds_mean": 5.50207907159099,
+        "latency_seconds_median": 2.156251099993824,
+        "latency_records": 176,
+        "input_tokens": {
+          "total": 236940.0,
+          "records_with_field": 176,
+          "records": 176
+        },
+        "output_tokens": {
+          "total": 60218.0,
+          "records_with_field": 176,
+          "records": 176
+        },
+        "total_tokens": {
+          "total": 297158.0,
+          "records_with_field": 176,
+          "records": 176
+        },
+        "recorded_expected_api_cost_usd": null
+      },
+      "request_failure_records": {
+        "baseline": 164,
+        "baseline_run_events": 28,
+        "specialist_ani": 4,
+        "specialist_con": 3
+      },
+      "llm_calls": {
+        "vanilla": 1352,
+        "fajc_as_executed_in_study": 1939,
+        "fajc_as_deployed_under_REPLACE_V1": 1352,
+        "additional_calls_as_executed": 587,
+        "additional_call_ratio_as_executed": 0.4341715976331361
+      }
+    }
+  },
+  "nli_router_runtime": {
+    "elapsed_seconds": 5410.972,
+    "device": "cpu"
+  },
+  "monetary": "recorded expected_api_cost_usd only; no pricing estimate"
+}

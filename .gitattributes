@@ -1,0 +1,2 @@
+# Store every file byte-for-byte: run manifests record SHA-256 hashes of these files.
+* -text

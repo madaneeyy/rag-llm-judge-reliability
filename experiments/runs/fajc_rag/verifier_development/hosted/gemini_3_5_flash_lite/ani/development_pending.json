@@ -1,0 +1,18 @@
+{
+  "pending_artifact_type": "fajc_gemini_background_interaction",
+  "created_utc": "2026-10-04T08:57:11.761260+00:00",
+  "interaction_id": "v1_Chc0eFRDYXAtcUpwV3pnOFVQbHRibTBBaxIXNHhUQ2FwLXFKcFd6ZzhVUGx0Ym0wQWs",
+  "judge_id": "gemini_3_5_flash_lite",
+  "provider": "google_gemini",
+  "model": "gemini-3.5-flash-lite",
+  "verifier": "ani",
+  "prompt_version": "fajc-ani-v2-development",
+  "prompt_sha256": "4eb1c3c61a6f65b61810683ae94222bf3e517018e77cc5e0033c529df1dfc162",
+  "row_key": {
+    "outer_evaluation_fold": 3,
+    "language": "HI",
+    "query_id": "547030#0",
+    "sentence_id": 0
+  },
+  "create_attempt": 1
+}

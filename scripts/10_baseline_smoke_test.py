@@ -20,7 +20,7 @@ It validates:
 No gold labels are sent to the model and no accuracy metric is computed.
 
 Run from:
-    D:\rag-llm-judge-reliability
+    <PROJECT_ROOT>
 
 Command:
     python scripts\10_baseline_smoke_test.py
@@ -39,7 +39,7 @@ from typing import Any, NoReturn
 # When launched as `python scripts\10_baseline_smoke_test.py`, Python may put
 # the scripts directory first on sys.path. Add the fixed project root so the
 # local `src` package is importable without requiring PYTHONPATH.
-PROJECT_ROOT = Path(r"D:\rag-llm-judge-reliability")
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 

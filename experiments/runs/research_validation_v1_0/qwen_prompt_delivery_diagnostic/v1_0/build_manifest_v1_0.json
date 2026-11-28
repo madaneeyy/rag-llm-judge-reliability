@@ -1,0 +1,18 @@
+{
+ "protocol": "PROTOCOL_qwen_packaging_diagnostic_v1_0.md",
+ "rows": 2704,
+ "sentences": 1352,
+ "seed": 20261128,
+ "variant_A_hash_reproduced": "1352/1352",
+ "labels_included": false,
+ "prompt_module_sha256": "ed43178da303f20b2b5db66cb2f634b3807d0d02378fb412ab47c99a7037b85b",
+ "source_record_files_sha256": {
+  "experiments/runs/baseline/local_qwen3_8b/outer_fold_0.jsonl": "178d25424e8a0ba766183f853ccdc6d4e607ee2b8a39ab9a5b3a11efd51b22e4",
+  "experiments/runs/baseline/local_qwen3_8b/outer_fold_1.jsonl": "2fd8984b0db85685ffcd07039dc283a3e45c438775b7bc913a64c8b3c884ecc2",
+  "experiments/runs/baseline/local_qwen3_8b/outer_fold_2.jsonl": "73e4c09ab404bc2da5836365da7348ae399911ef498765695f12736158ab4bac",
+  "experiments/runs/baseline/local_qwen3_8b/outer_fold_3.jsonl": "395a16ac3b1aabc7a3840134dac47d145c3bed89e3cc9dc3efa43a7b3fac6bb4",
+  "experiments/runs/baseline/local_qwen3_8b/outer_fold_4.jsonl": "5f1c6e684b04061a594df6ec5ed64148dd666b0fabb80d0c91e42ee78a2370c0"
+ },
+ "upload_file_sha256": "8f7c459c45a054c0bdf378183ce7090eca39993417fb1cb3bcc9016b4d9a9aaa",
+ "builder_sha256": "5ace20cea52d1b05bf01f5b67c7f1e0bec5354c750d05b54406c0743a96586d8"
+}

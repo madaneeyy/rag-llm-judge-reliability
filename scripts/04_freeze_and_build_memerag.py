@@ -13,7 +13,7 @@ This script is intentionally conservative:
   a conflicting artifact or ledger entry causes a hard failure.
 
 Run from:
-D:\rag-llm-judge-reliability
+<PROJECT_ROOT>
 
 Command:
 python scripts\04_freeze_and_build_memerag.py
@@ -38,7 +38,7 @@ import pandas as pd
 # Locked project paths
 # ---------------------------------------------------------------------------
 
-PROJECT_ROOT = Path(r"D:\rag-llm-judge-reliability")
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 RAW_DIR = PROJECT_ROOT / "data" / "raw" / "memerag"
 PROCESSED_DIR = PROJECT_ROOT / "data" / "processed"
 LEDGER_PATH = PROJECT_ROOT / "experiments" / "ledger.csv"

@@ -1,0 +1,20 @@
+{
+  "experiment_id": "EXP3_FAJC_NLI_ROUTER_V1_2",
+  "status": "PASS",
+  "run_mode": "full",
+  "feature_directory": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\router_v1_2_nli",
+  "input_artifact_sha256": "a9269f7d7071dd3ee3b3d7e919d29d7ff8df6e18f8db435629ce8c64f9714511",
+  "n_source_unique_records": 1352,
+  "n_feature_records": 1352,
+  "n_passage_rows": 6760,
+  "n_window_rows": 7519,
+  "all_records_have_5_passages": true,
+  "all_context_token_ranges_covered": true,
+  "candidate_hypothesis_hashes_verified": true,
+  "passage_window_hashes_verified": true,
+  "pair_token_counts_recomputed": true,
+  "aggregate_features_recomputed": true,
+  "gold_labels_in_features": false,
+  "outer_test_used": false,
+  "problems": []
+}

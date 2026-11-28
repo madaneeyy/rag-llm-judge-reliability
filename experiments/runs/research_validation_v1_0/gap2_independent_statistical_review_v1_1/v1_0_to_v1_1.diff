@@ -1,0 +1,228 @@
+--- independent_review_v1_0.py
++++ independent_review_v1_1.py
+@@ -1,5 +1,10 @@
+ #!/usr/bin/env python
+-"""Independent statistical review v1.0 of the FAJC-RAG outer-test evaluation.
++"""Independent statistical review v1.1 of the FAJC-RAG outer-test evaluation.
++
++v1.1 changes ONLY freeze verification and file plumbing relative to the frozen v1.0 script
++(SHA-256 219a02975025ea8bdf4efd4a3517eb74f8d185306781cbd0f54018ea186eb7ec). It re-uses the frozen v1.0
++structural preflight report (no further gold-label access) and locks script, protocol, self-test report,
++preflight report, identity-table hash and every source input by SHA-256. All statistics are unchanged.
+ 
+ Second, independently written implementation of the frozen evaluation contract
+ FAJC_RAG_OUTER_TEST_EVALUATION_CONTRACT_V1_0. It was written from the contract
+@@ -9,14 +14,15 @@
+ 
+ Modes
+   --selftest   synthetic data only; verifies every statistical routine.
+-  --preflight  structural validation of real inputs; computes NO metric and NO
+-               prediction-vs-gold comparison.
++  --preflight  DISABLED in v1.1 (the frozen v1.0 preflight report is reused, read-only).
++  --verify-freeze  hash-only verification of the v1.1 freeze (no data parsing, no labels).
+   --run        (requires freeze + --approved-by-user) full analysis + stability study.
+   --compare    (requires freeze + --approved-by-user and a completed --run) compares
+                with the existing evaluation outputs.
+   --compare-schema  (requires freeze + --approved-by-user) writes the key paths (values redacted) of the
+                existing outputs so a mapping can be written blind to values.
+-  --freeze     writes freeze_manifest.json (hashes of script + protocol).
++  --freeze     writes freeze_manifest_v1_1.json (script, protocol, self-test, preflight,
++               identity-table and source-input hashes).
+ 
+ All outputs are written only to this script's directory. No network access.
+ """
+@@ -47,9 +53,19 @@
+ OUT_DIR = Path(__file__).resolve().parent
+ ROOT = OUT_DIR.parents[3]  # .../experiments/runs/research_validation_v1_0/gap2... -> repo root
+ SCRIPT_PATH = Path(__file__).resolve()
+-PROTOCOL_PATH = OUT_DIR / "validation_protocol.md"
+-FREEZE_PATH = OUT_DIR / "freeze_manifest.json"
+-PREFLIGHT_PATH = OUT_DIR / "preflight_report.json"
++PROTOCOL_PATH = OUT_DIR / "validation_protocol_v1_1.md"
++FREEZE_PATH = OUT_DIR / "freeze_manifest_v1_1.json"
++SELFTEST_PATH = OUT_DIR / "selftest_report_v1_1.json"
++# v1.1: the structural preflight is NOT re-run (no further gold-label access). The frozen v1.0
++# preflight report is reused read-only and locked by hash, together with the v1.0 freeze anchors.
++V10_DIR = OUT_DIR.parent / "gap2_independent_statistical_review"
++PREFLIGHT_PATH = V10_DIR / "preflight_report.json"
++V10_FREEZE_PATH = V10_DIR / "freeze_manifest.json"
++DEVIATION_RECORD = V10_DIR / "PROCEDURAL_DEVIATION_001_gold_label_access.md"
++V10_SCRIPT_SHA256 = "219a02975025ea8bdf4efd4a3517eb74f8d185306781cbd0f54018ea186eb7ec"
++V10_FREEZE_SHA256 = "9dde0e52a3cb988fee89c73deea672c04923fb95a4f39183c1412d23725c6bf4"
++V10_PREFLIGHT_SHA256 = "b627db418b6a3bc58fd76cd1f881197b0f35527c76d58f1172136960ad9777c7"
++V10_IDENTITY_SHA256 = "cc689c151fb69d8fe8a19ecb812e7f138939dfbde0133e31bc4ffe98608aaf6c"
+ RUN_PATH = OUT_DIR / "run_results.json"
+ 
+ EVAL_DIR = ROOT / "experiments/runs/fajc_rag/outer_test_evaluation_v1_0"
+@@ -1491,42 +1507,103 @@
+ # --------------------------------------------------------------------------------------
+ # Freeze
+ # --------------------------------------------------------------------------------------
++def source_inputs() -> dict:
++    """Every input file read by build_identity() at --run time, plus the contract documents."""
++    files = [CANONICAL, ASSIGN, ROUTING, ROUTING_MANIFEST, ROUTING_AUDIT, NLI_AUDIT, ANI_AUDIT, CON_AUDIT,
++             CONTRACT_JSON, CONTRACT_MD, CONTRACT_ERRATUM]
++    files += [BASELINE_DIR / j / f"outer_fold_{k}.jsonl" for j in JUDGES for k in FOLDS]
++    files += [VERIFIER_DIR / j / SPEC[r]["file"] for j in JUDGES for r in SPEC]
++    return {p.relative_to(ROOT).as_posix(): p for p in files}
++
++
++def freeze_problems(path: Path = FREEZE_PATH, check_inputs: bool = True) -> list:
++    """Hash-only verification. Parses JSON reports and manifests; never reads a data file's contents
++    beyond hashing its bytes. Returns a list of problems (empty = verified)."""
++    if not path.exists():
++        return [f"freeze manifest missing: {path}"]
++    man = json.loads(path.read_text(encoding="utf-8"))
++    probs = []
++
++    def chk(label, actual, expected):
++        if actual is None or expected is None or actual != expected:
++            probs.append(f"{label}: expected {expected}, found {actual}")
++
++    h = lambda p: sha256_file(p) if p.exists() else None
++    chk("script_sha256", h(SCRIPT_PATH), man.get("script_sha256"))
++    chk("protocol_sha256", h(PROTOCOL_PATH), man.get("protocol_sha256"))
++    chk("selftest_report_sha256", h(SELFTEST_PATH), man.get("selftest_report_sha256"))
++    chk("preflight_report_sha256", h(PREFLIGHT_PATH), man.get("preflight_report_sha256"))
++    chk("preflight_report_sha256 == frozen v1.0 value", man.get("preflight_report_sha256"), V10_PREFLIGHT_SHA256)
++    chk("v1.0 freeze manifest sha256", h(V10_FREEZE_PATH), V10_FREEZE_SHA256)
++    if SELFTEST_PATH.exists():
++        st = json.loads(SELFTEST_PATH.read_text(encoding="utf-8"))
++        chk("selftest status", st.get("status"), "PASS")
++        chk("selftest produced by this script", st.get("script_sha256"), h(SCRIPT_PATH))
++    if PREFLIGHT_PATH.exists():
++        pf = json.loads(PREFLIGHT_PATH.read_text(encoding="utf-8"))
++        chk("preflight status", pf.get("status"), "PASS")
++        chk("preflight produced by frozen v1.0 script", pf.get("script_sha256"), V10_SCRIPT_SHA256)
++        chk("identity hash: preflight vs v1.1 manifest", pf.get("structural_facts", {}).get("identity_table_sha256"),
++            man.get("identity_table_sha256"))
++    if V10_FREEZE_PATH.exists():
++        v10 = json.loads(V10_FREEZE_PATH.read_text(encoding="utf-8"))
++        chk("v1.0 manifest preflight hash anchor", v10.get("preflight_report_sha256"), V10_PREFLIGHT_SHA256)
++        chk("v1.0 manifest identity hash anchor", v10.get("identity_table_sha256_from_preflight"), V10_IDENTITY_SHA256)
++    chk("identity hash: v1.1 manifest vs frozen v1.0 value", man.get("identity_table_sha256"), V10_IDENTITY_SHA256)
++    if check_inputs:
++        recorded = man.get("source_input_sha256") or {}
++        expected = source_inputs()
++        if set(recorded) != set(expected):
++            probs.append(f"source input set differs: missing={sorted(set(expected) - set(recorded))}, "
++                         f"extra={sorted(set(recorded) - set(expected))}")
++        for rel, p in expected.items():
++            chk(f"source input {rel}", h(p), recorded.get(rel))
++    return probs
++
++
+ def freeze_ok(path: Path = FREEZE_PATH) -> tuple[bool, str]:
+-    if not path.exists():
+-        return False, f"freeze manifest missing: {path}"
+-    man = json.loads(path.read_text(encoding="utf-8"))
+-    if man.get("script_sha256") != sha256_file(SCRIPT_PATH):
+-        return False, "script hash does not match freeze manifest"
+-    if not PROTOCOL_PATH.exists() or man.get("protocol_sha256") != sha256_file(PROTOCOL_PATH):
+-        return False, "protocol hash does not match freeze manifest"
+-    return True, "ok"
++    probs = freeze_problems(path)
++    return (not probs), ("ok" if not probs else "; ".join(probs[:8]))
+ 
+ 
+ def do_freeze() -> dict:
+-    for p in (PROTOCOL_PATH, OUT_DIR / "selftest_report.json", PREFLIGHT_PATH):
++    for p in (PROTOCOL_PATH, SELFTEST_PATH, PREFLIGHT_PATH, V10_FREEZE_PATH):
+         if not p.exists():
+             raise SystemExit(f"cannot freeze: {p.name} missing")
+-    st = json.loads((OUT_DIR / "selftest_report.json").read_text(encoding="utf-8"))
++    st = json.loads(SELFTEST_PATH.read_text(encoding="utf-8"))
+     pf = json.loads(PREFLIGHT_PATH.read_text(encoding="utf-8"))
+-    if st.get("status") != "PASS" or pf.get("status") != "PASS":
+-        raise SystemExit("cannot freeze: selftest or preflight not PASS")
++    if st.get("status") != "PASS" or st.get("script_sha256") != sha256_file(SCRIPT_PATH):
++        raise SystemExit("cannot freeze: v1.1 selftest not PASS or not produced by this script")
++    if pf.get("status") != "PASS" or sha256_file(PREFLIGHT_PATH) != V10_PREFLIGHT_SHA256:
++        raise SystemExit("cannot freeze: frozen v1.0 preflight report missing, not PASS, or altered")
++    if pf["structural_facts"]["identity_table_sha256"] != V10_IDENTITY_SHA256:
++        raise SystemExit("cannot freeze: preflight identity hash differs from the frozen v1.0 value")
++    if sha256_file(V10_FREEZE_PATH) != V10_FREEZE_SHA256:
++        raise SystemExit("cannot freeze: v1.0 freeze manifest altered")
+     man = {
+-        "review_id": "INDEPENDENT_STATISTICAL_REVIEW_V1_0",
++        "review_id": "INDEPENDENT_STATISTICAL_REVIEW_V1_1",
++        "supersedes_for_execution": "INDEPENDENT_STATISTICAL_REVIEW_V1_0 (retained unchanged)",
+         "frozen_utc": utc_now(),
+         "script": SCRIPT_PATH.name, "script_sha256": sha256_file(SCRIPT_PATH),
+         "protocol": PROTOCOL_PATH.name, "protocol_sha256": sha256_file(PROTOCOL_PATH),
+-        "selftest_report_sha256": sha256_file(OUT_DIR / "selftest_report.json"),
+-        "preflight_report_sha256": sha256_file(PREFLIGHT_PATH),
+-        "identity_table_sha256_from_preflight": pf["structural_facts"]["identity_table_sha256"],
+-        "contract_json_sha256": sha256_file(CONTRACT_JSON), "contract_md_sha256": sha256_file(CONTRACT_MD),
+-        "contract_erratum_sha256": sha256_file(CONTRACT_ERRATUM),
++        "selftest_report": SELFTEST_PATH.name, "selftest_report_sha256": sha256_file(SELFTEST_PATH),
++        "preflight_report": PREFLIGHT_PATH.relative_to(ROOT).as_posix(), "preflight_report_sha256": sha256_file(PREFLIGHT_PATH),
++        "identity_table_sha256": pf["structural_facts"]["identity_table_sha256"],
++        "v1_0_anchors": {"script_sha256": V10_SCRIPT_SHA256, "freeze_manifest_sha256": V10_FREEZE_SHA256,
++                         "preflight_report_sha256": V10_PREFLIGHT_SHA256, "identity_table_sha256": V10_IDENTITY_SHA256},
++        "source_input_sha256": {rel: sha256_file(p) for rel, p in source_inputs().items()},
++        "deviation_record": DEVIATION_RECORD.relative_to(ROOT).as_posix(),
++        "deviation_record_sha256": sha256_file(DEVIATION_RECORD) if DEVIATION_RECORD.exists() else None,
+         "environment": env_versions(),
+         "statements": {
+             "no_metric_computed_on_real_data": True,
+             "no_prediction_vs_gold_comparison_on_real_data": True,
+             "no_existing_evaluation_result_read": True,
+-            "existing_evaluator_script_not_opened": True,
+-            "files_read_from_evaluation_directory": ["evaluation_contract.json", "evaluation_contract.md", "contract_erratum.md"],
++            "structural_preflight_not_rerun_in_v1_1": True,
++            "v1_1_preparation_read_no_label_values": "source inputs were hashed as raw bytes only; no data file was parsed",
++            "statistics_unchanged_from_v1_0": "estimands, bootstrap, permutation, clustering, Holm, seeds, B, metric "
++                                               "definitions and tolerances are byte-identical to v1.0",
++            "prior_deviation": "PROCEDURAL_DEVIATION_001 (v1.0 preflight gold-label access), accepted by user",
+         },
+     }
+     write_json(FREEZE_PATH, man)
+@@ -1545,6 +1622,7 @@
+     g.add_argument("--compare", action="store_true")
+     g.add_argument("--compare-schema", action="store_true")
+     g.add_argument("--freeze", action="store_true")
++    g.add_argument("--verify-freeze", action="store_true", help="hash-only freeze verification")
+     ap.add_argument("--approved-by-user", action="store_true", help="required for --run and --compare")
+     ap.add_argument("--skip-large", action="store_true", help="--run: skip the B=100,000 replication (recorded)")
+     ap.add_argument("--mapping", type=str, default=None, help="--compare: optional JSON mapping file inside this directory")
+@@ -1554,11 +1632,13 @@
+         rep = selftest()
+         rep["script_sha256"] = sha256_file(SCRIPT_PATH)
+         rep["environment"] = env_versions()
+-        write_json(OUT_DIR / "selftest_report.json", rep)
++        write_json(SELFTEST_PATH, rep)
+         print(json.dumps({"status": rep["status"], "n_tests": rep["n_tests"], "n_failed": rep["n_failed"], "timing": rep.get("timing")}, indent=2))
+         return 0 if rep["status"] == "PASS" else 1
+ 
+     if a.preflight:
++        raise SystemExit("REFUSED: v1.1 does not re-run the structural preflight (no further gold-label access); "
++                         "it reuses the frozen v1.0 preflight report, locked by SHA-256.")
+         ck = Checks()
+         t0 = time.perf_counter()
+         try:
+@@ -1581,6 +1661,11 @@
+         print(json.dumps(man, indent=2))
+         return 0
+ 
++    if a.verify_freeze:
++        probs = freeze_problems()
++        print(json.dumps({"freeze_verified": not probs, "n_problems": len(probs), "problems": probs}, indent=2))
++        return 0 if not probs else 1
++
+     ok, why = freeze_ok()
+     if not ok:
+         raise SystemExit(f"REFUSED: {why}")
+@@ -1603,8 +1688,10 @@
+         idt, facts = build_identity(ck)
+         if ck.failed:
+             raise SystemExit(f"REFUSED: integrity checks failed: {ck.failed}")
+-        if facts["identity_table_sha256"] != pf["structural_facts"]["identity_table_sha256"]:
+-            raise SystemExit("REFUSED: identity table differs from the frozen preflight")
++        man = json.loads(FREEZE_PATH.read_text(encoding="utf-8"))
++        if not (facts["identity_table_sha256"] == pf["structural_facts"]["identity_table_sha256"]
++                == man["identity_table_sha256"] == V10_IDENTITY_SHA256):
++            raise SystemExit("REFUSED: rebuilt identity table differs from the frozen identity hash")
+         A = prepare_arrays(idt, list(JUDGE_ORDER))
+         started = utc_now()
+         res = {"mode": "run", "started_utc": started, "script_sha256": sha256_file(SCRIPT_PATH),

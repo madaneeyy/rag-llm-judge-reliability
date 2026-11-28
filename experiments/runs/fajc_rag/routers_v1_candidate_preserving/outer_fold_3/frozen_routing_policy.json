@@ -1,0 +1,17 @@
+{
+  "ablation_model_artifact": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\routers_v1_candidate_preserving\\outer_fold_3\\tfidf_router.joblib",
+  "ablation_representation": "word_tfidf",
+  "ablation_threshold": 0.95,
+  "calibration_only_selection": true,
+  "context_passages_per_candidate": 5,
+  "embedding_max_seq_length": 512,
+  "experiment_id": "EXP2_FAJC_ROUTER_0_2_CANDIDATE_PRESERVING",
+  "outer_fold": 3,
+  "outer_test_used": false,
+  "passage_window_overlap_tokens": 64,
+  "passage_window_tokens": 320,
+  "pooling": "mean windows within each passage; equal-weight mean across passages; L2-normalize at each stage",
+  "primary_model_artifact": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\routers_v1_candidate_preserving\\outer_fold_3\\embedding_router.joblib",
+  "primary_representation": "candidate_preserving_passage_window_mean_pool_v1",
+  "primary_threshold": 0.47
+}

@@ -39,7 +39,7 @@ import sys
 from pathlib import Path
 from typing import Any, NoReturn
 
-PROJECT_ROOT = Path(r"D:\rag-llm-judge-reliability")
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 SMOKE_DIR = PROJECT_ROOT / "experiments" / "runs" / "baseline" / "smoke"
 AUDIT_DIR = PROJECT_ROOT / "reports" / "baseline"

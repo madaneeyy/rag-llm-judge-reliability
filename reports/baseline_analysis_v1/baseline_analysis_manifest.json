@@ -1,0 +1,100 @@
+{
+  "analysis_name": "MEMERAG baseline consolidation and analysis v1",
+  "analysis_timestamp_utc": "2026-10-01T06:44:45.123066+00:00",
+  "script_path": "<PROJECT_ROOT>\\scripts\\27_consolidate_baseline_analysis.py",
+  "script_sha256": "3a241dc7a642dd3984471aaa1eb5a327451258d5ef8f3a4ae31ceccbe932c3b5",
+  "project_root": "<PROJECT_ROOT>",
+  "canonical_path": "<PROJECT_ROOT>\\data\\processed\\memerag_ext_canonical.parquet",
+  "assignments_path": "<PROJECT_ROOT>\\splits\\memerag_ext_nested_assignments.parquet",
+  "canonical_sha256": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1",
+  "assignments_sha256": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164",
+  "canonical_rows": 1352,
+  "canonical_unique_queries": 750,
+  "languages": [
+    "DE",
+    "EN",
+    "ES",
+    "FR",
+    "HI"
+  ],
+  "outer_fold_sentence_counts": {
+    "0": 274,
+    "1": 277,
+    "2": 271,
+    "3": 261,
+    "4": 269
+  },
+  "outer_fold_query_counts": {
+    "0": 150,
+    "1": 150,
+    "2": 150,
+    "3": 150,
+    "4": 150
+  },
+  "prompt_version": "baseline-factuality-v1",
+  "seed": 42,
+  "bootstrap_reps": 10000,
+  "primary_metrics": [
+    "cohen_kappa",
+    "balanced_accuracy"
+  ],
+  "secondary_metrics": [
+    "accuracy",
+    "supported_precision",
+    "supported_recall",
+    "supported_f1",
+    "not_supported_precision",
+    "not_supported_recall",
+    "not_supported_f1"
+  ],
+  "failure_conditioned_metric": "P(judge predicts Supported | gold fine-grained category)",
+  "primary_failure_categories": [
+    "Adds new information",
+    "Contradiction"
+  ],
+  "exploratory_failure_categories": [
+    "Mis-referencing",
+    "Nuance shift",
+    "Opinion as fact",
+    "Other mistake",
+    "Wrong reasoning"
+  ],
+  "supported_control_categories": [
+    "Direct paraphrase",
+    "Logical conclusion"
+  ],
+  "judge_configurations": {
+    "local_qwen3_8b": {
+      "provider": "ollama",
+      "model": "qwen3:8b",
+      "manifest_schema": "qwen",
+      "artifact_path": "<PROJECT_ROOT>\\experiments\\runs\\baseline\\local_qwen3_8b",
+      "successful_judgments": 1352,
+      "historical_failure_records": 0,
+      "nonjudgment_metadata_records": 0
+    },
+    "gemini_3_5_flash_lite": {
+      "provider": "google_gemini",
+      "model": "gemini-3.5-flash-lite",
+      "manifest_schema": "hosted",
+      "artifact_path": "<PROJECT_ROOT>\\experiments\\runs\\baseline\\gemini_3_5_flash_lite",
+      "successful_judgments": 1352,
+      "historical_failure_records": 46,
+      "nonjudgment_metadata_records": 3
+    },
+    "groq_gpt_oss_120b": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "manifest_schema": "hosted",
+      "artifact_path": "<PROJECT_ROOT>\\experiments\\runs\\baseline\\groq_gpt_oss_120b",
+      "successful_judgments": 1352,
+      "historical_failure_records": 164,
+      "nonjudgment_metadata_records": 28
+    }
+  },
+  "api_calls_made_by_analysis": false,
+  "model_calls_made_by_analysis": false,
+  "raw_artifacts_modified": false,
+  "gold_labels_sent_to_judges_by_analysis": false,
+  "note": "Offline consolidation only. Raw judgment artifacts remain unchanged. Historical failure/event records are not treated as predictions."
+}

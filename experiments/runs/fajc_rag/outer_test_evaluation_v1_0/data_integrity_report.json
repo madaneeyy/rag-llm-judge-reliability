@@ -1,0 +1,1007 @@
+{
+  "report": "data_integrity_report",
+  "mode": "run",
+  "created_utc": "2026-11-20T12:08:04.485251+00:00",
+  "status": "PASS",
+  "checks_total": 141,
+  "checks_passed": 141,
+  "checks_failed": 0,
+  "failed_checks": [],
+  "warnings": [
+    {
+      "warning": "baseline: no PASS independent audit file in repository",
+      "detail": "local_qwen3_8b fold 2"
+    },
+    {
+      "warning": "baseline: no PASS independent audit file in repository",
+      "detail": "local_qwen3_8b fold 3"
+    },
+    {
+      "warning": "baseline: no PASS independent audit file in repository",
+      "detail": "local_qwen3_8b fold 4"
+    }
+  ],
+  "population": {
+    "sentences": 1352,
+    "queries": 750,
+    "rows_per_fold": {
+      "0": 274,
+      "1": 277,
+      "2": 271,
+      "3": 261,
+      "4": 269
+    },
+    "route_counts": {
+      "ANI": 411,
+      "CON": 176,
+      "NONE": 765
+    }
+  },
+  "baseline_record_counts": {
+    "local_qwen3_8b": {
+      "success": 1352,
+      "baseline_failure": 0,
+      "baseline_run_event": 0
+    },
+    "gemini_3_5_flash_lite": {
+      "success": 1352,
+      "baseline_failure": 46,
+      "baseline_run_event": 3
+    },
+    "groq_gpt_oss_120b": {
+      "success": 1352,
+      "baseline_failure": 164,
+      "baseline_run_event": 28
+    }
+  },
+  "specialist_record_counts": {
+    "local_qwen3_8b/ani": {
+      "success": 411,
+      "failure": 1,
+      "failure_error_types": {
+        "RuntimeError": 1
+      }
+    },
+    "local_qwen3_8b/con": {
+      "success": 176,
+      "failure": 0,
+      "failure_error_types": {}
+    },
+    "gemini_3_5_flash_lite/ani": {
+      "success": 411,
+      "failure": 1,
+      "failure_error_types": {
+        "RuntimeError": 1
+      }
+    },
+    "gemini_3_5_flash_lite/con": {
+      "success": 176,
+      "failure": 1,
+      "failure_error_types": {
+        "RuntimeError": 1
+      }
+    },
+    "groq_gpt_oss_120b/ani": {
+      "success": 411,
+      "failure": 4,
+      "failure_error_types": {
+        "ProviderQuotaExhausted": 4
+      }
+    },
+    "groq_gpt_oss_120b/con": {
+      "success": 176,
+      "failure": 3,
+      "failure_error_types": {
+        "RuntimeError": 2,
+        "ProviderQuotaExhausted": 1
+      }
+    }
+  },
+  "audits": {
+    "routing": {
+      "status": "PASS",
+      "checks_passed": 135,
+      "problems": []
+    },
+    "nli_features": {
+      "status": "PASS",
+      "checks_passed": 123,
+      "checks_failed": 0
+    },
+    "nli_feature_extraction_runtime": {
+      "elapsed_seconds": 5410.972,
+      "device": "cpu"
+    },
+    "ani_audit": {
+      "status": "PASS",
+      "checks_passed": 244,
+      "checks_failed": 0,
+      "problems": []
+    },
+    "con_audit": {
+      "status": "PASS",
+      "checks_passed": 241,
+      "checks_failed": 0,
+      "problems": []
+    },
+    "baseline_audits": {
+      "local_qwen3_8b/fold_0": {
+        "outer_fold_0_independent_audit.json": {
+          "status": "PASS",
+          "jsonl_sha256_matches_current": null
+        }
+      },
+      "local_qwen3_8b/fold_1": {
+        "outer_fold_1_independent_audit.json": {
+          "status": "FAIL",
+          "jsonl_sha256_matches_current": true
+        },
+        "outer_fold_1_hash_forensic_audit.json": {
+          "status": "PASS",
+          "jsonl_sha256_matches_current": null
+        }
+      },
+      "local_qwen3_8b/fold_2": {},
+      "local_qwen3_8b/fold_3": {},
+      "local_qwen3_8b/fold_4": {},
+      "gemini_3_5_flash_lite/fold_0": {
+        "gemini_3_5_flash_lite_outer_fold_0_independent_audit.json": {
+          "status": "PASS",
+          "jsonl_sha256_matches_current": true
+        }
+      },
+      "gemini_3_5_flash_lite/fold_1": {
+        "gemini_3_5_flash_lite_outer_fold_1_independent_audit.json": {
+          "status": "PASS",
+          "jsonl_sha256_matches_current": true
+        }
+      },
+      "gemini_3_5_flash_lite/fold_2": {
+        "gemini_3_5_flash_lite_outer_fold_2_independent_audit.json": {
+          "status": "PASS",
+          "jsonl_sha256_matches_current": true
+        }
+      },
+      "gemini_3_5_flash_lite/fold_3": {
+        "gemini_3_5_flash_lite_outer_fold_3_independent_audit.json": {
+          "status": "PASS",
+          "jsonl_sha256_matches_current": true
+        }
+      },
+      "gemini_3_5_flash_lite/fold_4": {
+        "gemini_3_5_flash_lite_outer_fold_4_independent_audit.json": {
+          "status": "PASS",
+          "jsonl_sha256_matches_current": true
+        }
+      },
+      "groq_gpt_oss_120b/fold_0": {
+        "groq_gpt_oss_120b_outer_fold_0_independent_audit.json": {
+          "status": "PASS",
+          "jsonl_sha256_matches_current": true
+        }
+      },
+      "groq_gpt_oss_120b/fold_1": {
+        "groq_gpt_oss_120b_outer_fold_1_independent_audit.json": {
+          "status": "PASS",
+          "jsonl_sha256_matches_current": true
+        }
+      },
+      "groq_gpt_oss_120b/fold_2": {
+        "groq_gpt_oss_120b_outer_fold_2_independent_audit.json": {
+          "status": "PASS",
+          "jsonl_sha256_matches_current": true
+        }
+      },
+      "groq_gpt_oss_120b/fold_3": {
+        "groq_gpt_oss_120b_outer_fold_3_independent_audit.json": {
+          "status": "PASS",
+          "jsonl_sha256_matches_current": true
+        }
+      },
+      "groq_gpt_oss_120b/fold_4": {
+        "groq_gpt_oss_120b_outer_fold_4_independent_audit.json": {
+          "status": "PASS",
+          "jsonl_sha256_matches_current": true
+        }
+      }
+    }
+  },
+  "ape_rag": {
+    "status": "NOT_AVAILABLE",
+    "directories": {
+      "experiments\\runs\\ape": [],
+      "reports\\ape": []
+    }
+  },
+  "missing_duplicate_mismatch_summary": {
+    "missing_predictions": 0,
+    "duplicate_successful_predictions": 0,
+    "unexpected_identities": 0
+  },
+  "checks": [
+    {
+      "check": "contract: status FROZEN",
+      "passed": true,
+      "detail": "FROZEN"
+    },
+    {
+      "check": "contract: composition rule REPLACE_V1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "contract: canonical hash agrees",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "contract: assignments hash agrees",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "contract: routing hash agrees",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "contract: thresholds agree",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "contract: ANI prompt agrees",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "contract: CON prompt agrees",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "contract: CI parameters",
+      "passed": true,
+      "detail": {
+        "method": "paired query-cluster percentile bootstrap, stratified by outer fold (each fold's 150 query clusters resampled with replacement within the fold; both systems' predictions travel together)",
+        "cluster_unit": "query_key (750 clusters)",
+        "replicates": 10000,
+        "seed": 42,
+        "alpha": 0.05,
+        "estimator_note": "ratio metrics use resampled row totals in denominators (Σ multiplicity × cluster row count), correcting the defect in scripts/27::bootstrap_pairwise_difference",
+        "sensitivity": "primary endpoint repeated with context_group_id (736 clusters) as the cluster unit"
+      }
+    },
+    {
+      "check": "contract: permutation parameters",
+      "passed": true,
+      "detail": 10000
+    },
+    {
+      "check": "selftest: BA matches sklearn",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "selftest: kappa matches sklearn",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "selftest: macro-F1 matches sklearn",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "selftest: identity resample reproduces Δaccuracy with unequal clusters (scripts/27 defect guard)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "selftest: full swap exchanges systems",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "hash locked: canonical",
+      "passed": true,
+      "detail": "data\\processed\\memerag_ext_canonical.parquet"
+    },
+    {
+      "check": "hash locked: assignments",
+      "passed": true,
+      "detail": "splits\\memerag_ext_nested_assignments.parquet"
+    },
+    {
+      "check": "hash locked: routing_parquet",
+      "passed": true,
+      "detail": "experiments\\runs\\fajc_rag\\outer_test_routing_v1_2\\outer_test_routing.parquet"
+    },
+    {
+      "check": "canonical: 1,352 rows",
+      "passed": true,
+      "detail": 1352
+    },
+    {
+      "check": "canonical: sentence_id integer dtype",
+      "passed": true,
+      "detail": "int64"
+    },
+    {
+      "check": "canonical: query_id values are str",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "canonical: identities unique",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "canonical: gold values/counts as locked",
+      "passed": true,
+      "detail": {
+        "Supported": 986,
+        "Not Supported": 366
+      }
+    },
+    {
+      "check": "canonical: no missing fine-grained category",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "split: 750 unique queries",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "split manifest: PASS",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "split join: every sentence has a fold",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "split join: query_key == language::query_id",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "split join: rows per fold",
+      "passed": true,
+      "detail": {
+        "0": 274,
+        "1": 277,
+        "2": 271,
+        "3": 261,
+        "4": 269
+      }
+    },
+    {
+      "check": "split: context groups never span folds",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "routing: sentence_id integer dtype",
+      "passed": true,
+      "detail": "int64"
+    },
+    {
+      "check": "routing: identities unique",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "routing join: exact identity match (no left/right only)",
+      "passed": true,
+      "detail": {
+        "both": 1352,
+        "left_only": 0,
+        "right_only": 0
+      }
+    },
+    {
+      "check": "routing: fold equals split fold",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "routing: context group equals split",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "routing: decisions in {ANI,CON,NONE}",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "routing: route counts 411/176/765",
+      "passed": true,
+      "detail": {
+        "NONE": 765,
+        "ANI": 411,
+        "CON": 176
+      }
+    },
+    {
+      "check": "routing: thresholds equal frozen thresholds",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "routing: rule recomputed from stored probabilities",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "routing manifest: OUTER_TEST_ROUTING_AUDITED_PASS",
+      "passed": true,
+      "detail": "OUTER_TEST_ROUTING_AUDITED_PASS"
+    },
+    {
+      "check": "routing manifest: output hash equals parquet",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "routing manifest: gold not loaded / not used",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "routing audit: PASS with no problems",
+      "passed": true,
+      "detail": "PASS"
+    },
+    {
+      "check": "routing audit: audited parquet hash equals current",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "NLI feature manifest: audited PASS",
+      "passed": true,
+      "detail": "OUTER_TEST_FEATURES_AUDITED_PASS"
+    },
+    {
+      "check": "NLI feature audit: PASS, 0 failed, no problems",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "NLI features: parquet hash equals routing provenance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ANI audit: PASS, 0 failed, no problems",
+      "passed": true,
+      "detail": {
+        "passed": 244,
+        "failed": 0
+      }
+    },
+    {
+      "check": "ANI audit: prompt version and instruction hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ANI audit: routing parquet hash equals current",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ANI local_qwen3_8b: JSONL byte-identical to audited file",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ANI gemini_3_5_flash_lite: JSONL byte-identical to audited file",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ANI groq_gpt_oss_120b: JSONL byte-identical to audited file",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CON audit: PASS, 0 failed, no problems",
+      "passed": true,
+      "detail": {
+        "passed": 241,
+        "failed": 0
+      }
+    },
+    {
+      "check": "CON audit: prompt version and instruction hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CON audit: routing parquet hash equals current",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CON local_qwen3_8b: JSONL byte-identical to audited file",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CON gemini_3_5_flash_lite: JSONL byte-identical to audited file",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CON groq_gpt_oss_120b: JSONL byte-identical to audited file",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "baseline local_qwen3_8b: all records parse and validate",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "baseline local_qwen3_8b: no duplicate successful predictions",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "baseline local_qwen3_8b: no missing keys",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "baseline local_qwen3_8b: no unexpected keys",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "baseline local_qwen3_8b: 1,352 successes",
+      "passed": true,
+      "detail": {
+        "success": 1352,
+        "baseline_failure": 0,
+        "baseline_run_event": 0
+      }
+    },
+    {
+      "check": "ANI local_qwen3_8b manifest: prompt/instruction/model",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ANI local_qwen3_8b manifest: 411 expected and successful, 0 remaining",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ANI local_qwen3_8b manifest: label embargo affirmed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ANI local_qwen3_8b: all records parse and validate",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "ANI local_qwen3_8b: no duplicate successful predictions",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "ANI local_qwen3_8b: every routed key has a prediction",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "ANI local_qwen3_8b: no prediction outside the routed set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "ANI local_qwen3_8b: 411 successes",
+      "passed": true,
+      "detail": {
+        "success": 411,
+        "failure": 1,
+        "failure_error_types": {
+          "RuntimeError": 1
+        }
+      }
+    },
+    {
+      "check": "CON local_qwen3_8b manifest: prompt/instruction/model",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CON local_qwen3_8b manifest: 176 expected and successful, 0 remaining",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CON local_qwen3_8b manifest: label embargo affirmed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CON local_qwen3_8b: all records parse and validate",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "CON local_qwen3_8b: no duplicate successful predictions",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "CON local_qwen3_8b: every routed key has a prediction",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "CON local_qwen3_8b: no prediction outside the routed set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "CON local_qwen3_8b: 176 successes",
+      "passed": true,
+      "detail": {
+        "success": 176,
+        "failure": 0,
+        "failure_error_types": {}
+      }
+    },
+    {
+      "check": "baseline gemini_3_5_flash_lite: all records parse and validate",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "baseline gemini_3_5_flash_lite: no duplicate successful predictions",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "baseline gemini_3_5_flash_lite: no missing keys",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "baseline gemini_3_5_flash_lite: no unexpected keys",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "baseline gemini_3_5_flash_lite: 1,352 successes",
+      "passed": true,
+      "detail": {
+        "success": 1352,
+        "baseline_failure": 46,
+        "baseline_run_event": 3
+      }
+    },
+    {
+      "check": "ANI gemini_3_5_flash_lite manifest: prompt/instruction/model",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ANI gemini_3_5_flash_lite manifest: 411 expected and successful, 0 remaining",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ANI gemini_3_5_flash_lite manifest: label embargo affirmed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ANI gemini_3_5_flash_lite: all records parse and validate",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "ANI gemini_3_5_flash_lite: no duplicate successful predictions",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "ANI gemini_3_5_flash_lite: every routed key has a prediction",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "ANI gemini_3_5_flash_lite: no prediction outside the routed set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "ANI gemini_3_5_flash_lite: 411 successes",
+      "passed": true,
+      "detail": {
+        "success": 411,
+        "failure": 1,
+        "failure_error_types": {
+          "RuntimeError": 1
+        }
+      }
+    },
+    {
+      "check": "CON gemini_3_5_flash_lite manifest: prompt/instruction/model",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CON gemini_3_5_flash_lite manifest: 176 expected and successful, 0 remaining",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CON gemini_3_5_flash_lite manifest: label embargo affirmed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CON gemini_3_5_flash_lite: all records parse and validate",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "CON gemini_3_5_flash_lite: no duplicate successful predictions",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "CON gemini_3_5_flash_lite: every routed key has a prediction",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "CON gemini_3_5_flash_lite: no prediction outside the routed set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "CON gemini_3_5_flash_lite: 176 successes",
+      "passed": true,
+      "detail": {
+        "success": 176,
+        "failure": 1,
+        "failure_error_types": {
+          "RuntimeError": 1
+        }
+      }
+    },
+    {
+      "check": "baseline groq_gpt_oss_120b: all records parse and validate",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "baseline groq_gpt_oss_120b: no duplicate successful predictions",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "baseline groq_gpt_oss_120b: no missing keys",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "baseline groq_gpt_oss_120b: no unexpected keys",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "baseline groq_gpt_oss_120b: 1,352 successes",
+      "passed": true,
+      "detail": {
+        "success": 1352,
+        "baseline_failure": 164,
+        "baseline_run_event": 28
+      }
+    },
+    {
+      "check": "ANI groq_gpt_oss_120b manifest: prompt/instruction/model",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ANI groq_gpt_oss_120b manifest: 411 expected and successful, 0 remaining",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ANI groq_gpt_oss_120b manifest: label embargo affirmed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ANI groq_gpt_oss_120b: all records parse and validate",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "ANI groq_gpt_oss_120b: no duplicate successful predictions",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "ANI groq_gpt_oss_120b: every routed key has a prediction",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "ANI groq_gpt_oss_120b: no prediction outside the routed set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "ANI groq_gpt_oss_120b: 411 successes",
+      "passed": true,
+      "detail": {
+        "success": 411,
+        "failure": 4,
+        "failure_error_types": {
+          "ProviderQuotaExhausted": 4
+        }
+      }
+    },
+    {
+      "check": "CON groq_gpt_oss_120b manifest: prompt/instruction/model",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CON groq_gpt_oss_120b manifest: 176 expected and successful, 0 remaining",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CON groq_gpt_oss_120b manifest: label embargo affirmed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CON groq_gpt_oss_120b: all records parse and validate",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "CON groq_gpt_oss_120b: no duplicate successful predictions",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "CON groq_gpt_oss_120b: every routed key has a prediction",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "CON groq_gpt_oss_120b: no prediction outside the routed set",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "CON groq_gpt_oss_120b: 176 successes",
+      "passed": true,
+      "detail": {
+        "success": 176,
+        "failure": 3,
+        "failure_error_types": {
+          "RuntimeError": 2,
+          "ProviderQuotaExhausted": 1
+        }
+      }
+    },
+    {
+      "check": "identity local_qwen3_8b: ANI and CON keys disjoint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "identity local_qwen3_8b: vanilla verdict present for all rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "identity local_qwen3_8b: specialist verdict present iff routed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "identity local_qwen3_8b: FAJC verdict constructible for all rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "identity local_qwen3_8b: NONE rows equal vanilla",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "identity local_qwen3_8b: 1,352 rows",
+      "passed": true,
+      "detail": 1352
+    },
+    {
+      "check": "identity gemini_3_5_flash_lite: ANI and CON keys disjoint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "identity gemini_3_5_flash_lite: vanilla verdict present for all rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "identity gemini_3_5_flash_lite: specialist verdict present iff routed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "identity gemini_3_5_flash_lite: FAJC verdict constructible for all rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "identity gemini_3_5_flash_lite: NONE rows equal vanilla",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "identity gemini_3_5_flash_lite: 1,352 rows",
+      "passed": true,
+      "detail": 1352
+    },
+    {
+      "check": "identity groq_gpt_oss_120b: ANI and CON keys disjoint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "identity groq_gpt_oss_120b: vanilla verdict present for all rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "identity groq_gpt_oss_120b: specialist verdict present iff routed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "identity groq_gpt_oss_120b: FAJC verdict constructible for all rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "identity groq_gpt_oss_120b: NONE rows equal vanilla",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "identity groq_gpt_oss_120b: 1,352 rows",
+      "passed": true,
+      "detail": 1352
+    },
+    {
+      "check": "identity: judge x key unique",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "evaluator_sha256": "0b1a264e60a94a18f9bc21272ec34135ac62fdc4cc2384877e633b0dc364454e"
+}

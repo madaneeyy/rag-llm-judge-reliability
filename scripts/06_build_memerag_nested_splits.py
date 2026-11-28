@@ -41,7 +41,7 @@ Ledger:
     EXP0_MEMERAG_0_4
 
 Run from:
-    D:\\rag-llm-judge-reliability
+    <PROJECT_ROOT>
 
 Command:
     python scripts\\06_build_memerag_nested_splits.py
@@ -65,7 +65,7 @@ import pandas as pd
 # Locked paths / constants
 # ---------------------------------------------------------------------------
 
-PROJECT_ROOT = Path(r"D:\rag-llm-judge-reliability")
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 CANONICAL_PATH = PROJECT_ROOT / "data" / "processed" / "memerag_ext_canonical.parquet"
 
 QUERY_INDEX_PATH = PROJECT_ROOT / "data" / "processed" / "memerag_ext_query_index.parquet"

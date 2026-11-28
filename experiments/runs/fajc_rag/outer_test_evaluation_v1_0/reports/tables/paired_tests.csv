@@ -1,0 +1,13 @@
+metric,role,judge_id,observed_delta,p_raw,p_holm,reject_h0_at_0_05,ci95_low,ci95_high
+balanced_accuracy,primary,local_qwen3_8b,-0.040321,0.000200,0.000600,True,-0.063760,-0.020662
+balanced_accuracy,primary,gemini_3_5_flash_lite,-0.000870,0.909509,0.909509,False,-0.015619,0.013445
+balanced_accuracy,primary,groq_gpt_oss_120b,-0.028844,0.001200,0.002400,True,-0.049368,-0.011240
+cohen_kappa,secondary,local_qwen3_8b,-0.068587,0.000500,0.001500,True,-0.114129,-0.031164
+cohen_kappa,secondary,gemini_3_5_flash_lite,0.017655,0.166383,0.166383,False,-0.006652,0.043118
+cohen_kappa,secondary,groq_gpt_oss_120b,-0.045802,0.003300,0.006599,True,-0.080444,-0.014414
+accuracy,secondary,local_qwen3_8b,-0.019970,0.005299,0.015898,True,-0.034554,-0.006803
+accuracy,secondary,gemini_3_5_flash_lite,0.016272,0.011699,0.023398,True,0.004267,0.029433
+accuracy,secondary,groq_gpt_oss_120b,-0.017012,0.015498,0.023398,True,-0.030471,-0.003757
+macro_f1,secondary,local_qwen3_8b,-0.034827,0.000400,0.001200,True,-0.058149,-0.015825
+macro_f1,secondary,gemini_3_5_flash_lite,0.011777,0.069593,0.069593,False,-0.000798,0.025198
+macro_f1,secondary,groq_gpt_oss_120b,-0.022658,0.003600,0.007199,True,-0.040016,-0.006868

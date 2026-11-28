@@ -1,0 +1,115 @@
+{
+  "api_calls_made": false,
+  "assignments_sha256": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164",
+  "canonical_sha256": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1",
+  "derived_artifact_sha256": "a9269f7d7071dd3ee3b3d7e919d29d7ff8df6e18f8db435629ce8c64f9714511",
+  "derived_rows": 5408,
+  "experiment_id": "EXP2_FAJC_PREP_0_1B",
+  "frozen_inner_fold_present": true,
+  "frozen_inner_fold_used_for_fajc_partitioning": false,
+  "gold_labels_present_in_development_artifact": true,
+  "gold_labels_used_for_partition_assignment": false,
+  "manifest_status": "PASS",
+  "model_calls_made": false,
+  "note": "Gold labels are intentionally retained in the development/calibration artifact because they are permitted for method development. They must never be used from the corresponding outer-test fold.",
+  "outer_folds": {
+    "0": {
+      "calibration_queries": 150,
+      "calibration_query_share": 0.25,
+      "calibration_sentences": 366,
+      "development_queries": 450,
+      "development_query_share": 0.75,
+      "development_sentences": 712,
+      "method_rows": 1078,
+      "outer_test_context_group_overlap": 0,
+      "outer_test_queries": 150,
+      "outer_test_query_overlap": 0,
+      "outer_test_sentences": 274,
+      "outer_train_queries": 600,
+      "router_target_counts": {
+        "ANI": 179,
+        "CON": 75,
+        "NONE": 824
+      }
+    },
+    "1": {
+      "calibration_queries": 150,
+      "calibration_query_share": 0.25,
+      "calibration_sentences": 364,
+      "development_queries": 450,
+      "development_query_share": 0.75,
+      "development_sentences": 711,
+      "method_rows": 1075,
+      "outer_test_context_group_overlap": 0,
+      "outer_test_queries": 150,
+      "outer_test_query_overlap": 0,
+      "outer_test_sentences": 277,
+      "outer_train_queries": 600,
+      "router_target_counts": {
+        "ANI": 191,
+        "CON": 40,
+        "NONE": 844
+      }
+    },
+    "2": {
+      "calibration_queries": 150,
+      "calibration_query_share": 0.25,
+      "calibration_sentences": 367,
+      "development_queries": 450,
+      "development_query_share": 0.75,
+      "development_sentences": 714,
+      "method_rows": 1081,
+      "outer_test_context_group_overlap": 0,
+      "outer_test_queries": 150,
+      "outer_test_query_overlap": 0,
+      "outer_test_sentences": 271,
+      "outer_train_queries": 600,
+      "router_target_counts": {
+        "ANI": 180,
+        "CON": 82,
+        "NONE": 819
+      }
+    },
+    "3": {
+      "calibration_queries": 150,
+      "calibration_query_share": 0.25,
+      "calibration_sentences": 375,
+      "development_queries": 450,
+      "development_query_share": 0.75,
+      "development_sentences": 716,
+      "method_rows": 1091,
+      "outer_test_context_group_overlap": 0,
+      "outer_test_queries": 150,
+      "outer_test_query_overlap": 0,
+      "outer_test_sentences": 261,
+      "outer_train_queries": 600,
+      "router_target_counts": {
+        "ANI": 195,
+        "CON": 74,
+        "NONE": 822
+      }
+    },
+    "4": {
+      "calibration_queries": 150,
+      "calibration_query_share": 0.25,
+      "calibration_sentences": 370,
+      "development_queries": 450,
+      "development_query_share": 0.75,
+      "development_sentences": 713,
+      "method_rows": 1083,
+      "outer_test_context_group_overlap": 0,
+      "outer_test_queries": 150,
+      "outer_test_query_overlap": 0,
+      "outer_test_sentences": 269,
+      "outer_train_queries": 600,
+      "router_target_counts": {
+        "ANI": 187,
+        "CON": 73,
+        "NONE": 823
+      }
+    }
+  },
+  "problems": [],
+  "raw_artifacts_modified": false,
+  "status": "PASS"
+}

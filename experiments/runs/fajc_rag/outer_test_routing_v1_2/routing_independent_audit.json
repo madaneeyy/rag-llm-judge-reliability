@@ -1,0 +1,71 @@
+{
+  "audit_version": "1.2-independent-routing",
+  "checks_passed": 135,
+  "experiment_id": "EXP4_FAJC_OUTER_TEST_ROUTING_V1_2_AUDIT",
+  "fold_row_counts": {
+    "0": 274,
+    "1": 277,
+    "2": 271,
+    "3": 261,
+    "4": 269
+  },
+  "frozen_thresholds": {
+    "0": 0.52,
+    "1": 0.34,
+    "2": 0.4,
+    "3": 0.38,
+    "4": 0.36
+  },
+  "gold_label_columns_loaded": false,
+  "gold_labels_used": false,
+  "n_routing_rows": 1352,
+  "performance_metrics_calculated": false,
+  "probabilities_independently_recomputed": true,
+  "probability_order": [
+    "ANI",
+    "CON",
+    "NONE"
+  ],
+  "problems": [],
+  "route_counts_by_fold": {
+    "0": {
+      "ANI": 76,
+      "CON": 18,
+      "NONE": 180
+    },
+    "1": {
+      "ANI": 85,
+      "CON": 46,
+      "NONE": 146
+    },
+    "2": {
+      "ANI": 94,
+      "CON": 32,
+      "NONE": 145
+    },
+    "3": {
+      "ANI": 89,
+      "CON": 27,
+      "NONE": 145
+    },
+    "4": {
+      "ANI": 67,
+      "CON": 53,
+      "NONE": 149
+    }
+  },
+  "route_counts_overall": {
+    "ANI": 411,
+    "CON": 176,
+    "NONE": 765
+  },
+  "routing_directory": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\outer_test_routing_v1_2",
+  "routing_manifest_sha256_before_audit": "8b576e0a7a624100f2c8cae7fbb9592c82c18e38986a72019959b6bb9e45c97b",
+  "routing_parquet_sha256": "2c280a21b2c22197e751165832685236c330577a634be7e453fef2076712b916",
+  "routing_rule_recomputed": true,
+  "source_feature_audit_sha256": "674ee17c22da85efbe0797cf92750a0d45a80ebc71e5c83633e7d4cb51119176",
+  "source_feature_manifest_sha256": "5ea50e48bd3b64dded91f1168256c88187a6b6fd49e942d0405b199785894e92",
+  "source_feature_sha256": "84ff1555e4f0ad9a635924e0c96f746eaa7ad82facd3bce5a1139e9afa7a4cb0",
+  "status": "PASS",
+  "verifier_calls_made": false
+}

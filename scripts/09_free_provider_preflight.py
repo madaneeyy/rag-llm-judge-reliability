@@ -22,7 +22,7 @@ Windows PowerShell example:
 or put them in .env and use python-dotenv.
 
 Run from:
-    D:\rag-llm-judge-reliability
+    <PROJECT_ROOT>
 
 Command:
     python scripts\09_free_provider_preflight.py
@@ -38,7 +38,7 @@ from typing import Any
 from dotenv import load_dotenv
 
 
-PROJECT_ROOT = Path(r"D:\rag-llm-judge-reliability")
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 GROQ_MODEL = "openai/gpt-oss-120b"
 GEMINI_MODEL = "gemini-3.8-flash"

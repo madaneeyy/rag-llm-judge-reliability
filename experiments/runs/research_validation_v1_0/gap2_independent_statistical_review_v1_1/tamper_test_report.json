@@ -1,0 +1,122 @@
+{
+  "created_utc": "2026-11-20T15:51:54.233913+00:00",
+  "script_under_test_sha256": "5386b8f48ba29975f03e6d1d307d117af4fa6d2fa767c6740fb22e10b3d71742",
+  "freeze_manifest_sha256": "a2dcbaaaf8555b0a0fb1afa422b753e7aed3549320d93f0d1feecdd9f6792e4c",
+  "scratch_dir_outside_repo": true,
+  "label_values_read": false,
+  "n_tests": 12,
+  "n_failed": 0,
+  "status": "PASS",
+  "tests": [
+    {
+      "test": "T0 untampered freeze verifies",
+      "expected": "verified",
+      "status": "PASS",
+      "n_problems": 0,
+      "problems": []
+    },
+    {
+      "test": "T1 script modified",
+      "expected": "refuse (script_sha256)",
+      "status": "PASS",
+      "n_problems": 2,
+      "problems": [
+        "script_sha256: expected 5386b8f48ba29975f03e6d1d307d117af4fa6d2fa767c6740fb22e10b3d71742, found 49afec7413f4f5e31cacd376761b959cae9f074aef5b901423f0049e2bc241bf",
+        "selftest produced by this script: expected 49afec7413f4f5e31cacd376761b959cae9f074aef5b901423f0049e2bc241bf, found 5386b8f48ba29975f03e6d1d307d117af4fa6d2fa767c6740fb22e10b3d71742"
+      ]
+    },
+    {
+      "test": "T2 protocol modified",
+      "expected": "refuse (protocol_sha256)",
+      "status": "PASS",
+      "n_problems": 1,
+      "problems": [
+        "protocol_sha256: expected 3377e077b48bf9cea8dbdfdfc768e774f959aed66ba0f811c00e6695ad374689, found 34a431b3e8d45a398c1123007f763732e57d280a2581db749d421b5565e3f4e6"
+      ]
+    },
+    {
+      "test": "T3 self-test report modified",
+      "expected": "refuse (selftest_report_sha256)",
+      "status": "PASS",
+      "n_problems": 1,
+      "problems": [
+        "selftest_report_sha256: expected 8d676109f339a04194ef4a9af2d1733c574aab64ffb6d03325e8bc3d441a066a, found 5c5c30fa5fb897c763fe42cbba67ffc32635d95dc7e92e21896bb434b13ad9db"
+      ]
+    },
+    {
+      "test": "T4 preflight report identity hash altered",
+      "expected": "refuse (preflight_report_sha256)",
+      "status": "PASS",
+      "n_problems": 2,
+      "problems": [
+        "preflight_report_sha256: expected b627db418b6a3bc58fd76cd1f881197b0f35527c76d58f1172136960ad9777c7, found fe5903a651405c77de05fbd96ff39af4accbd0887ad505e2707237b1709030d7",
+        "identity hash: preflight vs v1.1 manifest: expected cc689c151fb69d8fe8a19ecb812e7f138939dfbde0133e31bc4ffe98608aaf6c, found dd689c151fb69d8fe8a19ecb812e7f138939dfbde0133e31bc4ffe98608aaf6c"
+      ]
+    },
+    {
+      "test": "T5 manifest identity hash altered",
+      "expected": "refuse (identity hash)",
+      "status": "PASS",
+      "n_problems": 2,
+      "problems": [
+        "identity hash: preflight vs v1.1 manifest: expected 0000000000000000000000000000000000000000000000000000000000000000, found cc689c151fb69d8fe8a19ecb812e7f138939dfbde0133e31bc4ffe98608aaf6c",
+        "identity hash: v1.1 manifest vs frozen v1.0 value: expected cc689c151fb69d8fe8a19ecb812e7f138939dfbde0133e31bc4ffe98608aaf6c, found 0000000000000000000000000000000000000000000000000000000000000000"
+      ]
+    },
+    {
+      "test": "T6 manifest missing one source input",
+      "expected": "refuse (source input set differs)",
+      "status": "PASS",
+      "n_problems": 2,
+      "problems": [
+        "source input set differs: missing=['data/processed/memerag_ext_canonical.parquet'], extra=[]",
+        "source input data/processed/memerag_ext_canonical.parquet: expected None, found 8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1"
+      ]
+    },
+    {
+      "test": "T7 v1.0 freeze manifest modified",
+      "expected": "refuse (v1.0 freeze manifest sha256)",
+      "status": "PASS",
+      "n_problems": 1,
+      "problems": [
+        "v1.0 freeze manifest sha256: expected 9dde0e52a3cb988fee89c73deea672c04923fb95a4f39183c1412d23725c6bf4, found a52974011c932f278762af30d2708849874b9d78cbd41cc8f7608a71a67cbb2d"
+      ]
+    },
+    {
+      "test": "T8 baseline JSONL modified (1 byte appended)",
+      "expected": "refuse (source input experiments/runs/baseline/groq_gpt_oss_120b/outer_fold_3.jsonl)",
+      "status": "PASS",
+      "n_problems": 1,
+      "problems": [
+        "source input experiments/runs/baseline/groq_gpt_oss_120b/outer_fold_3.jsonl: expected 0d867990bf92f3ab93500a2c5c1f1781abd1eadb73880ddb53aee6585b0a7731, found df190bc4d081ebfd515388a72e3db347060f67abf20953e20da7b87eee168571"
+      ]
+    },
+    {
+      "test": "T9 specialist JSONL modified (1 byte appended)",
+      "expected": "refuse (source input experiments/runs/fajc_rag/outer_test_verifiers_v1_2/gemini_3_5_flash_lite/con.jsonl)",
+      "status": "PASS",
+      "n_problems": 1,
+      "problems": [
+        "source input experiments/runs/fajc_rag/outer_test_verifiers_v1_2/gemini_3_5_flash_lite/con.jsonl: expected b9e4f54a18f6ed4572ed340afb3b19fb88ac0bd73faeded53d41d3b3cc726849, found 6fc2d4d64fe8d8bcec38afb6364a55ee3b53b83e83e39eb804b17d832f7cb7d2"
+      ]
+    },
+    {
+      "test": "T10 canonical parquet modified (1 byte appended)",
+      "expected": "refuse (source input data/processed/memerag_ext_canonical.parquet)",
+      "status": "PASS",
+      "n_problems": 1,
+      "problems": [
+        "source input data/processed/memerag_ext_canonical.parquet: expected 8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1, found 363d33e60125a236d6650c3bbc656da423c2e83b237a526adaed48ef18bf398f"
+      ]
+    },
+    {
+      "test": "T11 routing parquet modified (1 byte appended)",
+      "expected": "refuse (source input experiments/runs/fajc_rag/outer_test_routing_v1_2/outer_test_routing.parquet)",
+      "status": "PASS",
+      "n_problems": 1,
+      "problems": [
+        "source input experiments/runs/fajc_rag/outer_test_routing_v1_2/outer_test_routing.parquet: expected 2c280a21b2c22197e751165832685236c330577a634be7e453fef2076712b916, found 51d4f665f60de38bff78916acde3f72c492555c23607f65772c97df1a2e3b3a9"
+      ]
+    }
+  ]
+}

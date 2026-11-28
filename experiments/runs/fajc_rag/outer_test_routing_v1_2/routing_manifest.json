@@ -1,0 +1,123 @@
+{
+  "class_probability_order": [
+    "ANI",
+    "CON",
+    "NONE"
+  ],
+  "created_by": "fajc_outer_test_route_v1_2_fixed.py",
+  "development_feature_sha256": "55daa2b39a29a9884510258a51f90a58131e0a6927d339e822049b6c5b2d5b92",
+  "development_source_sha256": "a9269f7d7071dd3ee3b3d7e919d29d7ff8df6e18f8db435629ce8c64f9714511",
+  "experiment_id": "EXP4_FAJC_OUTER_TEST_ROUTING_V1_2",
+  "features_include_gold_labels": false,
+  "fold_packages": {
+    "0": {
+      "policy_sha256": "9535ba90f2150725c7222702898635dd61f3441600677f245b2eac26ff666197",
+      "router_sha256": "434a5b957521f302f2e9292539026a4906d63b3555b73abdcd4d000124f5f07f",
+      "threshold": 0.52
+    },
+    "1": {
+      "policy_sha256": "a0a2904c60ec175c939e9c2a88d4a434a62a6a341d056016f6041cc8e529018d",
+      "router_sha256": "ce3c3e2dad21e51901de9f562f9bcf6411366ca94f4aa359b465dab5f9005989",
+      "threshold": 0.34
+    },
+    "2": {
+      "policy_sha256": "a445094e76062c55228ff93226998dd73eef00a7698722b006d198e884b30f94",
+      "router_sha256": "f010327cab81811dbeec0b4e4b562f279b5a3e56405b07af92be512a7e722e08",
+      "threshold": 0.4
+    },
+    "3": {
+      "policy_sha256": "ffc1941aab5b74fca0007ffcd14e373b05005cedcd297ba47bee7ac40762ef71",
+      "router_sha256": "b1e66c4fb0c21977a76f2cd944add7e39e0dd8c53c4a186c3c47889b6101b7bd",
+      "threshold": 0.38
+    },
+    "4": {
+      "policy_sha256": "9b6031476713498280a571a84dc88fabfae155d34772f97493241753c192d6f9",
+      "router_sha256": "7c7fad4b6830bb0c38d1918e2b89fa3adcc509f2769f27fcd3a86eca6978d745",
+      "threshold": 0.36
+    }
+  },
+  "fold_row_counts": {
+    "0": 274,
+    "1": 277,
+    "2": 271,
+    "3": 261,
+    "4": 269
+  },
+  "frozen_thresholds": {
+    "0": 0.52,
+    "1": 0.34,
+    "2": 0.4,
+    "3": 0.38,
+    "4": 0.36
+  },
+  "gold_label_columns_loaded": false,
+  "gold_labels_used_for_routing": false,
+  "independent_audit_json": "routing_independent_audit.json",
+  "independent_audit_json_sha256": "18b39f260f2debc88a5105a4fc2ccb1db5eea1c1c5e5cb27bd6d859eb02356d7",
+  "independent_audit_markdown": "routing_independent_audit.md",
+  "independent_audit_probabilities_recomputed": true,
+  "independent_audit_status": "PASS",
+  "mode": "outer_test",
+  "n_queries": 750,
+  "n_sentence_rows": 1352,
+  "outer_test_labels_or_predictions_used": false,
+  "output_columns": [
+    "outer_fold",
+    "language",
+    "query_id",
+    "sentence_id",
+    "query_key",
+    "context_group_id",
+    "nli_record_id",
+    "p_ani",
+    "p_con",
+    "p_none",
+    "max_special_probability",
+    "frozen_threshold",
+    "routing_decision",
+    "route_reason",
+    "policy_sha256",
+    "router_sha256",
+    "nli_record_id_source_row_index"
+  ],
+  "output_file": "outer_test_routing.parquet",
+  "output_file_sha256": "2c280a21b2c22197e751165832685236c330577a634be7e453fef2076712b916",
+  "performance_metrics_calculated": false,
+  "routing_decision_counts_by_fold": {
+    "0": {
+      "ANI": 76,
+      "CON": 18,
+      "NONE": 180
+    },
+    "1": {
+      "ANI": 85,
+      "CON": 46,
+      "NONE": 146
+    },
+    "2": {
+      "ANI": 94,
+      "CON": 32,
+      "NONE": 145
+    },
+    "3": {
+      "ANI": 89,
+      "CON": 27,
+      "NONE": 145
+    },
+    "4": {
+      "ANI": 67,
+      "CON": 53,
+      "NONE": 149
+    }
+  },
+  "routing_rule": "if max(P_ANI,P_CON) >= threshold route to argmax(ANI,CON); otherwise NONE",
+  "source_feature_audit_sha256": "674ee17c22da85efbe0797cf92750a0d45a80ebc71e5c83633e7d4cb51119176",
+  "source_feature_dir": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\outer_test_nli_features_v1_2",
+  "source_feature_file": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\outer_test_nli_features_v1_2\\nli_features.parquet",
+  "source_feature_manifest_sha256": "5ea50e48bd3b64dded91f1168256c88187a6b6fd49e942d0405b199785894e92",
+  "source_feature_sha256": "84ff1555e4f0ad9a635924e0c96f746eaa7ad82facd3bce5a1139e9afa7a4cb0",
+  "specialist_verifier_calls_made": false,
+  "split_assignments_sha256": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164",
+  "split_manifest_sha256": "d0cc15735962edcf077ef08666746aa12039590a46049067f85095fc30461870",
+  "status": "OUTER_TEST_ROUTING_AUDITED_PASS"
+}

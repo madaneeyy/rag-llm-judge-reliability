@@ -1,0 +1,1306 @@
+{
+  "audit_name": "FAJC outer-test CON specialist verifier independent audit v1.0",
+  "experiment_id": "EXP4_FAJC_OUTER_TEST_SPECIALIST_VERIFIERS_V1_2",
+  "verifier": "con",
+  "route_required": "CON",
+  "prompt_version": "fajc-con-v0-development",
+  "prompt_instruction_sha256": "03136fe8aa89f55676c7758d65b313264f7326f5136c2e6ff421e75c0c1445d3",
+  "schema_version": "fajc-verifier-schema-v1",
+  "expected_routed_rows": 176,
+  "expected_keys_sha256": "3012eca473d544a475b7370583c3f311236241da6c4c2d3686c98eaa8d608ef8",
+  "routing_manifest_sha256": "04930e25a2f259d411d4311cb28314604c1fc17e49ba83749db321947efd24bf",
+  "routing_parquet_sha256": "2c280a21b2c22197e751165832685236c330577a634be7e453fef2076712b916",
+  "source_input_hashes": {
+    "routing_parquet_sha256": "2c280a21b2c22197e751165832685236c330577a634be7e453fef2076712b916",
+    "routing_manifest_sha256": "04930e25a2f259d411d4311cb28314604c1fc17e49ba83749db321947efd24bf",
+    "routing_audit_sha256": "18b39f260f2debc88a5105a4fc2ccb1db5eea1c1c5e5cb27bd6d859eb02356d7",
+    "feature_parquet_sha256": "84ff1555e4f0ad9a635924e0c96f746eaa7ad82facd3bce5a1139e9afa7a4cb0",
+    "feature_manifest_sha256": "5ea50e48bd3b64dded91f1168256c88187a6b6fd49e942d0405b199785894e92",
+    "feature_audit_sha256": "674ee17c22da85efbe0797cf92750a0d45a80ebc71e5c83633e7d4cb51119176",
+    "canonical_parquet_sha256": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1",
+    "query_index_sha256": "b78b53349ad05096e9769fdc8521ce92459c78a481251d863f2184508f56a9f2",
+    "split_assignments_sha256": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164",
+    "split_manifest_sha256": "d0cc15735962edcf077ef08666746aa12039590a46049067f85095fc30461870",
+    "dev_cal_sha256": "a9269f7d7071dd3ee3b3d7e919d29d7ff8df6e18f8db435629ce8c64f9714511",
+    "qwen_runner_source_sha256": "9fffb9dbba608c4e5b082426c33d8b2402bb26752c9f95a847373ca733675b44",
+    "hosted_runner_source_sha256": "c9cce264038bbab29d586b96d6b338cbf548ac4e2ab0a291dc6eb7930e7389e4"
+  },
+  "fold_distribution": {
+    "0": 18,
+    "1": 46,
+    "2": 32,
+    "3": 27,
+    "4": 53
+  },
+  "judge_results": {
+    "local_qwen3_8b": {
+      "judge_id": "local_qwen3_8b",
+      "provider": "ollama",
+      "model": "qwen3:8b",
+      "jsonl_path": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\outer_test_verifiers_v1_2\\local_qwen3_8b\\con.jsonl",
+      "jsonl_sha256": "b017e3b6c59493ad7eaba37d445c053ab61a61600f8d6517b382ef2fcb2e8344",
+      "manifest_path": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\outer_test_verifiers_v1_2\\local_qwen3_8b\\con_manifest.json",
+      "manifest_sha256": "3917c0db9e418e590563a6fc51f8f66bce78bb9f5b59606421aaebeaf1295208",
+      "total_jsonl_records": 176,
+      "successful_judgments": 176,
+      "unique_successful_identities": 176,
+      "failure_history_records": 0,
+      "failure_history_by_type": {},
+      "failures_without_successful_recovery": 0,
+      "duplicate_successful_records": 0,
+      "missing_successful_identities": 0
+    },
+    "gemini_3_5_flash_lite": {
+      "judge_id": "gemini_3_5_flash_lite",
+      "provider": "google_gemini",
+      "model": "gemini-3.5-flash-lite",
+      "jsonl_path": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\outer_test_verifiers_v1_2\\gemini_3_5_flash_lite\\con.jsonl",
+      "jsonl_sha256": "b9e4f54a18f6ed4572ed340afb3b19fb88ac0bd73faeded53d41d3b3cc726849",
+      "manifest_path": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\outer_test_verifiers_v1_2\\gemini_3_5_flash_lite\\con_manifest.json",
+      "manifest_sha256": "730a9fb12001b6b2a722ae776a6542061ac288e8a6dbaa31dc7cfd00484103c3",
+      "total_jsonl_records": 177,
+      "successful_judgments": 176,
+      "unique_successful_identities": 176,
+      "failure_history_records": 1,
+      "failure_history_by_type": {
+        "RuntimeError": 1
+      },
+      "failures_without_successful_recovery": 0,
+      "duplicate_successful_records": 0,
+      "missing_successful_identities": 0
+    },
+    "groq_gpt_oss_120b": {
+      "judge_id": "groq_gpt_oss_120b",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "jsonl_path": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\outer_test_verifiers_v1_2\\groq_gpt_oss_120b\\con.jsonl",
+      "jsonl_sha256": "a9f26e880c7d7a66aad5b7461f09ae20dbc8825e9470f02c699a3dbf994f3841",
+      "manifest_path": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\outer_test_verifiers_v1_2\\groq_gpt_oss_120b\\con_manifest.json",
+      "manifest_sha256": "8ba5fa066fdb99a1aac445f55c404385c9e32c228b061f883b02a7f8431ba6c2",
+      "total_jsonl_records": 179,
+      "successful_judgments": 176,
+      "unique_successful_identities": 176,
+      "failure_history_records": 3,
+      "failure_history_by_type": {
+        "RuntimeError": 2,
+        "ProviderQuotaExhausted": 1
+      },
+      "failures_without_successful_recovery": 0,
+      "duplicate_successful_records": 0,
+      "missing_successful_identities": 0
+    }
+  },
+  "checks_total": 241,
+  "checks_passed": 241,
+  "checks_failed": 0,
+  "problems": [],
+  "status": "PASS",
+  "created_utc": "2026-11-20T10:31:48Z",
+  "checks": [
+    {
+      "name": "All required source and CON output files present",
+      "status": "PASS",
+      "detail": "all files found"
+    },
+    {
+      "name": "Routing manifest audited PASS",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Routing independent audit PASS",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "NLI feature manifest audited PASS",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "NLI feature independent audit PASS",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "CON route count is 176",
+      "status": "PASS",
+      "detail": "176"
+    },
+    {
+      "name": "CON identity keys are unique",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "CON fold distribution",
+      "status": "PASS",
+      "detail": "{0: 18, 1: 46, 2: 32, 3: 27, 4: 53}"
+    },
+    {
+      "name": "Recomputed expected identity hash",
+      "status": "PASS",
+      "detail": "3012eca473d544a475b7370583c3f311236241da6c4c2d3686c98eaa8d608ef8"
+    },
+    {
+      "name": "Recomputed source input hashes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "local_qwen3_8b: manifest experiment_id",
+      "status": "PASS",
+      "detail": "observed='EXP4_FAJC_OUTER_TEST_SPECIALIST_VERIFIERS_V1_2'; expected='EXP4_FAJC_OUTER_TEST_SPECIALIST_VERIFIERS_V1_2'"
+    },
+    {
+      "name": "local_qwen3_8b: manifest run_mode",
+      "status": "PASS",
+      "detail": "observed='outer_test'; expected='outer_test'"
+    },
+    {
+      "name": "local_qwen3_8b: manifest judge_id",
+      "status": "PASS",
+      "detail": "observed='local_qwen3_8b'; expected='local_qwen3_8b'"
+    },
+    {
+      "name": "local_qwen3_8b: manifest provider",
+      "status": "PASS",
+      "detail": "observed='ollama'; expected='ollama'"
+    },
+    {
+      "name": "local_qwen3_8b: manifest model",
+      "status": "PASS",
+      "detail": "observed='qwen3:8b'; expected='qwen3:8b'"
+    },
+    {
+      "name": "local_qwen3_8b: manifest verifier",
+      "status": "PASS",
+      "detail": "observed='con'; expected='con'"
+    },
+    {
+      "name": "local_qwen3_8b: manifest route_required",
+      "status": "PASS",
+      "detail": "observed='CON'; expected='CON'"
+    },
+    {
+      "name": "local_qwen3_8b: manifest prompt_version",
+      "status": "PASS",
+      "detail": "observed='fajc-con-v0-development'; expected='fajc-con-v0-development'"
+    },
+    {
+      "name": "local_qwen3_8b: manifest prompt_instruction_sha256",
+      "status": "PASS",
+      "detail": "observed='03136fe8aa89f55676c7758d65b313264f7326f5136c2e6ff421e75c0c1445d3'; expected='03136fe8aa89f55676c7758d65b313264f7326f5136c2e6ff421e75c0c1445d3'"
+    },
+    {
+      "name": "local_qwen3_8b: manifest schema_version",
+      "status": "PASS",
+      "detail": "observed='fajc-verifier-schema-v1'; expected='fajc-verifier-schema-v1'"
+    },
+    {
+      "name": "local_qwen3_8b: manifest seed",
+      "status": "PASS",
+      "detail": "observed=42; expected=42"
+    },
+    {
+      "name": "local_qwen3_8b: manifest temperature",
+      "status": "PASS",
+      "detail": "observed=0; expected=0"
+    },
+    {
+      "name": "local_qwen3_8b: manifest expected_routed_rows",
+      "status": "PASS",
+      "detail": "observed=176; expected=176"
+    },
+    {
+      "name": "local_qwen3_8b: manifest expected_keys_sha256",
+      "status": "PASS",
+      "detail": "observed='3012eca473d544a475b7370583c3f311236241da6c4c2d3686c98eaa8d608ef8'; expected='3012eca473d544a475b7370583c3f311236241da6c4c2d3686c98eaa8d608ef8'"
+    },
+    {
+      "name": "local_qwen3_8b: manifest routing_distribution_for_this_verifier",
+      "status": "PASS",
+      "detail": "observed={'0': 18, '1': 46, '2': 32, '3': 27, '4': 53}; expected={'0': 18, '1': 46, '2': 32, '3': 27, '4': 53}"
+    },
+    {
+      "name": "local_qwen3_8b: manifest routing_manifest_sha256",
+      "status": "PASS",
+      "detail": "observed='04930e25a2f259d411d4311cb28314604c1fc17e49ba83749db321947efd24bf'; expected='04930e25a2f259d411d4311cb28314604c1fc17e49ba83749db321947efd24bf'"
+    },
+    {
+      "name": "local_qwen3_8b: manifest gold_label_columns_loaded",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "local_qwen3_8b: manifest gold_labels_sent_to_provider",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "local_qwen3_8b: manifest gold_labels_used_for_routing",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "local_qwen3_8b: manifest calibration_rows_sent_to_provider",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "local_qwen3_8b: manifest outer_test_inputs_sent_to_provider",
+      "status": "PASS",
+      "detail": "observed=True; expected=True"
+    },
+    {
+      "name": "local_qwen3_8b: manifest outer_test_labels_or_predictions_sent_to_provider",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "local_qwen3_8b: manifest tools_enabled",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "local_qwen3_8b: manifest web_search_enabled",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "local_qwen3_8b: manifest external_retrieval_enabled",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "local_qwen3_8b: manifest status",
+      "status": "PASS",
+      "detail": "OUTER_TEST_VERIFIER_COMPLETE_PENDING_INDEPENDENT_AUDIT"
+    },
+    {
+      "name": "local_qwen3_8b: manifest successful count",
+      "status": "PASS",
+      "detail": "176"
+    },
+    {
+      "name": "local_qwen3_8b: manifest remaining count",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "name": "local_qwen3_8b: manifest input hashes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "local_qwen3_8b: manifest output path",
+      "status": "PASS",
+      "detail": "observed=<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\outer_test_verifiers_v1_2\\local_qwen3_8b\\con.jsonl; expected=<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\outer_test_verifiers_v1_2\\local_qwen3_8b\\con.jsonl"
+    },
+    {
+      "name": "local_qwen3_8b: no malformed/unexpected identities",
+      "status": "PASS",
+      "detail": "none"
+    },
+    {
+      "name": "local_qwen3_8b: only judgment-success/failure record types",
+      "status": "PASS",
+      "detail": "none"
+    },
+    {
+      "name": "local_qwen3_8b: successful judgment count",
+      "status": "PASS",
+      "detail": "176"
+    },
+    {
+      "name": "local_qwen3_8b: exact successful route coverage",
+      "status": "PASS",
+      "detail": "missing=0; unexpected=0"
+    },
+    {
+      "name": "local_qwen3_8b: zero duplicate successful records",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "name": "local_qwen3_8b: failed attempts all recovered",
+      "status": "PASS",
+      "detail": "all have successful final judgment"
+    },
+    {
+      "name": "local_qwen3_8b: failures precede successful recovery",
+      "status": "PASS",
+      "detail": "all recovered chronologically"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest experiment_id",
+      "status": "PASS",
+      "detail": "observed='EXP4_FAJC_OUTER_TEST_SPECIALIST_VERIFIERS_V1_2'; expected='EXP4_FAJC_OUTER_TEST_SPECIALIST_VERIFIERS_V1_2'"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest run_mode",
+      "status": "PASS",
+      "detail": "observed='outer_test'; expected='outer_test'"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest judge_id",
+      "status": "PASS",
+      "detail": "observed='gemini_3_5_flash_lite'; expected='gemini_3_5_flash_lite'"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest provider",
+      "status": "PASS",
+      "detail": "observed='google_gemini'; expected='google_gemini'"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest model",
+      "status": "PASS",
+      "detail": "observed='gemini-3.5-flash-lite'; expected='gemini-3.5-flash-lite'"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest verifier",
+      "status": "PASS",
+      "detail": "observed='con'; expected='con'"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest route_required",
+      "status": "PASS",
+      "detail": "observed='CON'; expected='CON'"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest prompt_version",
+      "status": "PASS",
+      "detail": "observed='fajc-con-v0-development'; expected='fajc-con-v0-development'"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest prompt_instruction_sha256",
+      "status": "PASS",
+      "detail": "observed='03136fe8aa89f55676c7758d65b313264f7326f5136c2e6ff421e75c0c1445d3'; expected='03136fe8aa89f55676c7758d65b313264f7326f5136c2e6ff421e75c0c1445d3'"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest schema_version",
+      "status": "PASS",
+      "detail": "observed='fajc-verifier-schema-v1'; expected='fajc-verifier-schema-v1'"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest seed",
+      "status": "PASS",
+      "detail": "observed=42; expected=42"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest temperature",
+      "status": "PASS",
+      "detail": "observed=0; expected=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest expected_routed_rows",
+      "status": "PASS",
+      "detail": "observed=176; expected=176"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest expected_keys_sha256",
+      "status": "PASS",
+      "detail": "observed='3012eca473d544a475b7370583c3f311236241da6c4c2d3686c98eaa8d608ef8'; expected='3012eca473d544a475b7370583c3f311236241da6c4c2d3686c98eaa8d608ef8'"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest routing_distribution_for_this_verifier",
+      "status": "PASS",
+      "detail": "observed={'0': 18, '1': 46, '2': 32, '3': 27, '4': 53}; expected={'0': 18, '1': 46, '2': 32, '3': 27, '4': 53}"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest routing_manifest_sha256",
+      "status": "PASS",
+      "detail": "observed='04930e25a2f259d411d4311cb28314604c1fc17e49ba83749db321947efd24bf'; expected='04930e25a2f259d411d4311cb28314604c1fc17e49ba83749db321947efd24bf'"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest gold_label_columns_loaded",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest gold_labels_sent_to_provider",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest gold_labels_used_for_routing",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest calibration_rows_sent_to_provider",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest outer_test_inputs_sent_to_provider",
+      "status": "PASS",
+      "detail": "observed=True; expected=True"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest outer_test_labels_or_predictions_sent_to_provider",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest tools_enabled",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest web_search_enabled",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest external_retrieval_enabled",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest status",
+      "status": "PASS",
+      "detail": "OUTER_TEST_VERIFIER_COMPLETE_PENDING_INDEPENDENT_AUDIT"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest successful count",
+      "status": "PASS",
+      "detail": "176"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest remaining count",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest input hashes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "gemini_3_5_flash_lite: manifest output path",
+      "status": "PASS",
+      "detail": "observed=<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\outer_test_verifiers_v1_2\\gemini_3_5_flash_lite\\con.jsonl; expected=<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\outer_test_verifiers_v1_2\\gemini_3_5_flash_lite\\con.jsonl"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: no malformed/unexpected identities",
+      "status": "PASS",
+      "detail": "none"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: only judgment-success/failure record types",
+      "status": "PASS",
+      "detail": "none"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: successful judgment count",
+      "status": "PASS",
+      "detail": "176"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: exact successful route coverage",
+      "status": "PASS",
+      "detail": "missing=0; unexpected=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: zero duplicate successful records",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: failed attempts all recovered",
+      "status": "PASS",
+      "detail": "all have successful final judgment"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: failures precede successful recovery",
+      "status": "PASS",
+      "detail": "all recovered chronologically"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest experiment_id",
+      "status": "PASS",
+      "detail": "observed='EXP4_FAJC_OUTER_TEST_SPECIALIST_VERIFIERS_V1_2'; expected='EXP4_FAJC_OUTER_TEST_SPECIALIST_VERIFIERS_V1_2'"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest run_mode",
+      "status": "PASS",
+      "detail": "observed='outer_test'; expected='outer_test'"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest judge_id",
+      "status": "PASS",
+      "detail": "observed='groq_gpt_oss_120b'; expected='groq_gpt_oss_120b'"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest provider",
+      "status": "PASS",
+      "detail": "observed='groq'; expected='groq'"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest model",
+      "status": "PASS",
+      "detail": "observed='openai/gpt-oss-120b'; expected='openai/gpt-oss-120b'"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest verifier",
+      "status": "PASS",
+      "detail": "observed='con'; expected='con'"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest route_required",
+      "status": "PASS",
+      "detail": "observed='CON'; expected='CON'"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest prompt_version",
+      "status": "PASS",
+      "detail": "observed='fajc-con-v0-development'; expected='fajc-con-v0-development'"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest prompt_instruction_sha256",
+      "status": "PASS",
+      "detail": "observed='03136fe8aa89f55676c7758d65b313264f7326f5136c2e6ff421e75c0c1445d3'; expected='03136fe8aa89f55676c7758d65b313264f7326f5136c2e6ff421e75c0c1445d3'"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest schema_version",
+      "status": "PASS",
+      "detail": "observed='fajc-verifier-schema-v1'; expected='fajc-verifier-schema-v1'"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest seed",
+      "status": "PASS",
+      "detail": "observed=42; expected=42"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest temperature",
+      "status": "PASS",
+      "detail": "observed=0; expected=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest expected_routed_rows",
+      "status": "PASS",
+      "detail": "observed=176; expected=176"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest expected_keys_sha256",
+      "status": "PASS",
+      "detail": "observed='3012eca473d544a475b7370583c3f311236241da6c4c2d3686c98eaa8d608ef8'; expected='3012eca473d544a475b7370583c3f311236241da6c4c2d3686c98eaa8d608ef8'"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest routing_distribution_for_this_verifier",
+      "status": "PASS",
+      "detail": "observed={'0': 18, '1': 46, '2': 32, '3': 27, '4': 53}; expected={'0': 18, '1': 46, '2': 32, '3': 27, '4': 53}"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest routing_manifest_sha256",
+      "status": "PASS",
+      "detail": "observed='04930e25a2f259d411d4311cb28314604c1fc17e49ba83749db321947efd24bf'; expected='04930e25a2f259d411d4311cb28314604c1fc17e49ba83749db321947efd24bf'"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest gold_label_columns_loaded",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest gold_labels_sent_to_provider",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest gold_labels_used_for_routing",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest calibration_rows_sent_to_provider",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest outer_test_inputs_sent_to_provider",
+      "status": "PASS",
+      "detail": "observed=True; expected=True"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest outer_test_labels_or_predictions_sent_to_provider",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest tools_enabled",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest web_search_enabled",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest external_retrieval_enabled",
+      "status": "PASS",
+      "detail": "observed=False; expected=False"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest status",
+      "status": "PASS",
+      "detail": "OUTER_TEST_VERIFIER_COMPLETE_PENDING_INDEPENDENT_AUDIT"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest successful count",
+      "status": "PASS",
+      "detail": "176"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest remaining count",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest input hashes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "groq_gpt_oss_120b: manifest output path",
+      "status": "PASS",
+      "detail": "observed=<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\outer_test_verifiers_v1_2\\groq_gpt_oss_120b\\con.jsonl; expected=<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\outer_test_verifiers_v1_2\\groq_gpt_oss_120b\\con.jsonl"
+    },
+    {
+      "name": "groq_gpt_oss_120b: no malformed/unexpected identities",
+      "status": "PASS",
+      "detail": "none"
+    },
+    {
+      "name": "groq_gpt_oss_120b: only judgment-success/failure record types",
+      "status": "PASS",
+      "detail": "none"
+    },
+    {
+      "name": "groq_gpt_oss_120b: successful judgment count",
+      "status": "PASS",
+      "detail": "176"
+    },
+    {
+      "name": "groq_gpt_oss_120b: exact successful route coverage",
+      "status": "PASS",
+      "detail": "missing=0; unexpected=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: zero duplicate successful records",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: failed attempts all recovered",
+      "status": "PASS",
+      "detail": "all have successful final judgment"
+    },
+    {
+      "name": "groq_gpt_oss_120b: failures precede successful recovery",
+      "status": "PASS",
+      "detail": "all recovered chronologically"
+    },
+    {
+      "name": "local_qwen3_8b: success record: judge/verifier identity",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: prompt/schema version",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: provider/model",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: experiment id",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: gold_labels_sent_to_provider",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: outer_test_inputs_sent_to_provider",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: outer_test_labels_or_predictions_sent_to_provider",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: gold_label_columns_loaded",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: calibration_rows_sent_to_provider",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: tools_enabled",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: web_search_enabled",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: external_retrieval_enabled",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: successful verdict validity",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: successful rationale nonempty",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: successful route provenance query_key",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: successful route provenance context_group_id",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: successful route provenance routing_decision",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: successful route provenance frozen_threshold",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: successful route provenance policy_sha256",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: successful route provenance router_sha256",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: successful outer fold field",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: successful seed/temperature",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: no label-derived record fields",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: successful timestamp valid",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: input schema",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: question/candidate nonempty",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: exactly five nonempty context passages",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: prompt strings present",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: frozen CON instruction hash",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: full request prompt hash",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: Qwen prompt composition",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: no routing/gold metadata in prompt",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: context passage hashes",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "local_qwen3_8b: success record: no label/routing fields in provider input object",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: judge/verifier identity",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: prompt/schema version",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: provider/model",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: experiment id",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: gold_labels_sent_to_provider",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: outer_test_inputs_sent_to_provider",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: outer_test_labels_or_predictions_sent_to_provider",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: gold_label_columns_loaded",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: calibration_rows_sent_to_provider",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: tools_enabled",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: web_search_enabled",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: external_retrieval_enabled",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: successful verdict validity",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: successful rationale nonempty",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: successful route provenance query_key",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: successful route provenance context_group_id",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: successful route provenance routing_decision",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: successful route provenance frozen_threshold",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: successful route provenance policy_sha256",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: successful route provenance router_sha256",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: successful outer fold field",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: successful seed/temperature",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: no label-derived record fields",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: successful timestamp valid",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: input schema",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: question/candidate nonempty",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: exactly five nonempty context passages",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: prompt strings present",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: frozen CON instruction hash",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: full request prompt hash",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: hosted prompt composition",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: no routing/gold metadata in prompt",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: context passage hashes",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: success record: no label/routing fields in provider input object",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: failure record: judge/verifier identity",
+      "status": "PASS",
+      "detail": "checked=1; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: failure record: prompt/schema version",
+      "status": "PASS",
+      "detail": "checked=1; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: failure record: provider/model",
+      "status": "PASS",
+      "detail": "checked=1; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: failure record: experiment id",
+      "status": "PASS",
+      "detail": "checked=1; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: failure record: gold_labels_sent_to_provider",
+      "status": "PASS",
+      "detail": "checked=1; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: failure record: outer_test_inputs_sent_to_provider",
+      "status": "PASS",
+      "detail": "checked=1; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: failure record: outer_test_labels_or_predictions_sent_to_provider",
+      "status": "PASS",
+      "detail": "checked=1; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: failure error information",
+      "status": "PASS",
+      "detail": "checked=1; failures=0"
+    },
+    {
+      "name": "gemini_3_5_flash_lite: failure timestamp valid",
+      "status": "PASS",
+      "detail": "checked=1; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: judge/verifier identity",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: prompt/schema version",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: provider/model",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: experiment id",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: gold_labels_sent_to_provider",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: outer_test_inputs_sent_to_provider",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: outer_test_labels_or_predictions_sent_to_provider",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: gold_label_columns_loaded",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: calibration_rows_sent_to_provider",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: tools_enabled",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: web_search_enabled",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: external_retrieval_enabled",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: successful verdict validity",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: successful rationale nonempty",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: successful route provenance query_key",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: successful route provenance context_group_id",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: successful route provenance routing_decision",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: successful route provenance frozen_threshold",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: successful route provenance policy_sha256",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: successful route provenance router_sha256",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: successful outer fold field",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: successful seed/temperature",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: no label-derived record fields",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: successful timestamp valid",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: input schema",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: question/candidate nonempty",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: exactly five nonempty context passages",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: prompt strings present",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: frozen CON instruction hash",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: full request prompt hash",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: hosted prompt composition",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: no routing/gold metadata in prompt",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: context passage hashes",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: success record: no label/routing fields in provider input object",
+      "status": "PASS",
+      "detail": "checked=176; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: failure record: judge/verifier identity",
+      "status": "PASS",
+      "detail": "checked=3; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: failure record: prompt/schema version",
+      "status": "PASS",
+      "detail": "checked=3; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: failure record: provider/model",
+      "status": "PASS",
+      "detail": "checked=3; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: failure record: experiment id",
+      "status": "PASS",
+      "detail": "checked=3; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: failure record: gold_labels_sent_to_provider",
+      "status": "PASS",
+      "detail": "checked=3; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: failure record: outer_test_inputs_sent_to_provider",
+      "status": "PASS",
+      "detail": "checked=3; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: failure record: outer_test_labels_or_predictions_sent_to_provider",
+      "status": "PASS",
+      "detail": "checked=3; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: failure error information",
+      "status": "PASS",
+      "detail": "checked=3; failures=0"
+    },
+    {
+      "name": "groq_gpt_oss_120b: failure timestamp valid",
+      "status": "PASS",
+      "detail": "checked=3; failures=0"
+    }
+  ]
+}

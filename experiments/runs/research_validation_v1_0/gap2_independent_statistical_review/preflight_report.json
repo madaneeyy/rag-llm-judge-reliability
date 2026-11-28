@@ -1,0 +1,1226 @@
+{
+  "mode": "preflight",
+  "created_utc": "2026-11-20T13:08:40Z",
+  "script_sha256": "219a02975025ea8bdf4efd4a3517eb74f8d185306781cbd0f54018ea186eb7ec",
+  "metrics_computed": false,
+  "prediction_vs_gold_comparisons": false,
+  "n_checks": 180,
+  "n_failed": 0,
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "sha256_canonical_matches_contract",
+      "status": "PASS",
+      "detail": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1"
+    },
+    {
+      "check": "sha256_assignments_matches_contract",
+      "status": "PASS",
+      "detail": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164"
+    },
+    {
+      "check": "sha256_routing_matches_contract",
+      "status": "PASS",
+      "detail": "2c280a21b2c22197e751165832685236c330577a634be7e453fef2076712b916"
+    },
+    {
+      "check": "sha256_contract_json_matches_erratum",
+      "status": "PASS",
+      "detail": "d48b5946f2658c67bf133ed709f556aa9a339007d4845f1af24472a2689a77bb"
+    },
+    {
+      "check": "sha256_contract_md_matches_erratum",
+      "status": "PASS",
+      "detail": "ea3622496ea554646f532a440fc421b073ad4929162a2dd4e69c17fe3c02772e"
+    },
+    {
+      "check": "contract_status_frozen",
+      "status": "PASS"
+    },
+    {
+      "check": "contract_rule_is_REPLACE_V1",
+      "status": "PASS"
+    },
+    {
+      "check": "contract_ci_settings_match_locked",
+      "status": "PASS"
+    },
+    {
+      "check": "contract_perm_settings_match_locked",
+      "status": "PASS"
+    },
+    {
+      "check": "contract_expected_counts_match_locked",
+      "status": "PASS"
+    },
+    {
+      "check": "routing_manifest_status",
+      "status": "PASS",
+      "detail": "OUTER_TEST_ROUTING_AUDITED_PASS"
+    },
+    {
+      "check": "routing_audit_pass_0_problems",
+      "status": "PASS"
+    },
+    {
+      "check": "nli_feature_audit_pass_0_failed_0_problems",
+      "status": "PASS"
+    },
+    {
+      "check": "ANI_verifier_audit_pass_0_failed_0_problems",
+      "status": "PASS"
+    },
+    {
+      "check": "ANI_audit_instruction_sha_matches_contract",
+      "status": "PASS"
+    },
+    {
+      "check": "CON_verifier_audit_pass_0_failed_0_problems",
+      "status": "PASS"
+    },
+    {
+      "check": "CON_audit_instruction_sha_matches_contract",
+      "status": "PASS"
+    },
+    {
+      "check": "canonical_rows_1352",
+      "status": "PASS",
+      "detail": 1352
+    },
+    {
+      "check": "canonical_query_id_is_string",
+      "status": "PASS"
+    },
+    {
+      "check": "canonical_sentence_id_integer_dtype",
+      "status": "PASS",
+      "detail": "int64"
+    },
+    {
+      "check": "canonical_language_already_normalised",
+      "status": "PASS"
+    },
+    {
+      "check": "canonical_sentence_key_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "gold_value_set_and_counts_match_contract",
+      "status": "PASS",
+      "detail": {
+        "Supported": 986,
+        "Not Supported": 366
+      }
+    },
+    {
+      "check": "fine_grained_no_missing",
+      "status": "PASS"
+    },
+    {
+      "check": "assignments_rows_750",
+      "status": "PASS",
+      "detail": 750
+    },
+    {
+      "check": "assignments_query_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "assignments_query_key_formula",
+      "status": "PASS"
+    },
+    {
+      "check": "assignments_fold_values",
+      "status": "PASS"
+    },
+    {
+      "check": "assignments_150_queries_per_fold",
+      "status": "PASS",
+      "detail": {
+        "0": 150,
+        "1": 150,
+        "2": 150,
+        "3": 150,
+        "4": 150
+      }
+    },
+    {
+      "check": "context_groups_736",
+      "status": "PASS",
+      "detail": 736
+    },
+    {
+      "check": "context_group_within_single_fold",
+      "status": "PASS"
+    },
+    {
+      "check": "every_sentence_has_fold",
+      "status": "PASS"
+    },
+    {
+      "check": "assignment_n_sentence_rows_consistent",
+      "status": "PASS"
+    },
+    {
+      "check": "all_750_queries_have_sentences",
+      "status": "PASS"
+    },
+    {
+      "check": "rows_per_fold_match_contract",
+      "status": "PASS",
+      "detail": {
+        "0": 274,
+        "1": 277,
+        "2": 271,
+        "3": 261,
+        "4": 269
+      }
+    },
+    {
+      "check": "query_cluster_within_single_fold",
+      "status": "PASS"
+    },
+    {
+      "check": "routing_rows_1352",
+      "status": "PASS",
+      "detail": 1352
+    },
+    {
+      "check": "routing_query_id_is_string",
+      "status": "PASS"
+    },
+    {
+      "check": "routing_sentence_id_integer_dtype",
+      "status": "PASS"
+    },
+    {
+      "check": "routing_key_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "routing_keys_equal_canonical_keys",
+      "status": "PASS",
+      "detail": {
+        "left_only": 0,
+        "right_only": 0
+      }
+    },
+    {
+      "check": "routing_fold_equals_split_fold",
+      "status": "PASS"
+    },
+    {
+      "check": "routing_query_key_equals_split",
+      "status": "PASS"
+    },
+    {
+      "check": "routing_context_group_equals_split",
+      "status": "PASS"
+    },
+    {
+      "check": "routing_values_allowed",
+      "status": "PASS"
+    },
+    {
+      "check": "route_counts_match_contract",
+      "status": "PASS",
+      "detail": {
+        "ANI": 411,
+        "NONE": 765,
+        "CON": 176
+      }
+    },
+    {
+      "check": "routing_thresholds_match_contract",
+      "status": "PASS"
+    },
+    {
+      "check": "routing_rule_recomputes_stored_decision",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_local_qwen3_8b_fold0_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "baseline_judgment": 274
+      }
+    },
+    {
+      "check": "baseline_local_qwen3_8b_fold1_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "baseline_judgment": 277
+      }
+    },
+    {
+      "check": "baseline_local_qwen3_8b_fold2_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "baseline_judgment": 271
+      }
+    },
+    {
+      "check": "baseline_local_qwen3_8b_fold3_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "baseline_judgment": 261
+      }
+    },
+    {
+      "check": "baseline_local_qwen3_8b_fold4_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "baseline_judgment": 269
+      }
+    },
+    {
+      "check": "baseline_local_qwen3_8b_no_duplicate_success",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_local_qwen3_8b_no_unexpected_key",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_local_qwen3_8b_no_missing_key",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_local_qwen3_8b_required_fields",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_local_qwen3_8b_fold_consistent_file_record_split",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_local_qwen3_8b_verdict_values_allowed",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_local_qwen3_8b_no_success_with_non_success_status",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_local_qwen3_8b_single_provider_model",
+      "status": "PASS",
+      "detail": [
+        "('ollama', 'qwen3:8b')"
+      ]
+    },
+    {
+      "check": "baseline_gemini_3_5_flash_lite_fold0_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "baseline_judgment": 274,
+        "baseline_failure": 22,
+        "baseline_run_event": 2
+      }
+    },
+    {
+      "check": "baseline_gemini_3_5_flash_lite_fold1_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "baseline_judgment": 277,
+        "baseline_failure": 24
+      }
+    },
+    {
+      "check": "baseline_gemini_3_5_flash_lite_fold2_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "baseline_judgment": 271
+      }
+    },
+    {
+      "check": "baseline_gemini_3_5_flash_lite_fold3_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "baseline_judgment": 261
+      }
+    },
+    {
+      "check": "baseline_gemini_3_5_flash_lite_fold4_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "baseline_judgment": 269,
+        "baseline_run_event": 1
+      }
+    },
+    {
+      "check": "baseline_gemini_3_5_flash_lite_no_duplicate_success",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_gemini_3_5_flash_lite_no_unexpected_key",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_gemini_3_5_flash_lite_no_missing_key",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_gemini_3_5_flash_lite_required_fields",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_gemini_3_5_flash_lite_fold_consistent_file_record_split",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_gemini_3_5_flash_lite_verdict_values_allowed",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_gemini_3_5_flash_lite_no_success_with_non_success_status",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_gemini_3_5_flash_lite_single_provider_model",
+      "status": "PASS",
+      "detail": [
+        "('google_gemini', 'gemini-3.5-flash-lite')"
+      ]
+    },
+    {
+      "check": "baseline_groq_gpt_oss_120b_fold0_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "baseline_judgment": 274,
+        "baseline_failure": 164,
+        "baseline_run_event": 4
+      }
+    },
+    {
+      "check": "baseline_groq_gpt_oss_120b_fold1_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "baseline_judgment": 277,
+        "baseline_run_event": 4
+      }
+    },
+    {
+      "check": "baseline_groq_gpt_oss_120b_fold2_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "baseline_judgment": 271,
+        "baseline_run_event": 5
+      }
+    },
+    {
+      "check": "baseline_groq_gpt_oss_120b_fold3_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "baseline_judgment": 261,
+        "baseline_run_event": 7
+      }
+    },
+    {
+      "check": "baseline_groq_gpt_oss_120b_fold4_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "baseline_judgment": 269,
+        "baseline_run_event": 8
+      }
+    },
+    {
+      "check": "baseline_groq_gpt_oss_120b_no_duplicate_success",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_groq_gpt_oss_120b_no_unexpected_key",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_groq_gpt_oss_120b_no_missing_key",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_groq_gpt_oss_120b_required_fields",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_groq_gpt_oss_120b_fold_consistent_file_record_split",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_groq_gpt_oss_120b_verdict_values_allowed",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_groq_gpt_oss_120b_no_success_with_non_success_status",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "baseline_groq_gpt_oss_120b_single_provider_model",
+      "status": "PASS",
+      "detail": [
+        "('groq', 'openai/gpt-oss-120b')"
+      ]
+    },
+    {
+      "check": "spec_local_qwen3_8b_ANI_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "fajc_outer_test_verifier_judgment|success": 411,
+        "fajc_outer_test_verifier_failure|failure": 1
+      }
+    },
+    {
+      "check": "spec_local_qwen3_8b_ANI_no_duplicate_success",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_ANI_no_unexpected_key",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_ANI_no_missing_routed_key",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_ANI_success_count_411",
+      "status": "PASS",
+      "detail": 411
+    },
+    {
+      "check": "spec_local_qwen3_8b_ANI_prompt_version",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_ANI_schema_version",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_ANI_verifier_or_route",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_ANI_judge_id",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_ANI_same_judge_provider_model",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_ANI_fold",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_ANI_cluster_ids",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_ANI_verdict_value",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_ANI_instruction_sha256",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_CON_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "fajc_outer_test_verifier_judgment|success": 176
+      }
+    },
+    {
+      "check": "spec_local_qwen3_8b_CON_no_duplicate_success",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_CON_no_unexpected_key",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_CON_no_missing_routed_key",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_CON_success_count_176",
+      "status": "PASS",
+      "detail": 176
+    },
+    {
+      "check": "spec_local_qwen3_8b_CON_prompt_version",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_CON_schema_version",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_CON_verifier_or_route",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_CON_judge_id",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_CON_same_judge_provider_model",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_CON_fold",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_CON_cluster_ids",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_CON_verdict_value",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_local_qwen3_8b_CON_instruction_sha256",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_ANI_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "fajc_outer_test_verifier_judgment|success": 411,
+        "fajc_outer_test_verifier_failure|failure": 1
+      }
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_ANI_no_duplicate_success",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_ANI_no_unexpected_key",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_ANI_no_missing_routed_key",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_ANI_success_count_411",
+      "status": "PASS",
+      "detail": 411
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_ANI_prompt_version",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_ANI_schema_version",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_ANI_verifier_or_route",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_ANI_judge_id",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_ANI_same_judge_provider_model",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_ANI_fold",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_ANI_cluster_ids",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_ANI_verdict_value",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_ANI_instruction_sha256",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_CON_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "fajc_outer_test_verifier_judgment|success": 176,
+        "fajc_outer_test_verifier_failure|failure": 1
+      }
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_CON_no_duplicate_success",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_CON_no_unexpected_key",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_CON_no_missing_routed_key",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_CON_success_count_176",
+      "status": "PASS",
+      "detail": 176
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_CON_prompt_version",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_CON_schema_version",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_CON_verifier_or_route",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_CON_judge_id",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_CON_same_judge_provider_model",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_CON_fold",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_CON_cluster_ids",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_CON_verdict_value",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_gemini_3_5_flash_lite_CON_instruction_sha256",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_ANI_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "fajc_outer_test_verifier_judgment|success": 411,
+        "fajc_outer_test_verifier_failure|failure": 4
+      }
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_ANI_no_duplicate_success",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_ANI_no_unexpected_key",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_ANI_no_missing_routed_key",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_ANI_success_count_411",
+      "status": "PASS",
+      "detail": 411
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_ANI_prompt_version",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_ANI_schema_version",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_ANI_verifier_or_route",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_ANI_judge_id",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_ANI_same_judge_provider_model",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_ANI_fold",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_ANI_cluster_ids",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_ANI_verdict_value",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_ANI_instruction_sha256",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_CON_record_types_known",
+      "status": "PASS",
+      "detail": {
+        "fajc_outer_test_verifier_judgment|success": 176,
+        "fajc_outer_test_verifier_failure|failure": 3
+      }
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_CON_no_duplicate_success",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_CON_no_unexpected_key",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_CON_no_missing_routed_key",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_CON_success_count_176",
+      "status": "PASS",
+      "detail": 176
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_CON_prompt_version",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_CON_schema_version",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_CON_verifier_or_route",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_CON_judge_id",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_CON_same_judge_provider_model",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_CON_fold",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_CON_cluster_ids",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_CON_verdict_value",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "spec_groq_gpt_oss_120b_CON_instruction_sha256",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "identity_rows_3x1352",
+      "status": "PASS",
+      "detail": 4056
+    },
+    {
+      "check": "identity_key_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "identity_no_missing_vanilla",
+      "status": "PASS"
+    },
+    {
+      "check": "identity_routed_rows_have_specialist",
+      "status": "PASS"
+    },
+    {
+      "check": "identity_none_rows_have_no_specialist",
+      "status": "PASS"
+    },
+    {
+      "check": "identity_final_values_allowed",
+      "status": "PASS"
+    },
+    {
+      "check": "identity_none_final_equals_vanilla",
+      "status": "PASS"
+    },
+    {
+      "check": "identity_routed_final_equals_specialist",
+      "status": "PASS"
+    },
+    {
+      "check": "identity_specialist_rows_per_judge_587",
+      "status": "PASS"
+    }
+  ],
+  "structural_facts": {
+    "gold_counts": {
+      "Supported": 986,
+      "Not Supported": 366
+    },
+    "context_groups_per_fold": {
+      "0": 147,
+      "1": 147,
+      "2": 148,
+      "3": 147,
+      "4": 147
+    },
+    "queries_per_fold": {
+      "0": 150,
+      "1": 150,
+      "2": 150,
+      "3": 150,
+      "4": 150
+    },
+    "query_cluster_size": {
+      "min": 1,
+      "max": 38,
+      "mean": 1.8026666666666666
+    },
+    "context_cluster_size": {
+      "min": 1,
+      "max": 38,
+      "mean": 1.8369565217391304
+    },
+    "route_counts_by_fold": {
+      "0": {
+        "ANI": 76,
+        "CON": 18,
+        "NONE": 180
+      },
+      "1": {
+        "NONE": 146,
+        "CON": 46,
+        "ANI": 85
+      },
+      "2": {
+        "NONE": 145,
+        "ANI": 94,
+        "CON": 32
+      },
+      "3": {
+        "NONE": 145,
+        "CON": 27,
+        "ANI": 89
+      },
+      "4": {
+        "NONE": 149,
+        "CON": 53,
+        "ANI": 67
+      }
+    },
+    "baseline": {
+      "local_qwen3_8b": {
+        "per_fold": {
+          "0": {
+            "records": 274,
+            "success_records": 274,
+            "record_types": {
+              "baseline_judgment": 274
+            }
+          },
+          "1": {
+            "records": 277,
+            "success_records": 277,
+            "record_types": {
+              "baseline_judgment": 277
+            }
+          },
+          "2": {
+            "records": 271,
+            "success_records": 271,
+            "record_types": {
+              "baseline_judgment": 271
+            }
+          },
+          "3": {
+            "records": 261,
+            "success_records": 261,
+            "record_types": {
+              "baseline_judgment": 261
+            }
+          },
+          "4": {
+            "records": 269,
+            "success_records": 269,
+            "record_types": {
+              "baseline_judgment": 269
+            }
+          }
+        },
+        "unique_success_keys": 1352
+      },
+      "gemini_3_5_flash_lite": {
+        "per_fold": {
+          "0": {
+            "records": 298,
+            "success_records": 274,
+            "record_types": {
+              "baseline_judgment": 274,
+              "baseline_failure": 22,
+              "baseline_run_event": 2
+            }
+          },
+          "1": {
+            "records": 301,
+            "success_records": 277,
+            "record_types": {
+              "baseline_judgment": 277,
+              "baseline_failure": 24
+            }
+          },
+          "2": {
+            "records": 271,
+            "success_records": 271,
+            "record_types": {
+              "baseline_judgment": 271
+            }
+          },
+          "3": {
+            "records": 261,
+            "success_records": 261,
+            "record_types": {
+              "baseline_judgment": 261
+            }
+          },
+          "4": {
+            "records": 270,
+            "success_records": 269,
+            "record_types": {
+              "baseline_judgment": 269,
+              "baseline_run_event": 1
+            }
+          }
+        },
+        "unique_success_keys": 1352
+      },
+      "groq_gpt_oss_120b": {
+        "per_fold": {
+          "0": {
+            "records": 442,
+            "success_records": 274,
+            "record_types": {
+              "baseline_judgment": 274,
+              "baseline_failure": 164,
+              "baseline_run_event": 4
+            }
+          },
+          "1": {
+            "records": 281,
+            "success_records": 277,
+            "record_types": {
+              "baseline_judgment": 277,
+              "baseline_run_event": 4
+            }
+          },
+          "2": {
+            "records": 276,
+            "success_records": 271,
+            "record_types": {
+              "baseline_judgment": 271,
+              "baseline_run_event": 5
+            }
+          },
+          "3": {
+            "records": 268,
+            "success_records": 261,
+            "record_types": {
+              "baseline_judgment": 261,
+              "baseline_run_event": 7
+            }
+          },
+          "4": {
+            "records": 277,
+            "success_records": 269,
+            "record_types": {
+              "baseline_judgment": 269,
+              "baseline_run_event": 8
+            }
+          }
+        },
+        "unique_success_keys": 1352
+      }
+    },
+    "specialists": {
+      "local_qwen3_8b": {
+        "ANI": {
+          "records": 412,
+          "success_records": 411,
+          "record_types": {
+            "fajc_outer_test_verifier_judgment|success": 411,
+            "fajc_outer_test_verifier_failure|failure": 1
+          }
+        },
+        "CON": {
+          "records": 176,
+          "success_records": 176,
+          "record_types": {
+            "fajc_outer_test_verifier_judgment|success": 176
+          }
+        }
+      },
+      "gemini_3_5_flash_lite": {
+        "ANI": {
+          "records": 412,
+          "success_records": 411,
+          "record_types": {
+            "fajc_outer_test_verifier_judgment|success": 411,
+            "fajc_outer_test_verifier_failure|failure": 1
+          }
+        },
+        "CON": {
+          "records": 177,
+          "success_records": 176,
+          "record_types": {
+            "fajc_outer_test_verifier_judgment|success": 176,
+            "fajc_outer_test_verifier_failure|failure": 1
+          }
+        }
+      },
+      "groq_gpt_oss_120b": {
+        "ANI": {
+          "records": 415,
+          "success_records": 411,
+          "record_types": {
+            "fajc_outer_test_verifier_judgment|success": 411,
+            "fajc_outer_test_verifier_failure|failure": 4
+          }
+        },
+        "CON": {
+          "records": 179,
+          "success_records": 176,
+          "record_types": {
+            "fajc_outer_test_verifier_judgment|success": 176,
+            "fajc_outer_test_verifier_failure|failure": 3
+          }
+        }
+      }
+    },
+    "identity_table_sha256": "cc689c151fb69d8fe8a19ecb812e7f138939dfbde0133e31bc4ffe98608aaf6c",
+    "identity_columns": [
+      "judge_id",
+      "outer_fold",
+      "language",
+      "query_id",
+      "sentence_id",
+      "query_key",
+      "context_group_id",
+      "route",
+      "gold_factuality",
+      "gold_fine_grained_factuality",
+      "vanilla_verdict",
+      "specialist_verdict",
+      "fajc_verdict"
+    ]
+  },
+  "seconds": 1.17,
+  "environment": {
+    "python": "3.13.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "platform": "Windows-11-10.0.26200-SP0"
+  }
+}

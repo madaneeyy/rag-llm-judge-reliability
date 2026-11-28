@@ -36,7 +36,7 @@ except ImportError as exc:
     ) from exc
 
 
-PROJECT_ROOT = Path(r"D:\rag-llm-judge-reliability")
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 CONFIG_DIR = PROJECT_ROOT / "configs"
 
 EXPERIMENT_CONFIG = CONFIG_DIR / "experiment.yaml"

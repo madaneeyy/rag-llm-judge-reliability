@@ -1,0 +1,121 @@
+{
+  "assignments_path": "<PROJECT_ROOT>\\splits\\memerag_ext_nested_assignments.parquet",
+  "assignments_sha256": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164",
+  "batch_size": 4,
+  "calibration_used_for_feature_selection": false,
+  "canonical_parquet_sha256": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1",
+  "cpu_threads": 4,
+  "dev_cal_source_sha256": "a9269f7d7071dd3ee3b3d7e919d29d7ff8df6e18f8db435629ce8c64f9714511",
+  "device": "cpu",
+  "elapsed_seconds": 5410.972,
+  "experiment_id": "EXP3_FAJC_NLI_ROUTER_V1_2_OUTER_TEST",
+  "feature_columns": [
+    "nli_entailment_max",
+    "nli_entailment_mean",
+    "nli_entailment_top2_mean",
+    "nli_entailment_min",
+    "nli_entailment_std",
+    "nli_neutral_max",
+    "nli_neutral_mean",
+    "nli_neutral_top2_mean",
+    "nli_neutral_min",
+    "nli_neutral_std",
+    "nli_contradiction_max",
+    "nli_contradiction_mean",
+    "nli_contradiction_top2_mean",
+    "nli_contradiction_min",
+    "nli_contradiction_std"
+  ],
+  "feature_file": "nli_features.parquet",
+  "feature_file_sha256": "84ff1555e4f0ad9a635924e0c96f746eaa7ad82facd3bce5a1139e9afa7a4cb0",
+  "features_include_gold_labels": false,
+  "fold_policy_fingerprints": {
+    "0": {
+      "policy_sha256": "9535ba90f2150725c7222702898635dd61f3441600677f245b2eac26ff666197",
+      "router_sha256": "434a5b957521f302f2e9292539026a4906d63b3555b73abdcd4d000124f5f07f",
+      "threshold": 0.52
+    },
+    "1": {
+      "policy_sha256": "a0a2904c60ec175c939e9c2a88d4a434a62a6a341d056016f6041cc8e529018d",
+      "router_sha256": "ce3c3e2dad21e51901de9f562f9bcf6411366ca94f4aa359b465dab5f9005989",
+      "threshold": 0.34
+    },
+    "2": {
+      "policy_sha256": "a445094e76062c55228ff93226998dd73eef00a7698722b006d198e884b30f94",
+      "router_sha256": "f010327cab81811dbeec0b4e4b562f279b5a3e56405b07af92be512a7e722e08",
+      "threshold": 0.4
+    },
+    "3": {
+      "policy_sha256": "ffc1941aab5b74fca0007ffcd14e373b05005cedcd297ba47bee7ac40762ef71",
+      "router_sha256": "b1e66c4fb0c21977a76f2cd944add7e39e0dd8c53c4a186c3c47889b6101b7bd",
+      "threshold": 0.38
+    },
+    "4": {
+      "policy_sha256": "9b6031476713498280a571a84dc88fabfae155d34772f97493241753c192d6f9",
+      "router_sha256": "7c7fad4b6830bb0c38d1918e2b89fa3adcc509f2769f27fcd3a86eca6978d745",
+      "threshold": 0.36
+    }
+  },
+  "frozen_nli_model_trained_or_finetuned": false,
+  "gold_label_columns_loaded": false,
+  "gold_labels_used_for_feature_extraction": false,
+  "host_platform": "Windows-11-10.0.26200-SP0",
+  "independent_audit_json": "nli_outer_test_independent_audit.json",
+  "independent_audit_json_sha256": "674ee17c22da85efbe0797cf92750a0d45a80ebc71e5c83633e7d4cb51119176",
+  "independent_audit_markdown": "nli_outer_test_independent_audit.md",
+  "independent_audit_status": "PASS",
+  "input_canonical_path": "<PROJECT_ROOT>\\data\\processed\\memerag_ext_canonical.parquet",
+  "max_sequence_length": 512,
+  "model_id": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+  "model_id2label": {
+    "0": "entailment",
+    "1": "neutral",
+    "2": "contradiction"
+  },
+  "model_num_labels": 3,
+  "model_revision": "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c",
+  "nli_passage_rows": 6760,
+  "nli_window_rows": 7519,
+  "note": "Outer-test features only. Do not compute metrics or call verifiers until an independent audit passes.",
+  "outer_test_labels_or_predictions_used": false,
+  "outer_test_text_was_processed": true,
+  "pair_direction": "premise=context passage window; hypothesis=candidate sentence",
+  "passage_file": "nli_passage_scores.parquet",
+  "passage_file_sha256": "260c9b1c55164784a26893068c432d3237668a3ea6def21fb893a607c4b03765",
+  "passage_window_overlap_tokens": 64,
+  "passage_window_tokens": 320,
+  "passages_per_record": 5,
+  "python_version": "3.13.1",
+  "query_index_path": "<PROJECT_ROOT>\\data\\processed\\memerag_ext_query_index.parquet",
+  "query_index_sha256": "b78b53349ad05096e9769fdc8521ce92459c78a481251d863f2184508f56a9f2",
+  "record_aggregation": "across five passage maxima: max, mean, top-2 mean, min, population standard deviation for each NLI class",
+  "records_by_outer_fold": {
+    "0": 274,
+    "1": 277,
+    "2": 271,
+    "3": 261,
+    "4": 269
+  },
+  "records_processed": 1352,
+  "run_mode": "outer_test",
+  "semantic_label_to_model_index": {
+    "contradiction": 2,
+    "entailment": 0,
+    "neutral": 1
+  },
+  "source_columns_loaded": [
+    "language",
+    "query_id",
+    "sentence_id",
+    "query",
+    "context_json",
+    "sentence"
+  ],
+  "split_manifest_sha256": "d0cc15735962edcf077ef08666746aa12039590a46049067f85095fc30461870",
+  "status": "OUTER_TEST_FEATURES_AUDITED_PASS",
+  "torch_version": "2.14.1+cpu",
+  "transformers_version": "5.18.0",
+  "window_aggregation": "maximum of each NLI class probability across windows within a passage",
+  "window_file": "nli_window_audit.parquet",
+  "window_file_sha256": "bd2c05269573e9f8154d2b33fb32aa8712ec8ce8f0637ad751f2f45c527404cb"
+}

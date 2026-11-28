@@ -6,7 +6,7 @@
       "gold_fine_grained_factuality"
     ],
     "gold_source": "*_majority.jsonl",
-    "path": "D:\\rag-llm-judge-reliability\\data\\processed\\memerag_ext_canonical.parquet",
+    "path": "<PROJECT_ROOT>\\data\\processed\\memerag_ext_canonical.parquet",
     "row_count": 1352,
     "sha256": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1"
   },
@@ -89,7 +89,7 @@
     "hi_majority.jsonl": "c4dabe1287e0be2b0db880d32828c01d53616c70572088288daa05000677f686"
   },
   "official_gold_policy": "The released *_majority.jsonl labels are the official benchmark gold labels. No gold label is replaced, normalized, or manually corrected.",
-  "project_root": "D:\\rag-llm-judge-reliability",
+  "project_root": "<PROJECT_ROOT>",
   "reproducibility_note": "This manifest was generated only after independently re-verifying the raw and majority files and matching the exact successful Experiment 0.2 results supplied by the researcher.",
   "result_summary": "1,352 sentence rows; 0 structural mismatches; 0 raw label-length errors; 4 fine-grained supplied-not-top cases; factuality and relevance supplied labels are fully top-ranked.",
   "status": "PASS_WITH_DOCUMENTED_ANOMALIES",

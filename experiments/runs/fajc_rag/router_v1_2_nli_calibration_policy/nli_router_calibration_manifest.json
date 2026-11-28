@@ -1,0 +1,253 @@
+{
+  "calibration_selection_metrics_are_unbiased_final_estimates": false,
+  "classifier": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "max_iter": 2000,
+    "random_state": 42,
+    "solver": "lbfgs",
+    "type": "LogisticRegression"
+  },
+  "experiment_id": "EXP3_FAJC_NLI_ROUTER_V1_2",
+  "feature_audit_sha256": "14aa2545c57a57cf0f36d75307379fbe3bad1aaa3b340f2db970084cadc8c847",
+  "feature_columns": [
+    "nli_entailment_max",
+    "nli_entailment_mean",
+    "nli_entailment_top2_mean",
+    "nli_entailment_min",
+    "nli_entailment_std",
+    "nli_neutral_max",
+    "nli_neutral_mean",
+    "nli_neutral_top2_mean",
+    "nli_neutral_min",
+    "nli_neutral_std",
+    "nli_contradiction_max",
+    "nli_contradiction_mean",
+    "nli_contradiction_top2_mean",
+    "nli_contradiction_min",
+    "nli_contradiction_std"
+  ],
+  "feature_directory": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\router_v1_2_nli",
+  "feature_manifest_sha256": "4010bdf67dfa596faf7bc199e4d1a33d5f3b1748f4ce49e85992a6bc4078bd55",
+  "feature_policy": "frozen NLI feature extractor; no feature selection performed on calibration",
+  "feature_table_sha256": "55daa2b39a29a9884510258a51f90a58131e0a6927d339e822049b6c5b2d5b92",
+  "files": {
+    "nli_calibration_predictions_all_folds.parquet": "52f18a467995c7bfe5e1fa289433eee15bb2505e2f36749654e863f547dca338",
+    "nli_threshold_candidates_all_folds.csv": "14d92cac1c553aa3321684c5d0b8c40cb794a9de60bb5b8fb056bbc8a5bde53e"
+  },
+  "fit_policy": "fit one router per outer fold on that fold's development rows only",
+  "independent_audit_json_sha256": "62e5f21daddb439bef0c71152450035660fb1fd01230aa52fd1fb04dc964f5ac",
+  "independent_audit_status": "PASS",
+  "outer_fold_summaries": [
+    {
+      "artifacts": {
+        "fold_summary.json": "0dcddbbc29b0037b417eac17c152124a8cc08c46b6ebe8577e3d1f14b51e71a9",
+        "frozen_routing_policy.json": "9535ba90f2150725c7222702898635dd61f3441600677f245b2eac26ff666197",
+        "nli_calibration_predictions.parquet": "81a58c28782d2c6211e9557b9b00d1af63dacc0cf60cfb72ff4e85cd576ba49d",
+        "nli_router.joblib": "434a5b957521f302f2e9292539026a4906d63b3555b73abdcd4d000124f5f07f",
+        "nli_threshold_candidates.csv": "ad3e99e796b786304893bc5d7b755d4353efdabf563957fecacdc5b1d4c8755d"
+      },
+      "calibration_class_counts": {
+        "ANI": 54,
+        "CON": 48,
+        "NONE": 264
+      },
+      "calibration_rows": 366,
+      "calibration_selection_balanced_accuracy": 0.5167648709315377,
+      "calibration_selection_macro_f1": 0.47409537638395144,
+      "calibration_selection_special_route_rate": 0.3087431693989071,
+      "development_class_counts": {
+        "ANI": 125,
+        "CON": 27,
+        "NONE": 560
+      },
+      "development_rows": 712,
+      "outer_fold": 0,
+      "selected_threshold": 0.52
+    },
+    {
+      "artifacts": {
+        "fold_summary.json": "2725045f6b036fdd29418ee8368f558b83adcbcad546df13eef6d90437d407cc",
+        "frozen_routing_policy.json": "a0a2904c60ec175c939e9c2a88d4a434a62a6a341d056016f6041cc8e529018d",
+        "nli_calibration_predictions.parquet": "82844408f0e79c15ed82b34f2377d5bec24187df7652e0cdf2048d04ba2e35cc",
+        "nli_router.joblib": "ce3c3e2dad21e51901de9f562f9bcf6411366ca94f4aa359b465dab5f9005989",
+        "nli_threshold_candidates.csv": "81362eb699a3fce7db508171c3c6c6a71e59277fe7a1b911cd7bba670214bf60"
+      },
+      "calibration_class_counts": {
+        "ANI": 72,
+        "CON": 15,
+        "NONE": 277
+      },
+      "calibration_rows": 364,
+      "calibration_selection_balanced_accuracy": 0.6017950260730044,
+      "calibration_selection_macro_f1": 0.4983737526840975,
+      "calibration_selection_special_route_rate": 0.48626373626373626,
+      "development_class_counts": {
+        "ANI": 119,
+        "CON": 25,
+        "NONE": 567
+      },
+      "development_rows": 711,
+      "outer_fold": 1,
+      "selected_threshold": 0.34
+    },
+    {
+      "artifacts": {
+        "fold_summary.json": "d2a0deccc21b7aaf5bff4dc742d5e6088b27dad271b6e6419435452c132cccd9",
+        "frozen_routing_policy.json": "a445094e76062c55228ff93226998dd73eef00a7698722b006d198e884b30f94",
+        "nli_calibration_predictions.parquet": "1f658e08cf3b40f0df949cfe7a8074b0f85167ccaeedfa281e1acb0cbe678b9f",
+        "nli_router.joblib": "f010327cab81811dbeec0b4e4b562f279b5a3e56405b07af92be512a7e722e08",
+        "nli_threshold_candidates.csv": "230f2ccf701bc8b3148519f3f543babd7339fc213ed7d3fe782595f20673d0cb"
+      },
+      "calibration_class_counts": {
+        "ANI": 51,
+        "CON": 52,
+        "NONE": 264
+      },
+      "calibration_rows": 367,
+      "calibration_selection_balanced_accuracy": 0.5011826408885233,
+      "calibration_selection_macro_f1": 0.43827168001081046,
+      "calibration_selection_special_route_rate": 0.3405994550408719,
+      "development_class_counts": {
+        "ANI": 129,
+        "CON": 30,
+        "NONE": 555
+      },
+      "development_rows": 714,
+      "outer_fold": 2,
+      "selected_threshold": 0.4
+    },
+    {
+      "artifacts": {
+        "fold_summary.json": "9057ade76d095db82de329c7a538a008e60c650a7ee8e8f2b12a5be14a815977",
+        "frozen_routing_policy.json": "ffc1941aab5b74fca0007ffcd14e373b05005cedcd297ba47bee7ac40762ef71",
+        "nli_calibration_predictions.parquet": "f26bd51fa85a89a3893c784bdcdeeee14223b7b128ddb5a492afd521a67a9f0d",
+        "nli_router.joblib": "b1e66c4fb0c21977a76f2cd944add7e39e0dd8c53c4a186c3c47889b6101b7bd",
+        "nli_threshold_candidates.csv": "bd0024f7ee107680b37708d971f74d1a24253ce472c0e96b884d59788f544b3a"
+      },
+      "calibration_class_counts": {
+        "ANI": 61,
+        "CON": 50,
+        "NONE": 264
+      },
+      "calibration_rows": 375,
+      "calibration_selection_balanced_accuracy": 0.5200223546944859,
+      "calibration_selection_macro_f1": 0.45845165855579806,
+      "calibration_selection_special_route_rate": 0.368,
+      "development_class_counts": {
+        "ANI": 134,
+        "CON": 24,
+        "NONE": 558
+      },
+      "development_rows": 716,
+      "outer_fold": 3,
+      "selected_threshold": 0.38
+    },
+    {
+      "artifacts": {
+        "fold_summary.json": "4104b52891f0344351372c4bdc1e1b2adb15645256829ddfb6526d282c8a5b22",
+        "frozen_routing_policy.json": "9b6031476713498280a571a84dc88fabfae155d34772f97493241753c192d6f9",
+        "nli_calibration_predictions.parquet": "986ae6cef6d8beb01559ae48cf5fea69c41d5c43ccd20c6e03724ea2da8b20a1",
+        "nli_router.joblib": "7c7fad4b6830bb0c38d1918e2b89fa3adcc509f2769f27fcd3a86eca6978d745",
+        "nli_threshold_candidates.csv": "1c330778488b3daf779409ca357361694e1c75e5a5fc6a7f07247aea7fceed61"
+      },
+      "calibration_class_counts": {
+        "ANI": 54,
+        "CON": 47,
+        "NONE": 269
+      },
+      "calibration_rows": 370,
+      "calibration_selection_balanced_accuracy": 0.4584896927299838,
+      "calibration_selection_macro_f1": 0.3968253968253968,
+      "calibration_selection_special_route_rate": 0.3972972972972973,
+      "development_class_counts": {
+        "ANI": 133,
+        "CON": 26,
+        "NONE": 554
+      },
+      "development_rows": 713,
+      "outer_fold": 4,
+      "selected_threshold": 0.36
+    }
+  ],
+  "outer_test_artifact_loaded": false,
+  "outer_test_labels_or_predictions_used": false,
+  "source_artifact_path": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\development\\fajc_development_calibration.parquet",
+  "source_artifact_sha256": "a9269f7d7071dd3ee3b3d7e919d29d7ff8df6e18f8db435629ce8c64f9714511",
+  "status": "CALIBRATION_POLICY_AUDITED_PASS",
+  "threshold_selection": {
+    "calibration_labels_used_for_model_fit": false,
+    "calibration_only": true,
+    "candidate_grid": [
+      0.34,
+      0.35,
+      0.36,
+      0.37,
+      0.38,
+      0.39,
+      0.4,
+      0.41,
+      0.42,
+      0.43,
+      0.44,
+      0.45,
+      0.46,
+      0.47,
+      0.48,
+      0.49,
+      0.5,
+      0.51,
+      0.52,
+      0.53,
+      0.54,
+      0.55,
+      0.56,
+      0.57,
+      0.58,
+      0.59,
+      0.6,
+      0.61,
+      0.62,
+      0.63,
+      0.64,
+      0.65,
+      0.66,
+      0.67,
+      0.68,
+      0.69,
+      0.7,
+      0.71,
+      0.72,
+      0.73,
+      0.74,
+      0.75,
+      0.76,
+      0.77,
+      0.78,
+      0.79,
+      0.8,
+      0.81,
+      0.82,
+      0.83,
+      0.84,
+      0.85,
+      0.86,
+      0.87,
+      0.88,
+      0.89,
+      0.9,
+      0.91,
+      0.92,
+      0.93,
+      0.94,
+      0.95
+    ],
+    "objective": [
+      "maximize 3-class balanced accuracy",
+      "maximize 3-class macro-F1",
+      "minimize special-route rate",
+      "maximize threshold"
+    ]
+  },
+  "training_manifest_sha256": "9ff8b54476b1127bba0a04d874241d8070747424ea31d615773d530e3edc7725"
+}

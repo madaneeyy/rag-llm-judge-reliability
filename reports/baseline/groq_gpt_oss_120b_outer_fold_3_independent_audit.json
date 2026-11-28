@@ -1,0 +1,48 @@
+{
+  "checkpoint_accounting": {
+    "failed_records_added_this_run": 0,
+    "remaining_incomplete_after_run": 0,
+    "skipped_existing_records_this_run": 244,
+    "successful_records_added_this_run": 17,
+    "successful_records_total_after_run": 261
+  },
+  "checks": {
+    "context_hashes": "PASS",
+    "frozen_fold_key_match": "PASS",
+    "gold_field_absence_in_artifact": "PASS",
+    "input_replay": "PASS",
+    "jsonl_structure_and_identity": "PASS",
+    "manifest": "PASS",
+    "prompt_hashes": "PASS",
+    "prompt_reconstruction": "PASS",
+    "scientific_metrics": "NOT_COMPUTED"
+  },
+  "experiment_id": "EXP1_2_BASELINE_LIVE_GROQ_FOLD3_AUDIT",
+  "gold_nonleakage_note": "No gold-derived fields were found in the stored JSONL records, and the manifest records gold_labels_loaded_by_runner=false and gold_labels_sent_to_provider=false. This is an artifact/runner-level check, not cryptographic proof of provider-side content.",
+  "historical_failures": 0,
+  "historical_run_events": 7,
+  "jsonl_bytes": 3007721,
+  "jsonl_path": "<PROJECT_ROOT>\\experiments\\runs\\baseline\\groq_gpt_oss_120b\\outer_fold_3.jsonl",
+  "jsonl_sha256": "0d867990bf92f3ab93500a2c5c1f1781abd1eadb73880ddb53aee6585b0a7731",
+  "judge_id": "groq_gpt_oss_120b",
+  "languages": [
+    "DE",
+    "EN",
+    "ES",
+    "FR",
+    "HI"
+  ],
+  "manifest_path": "<PROJECT_ROOT>\\experiments\\runs\\baseline\\groq_gpt_oss_120b\\outer_fold_3_manifest.json",
+  "manifest_sha256": "0ae539f58b5b80f81426f70921e92329d2747be7995bf77ea65dde5dc94d8429",
+  "model": "openai/gpt-oss-120b",
+  "outer_fold": 3,
+  "physical_jsonl_records": 268,
+  "provider": "groq",
+  "record_types": {
+    "baseline_judgment": 261,
+    "baseline_run_event": 7
+  },
+  "scientific_metrics_computed": false,
+  "status": "PASS",
+  "successful_judgments": 261
+}

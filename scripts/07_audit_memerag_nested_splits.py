@@ -37,7 +37,7 @@ from typing import Any
 import pandas as pd
 
 
-PROJECT_ROOT = Path(r"D:\rag-llm-judge-reliability")
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 ASSIGNMENT_PATH = PROJECT_ROOT / "splits" / "memerag_ext_nested_assignments.parquet"
 MANIFEST_PATH = PROJECT_ROOT / "splits" / "memerag_ext_nested_manifest.json"
 QUERY_INDEX_PATH = PROJECT_ROOT / "data" / "processed" / "memerag_ext_query_index.parquet"

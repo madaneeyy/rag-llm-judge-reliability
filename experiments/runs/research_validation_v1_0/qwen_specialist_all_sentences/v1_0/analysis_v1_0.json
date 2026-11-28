@@ -1,0 +1,158 @@
+{
+ "role": "POST HOC / EXPLORATORY (protocol v1.0): descriptive bootstrap intervals; no tests; frozen results unchanged",
+ "integrity_checks": {
+  "request_file_hash": true,
+  "one_success_per_request": true,
+  "request_hash_matches_upload": true,
+  "identity_matches_upload": true,
+  "valid_verdicts": true,
+  "ollama_0_34_2": true,
+  "model_digest_500a1f067a9f": true,
+  "manifest_results_hash": true,
+  "vanilla_B_results_unchanged": true
+ },
+ "stage1_no_labels": {
+  "host_replication_routed_agreement": 0.9761499148211243,
+  "host_replication_discordant": 14,
+  "routed_n": 587,
+  "ani_all_vs_B_agreement": 0.9304733727810651,
+  "con_all_vs_B_agreement": 0.9275147928994083,
+  "failure_records": 0,
+  "retried_successes": 0
+ },
+ "stage2_labels": {
+  "D1_ani_all_vs_B": {
+   "ba_B": 0.7233731253948725,
+   "ba_ani_all": 0.709174342433412,
+   "delta": -0.014198782961460488,
+   "ci95": [
+    -0.035964457663676376,
+    0.0062997737484059456
+   ]
+  },
+  "D2_con_all_vs_B": {
+   "ba_B": 0.7233731253948725,
+   "ba_con_all": 0.6815304980103969,
+   "delta": -0.04184262738447564,
+   "ci95": [
+    -0.07246382599065299,
+    -0.014842961777337486
+   ]
+  },
+  "D3_fajc_single_host_vs_B": {
+   "ba_B": 0.7233731253948725,
+   "ba_fajc_single_host": 0.7029644531639677,
+   "delta": -0.020408672230904812,
+   "ci95": [
+    -0.03931567644022014,
+    -0.0022980540356902484
+   ]
+  },
+  "D4_full_oracle_vs_B": {
+   "ba_B": 0.7233731253948725,
+   "ba_oracle": 0.7233731253948725,
+   "delta": 0.0,
+   "ci95": [
+    -0.021845190919641187,
+    0.019283746556473913
+   ]
+  },
+  "category_P_supported": {
+   "Adds new information": {
+    "ani_all_vs_B": {
+     "n": 233,
+     "p_B": 0.48497854077253216,
+     "p_ani_all": 0.4978540772532189,
+     "delta": 0.012875536480686733,
+     "ci95": [
+      -0.04390243902439023,
+      0.06746157323688966
+     ]
+    },
+    "con_all_vs_B": {
+     "n": 233,
+     "p_B": 0.48497854077253216,
+     "p_con_all": 0.6137339055793991,
+     "delta": 0.12875536480686695,
+     "ci95": [
+      0.06912442396313367,
+      0.19327731092436973
+     ]
+    }
+   },
+   "Contradiction": {
+    "ani_all_vs_B": {
+     "n": 86,
+     "p_B": 0.27906976744186046,
+     "p_ani_all": 0.2441860465116279,
+     "delta": -0.034883720930232565,
+     "ci95": [
+      -0.08434159171898865,
+      0.030303030303030276
+     ]
+    },
+    "con_all_vs_B": {
+     "n": 86,
+     "p_B": 0.27906976744186046,
+     "p_con_all": 0.2441860465116279,
+     "delta": -0.034883720930232565,
+     "ci95": [
+      -0.08264462809917356,
+      0.06560109289617448
+     ]
+    }
+   },
+   "Direct paraphrase": {
+    "ani_all_vs_B": {
+     "n": 456,
+     "p_B": 0.9364035087719298,
+     "p_ani_all": 0.8947368421052632,
+     "delta": -0.04166666666666663,
+     "ci95": [
+      -0.07191050340206993,
+      -0.015184381778741818
+     ]
+    },
+    "con_all_vs_B": {
+     "n": 456,
+     "p_B": 0.9364035087719298,
+     "p_con_all": 0.9298245614035088,
+     "delta": -0.006578947368421018,
+     "ci95": [
+      -0.02421307506053261,
+      0.011013215859030812
+     ]
+    }
+   },
+   "Logical conclusion": {
+    "ani_all_vs_B": {
+     "n": 404,
+     "p_B": 0.8688118811881188,
+     "p_ani_all": 0.8465346534653465,
+     "delta": -0.022277227722772297,
+     "ci95": [
+      -0.045348774137557,
+      0.0
+     ]
+    },
+    "con_all_vs_B": {
+     "n": 404,
+     "p_B": 0.8688118811881188,
+     "p_con_all": 0.8787128712871287,
+     "delta": 0.00990099009900991,
+     "ci95": [
+      -0.01608579088471851,
+      0.037559567933919284
+     ]
+    }
+   }
+  }
+ },
+ "inputs_sha256": {
+  "requests": "4153f9d16f2caefef7ef9f0339941b7a7c1e856903f746aa64d9dd7c16b28958",
+  "results": "b6f7e3b80f4054de5eb861f0d89acc58831ba4b34004fbeabcb34edbc0546ba0",
+  "manifest": "3f3a36355eaf3c9e8bd5e5901c0f8406c3c8879640f9ad9741e716b1b4dd4d24",
+  "vanilla_B_results": "11cd3bdfcd5eae863ebe8bb6a92eb52a219843118c8426d23d8dfae53f325e42",
+  "identity_table": "6792b35e2d90c3b95abe71e2b3a1627b2da9f615a3342ae1628148427b8fd282"
+ }
+}

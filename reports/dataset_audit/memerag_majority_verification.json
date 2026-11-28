@@ -1,8 +1,8 @@
 [
   {
     "language": "en",
-    "raw_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\en.jsonl",
-    "majority_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\en_majority.jsonl",
+    "raw_file": "<PROJECT_ROOT>\\data\\raw\\memerag\\en.jsonl",
+    "majority_file": "<PROJECT_ROOT>\\data\\raw\\memerag\\en_majority.jsonl",
     "raw_queries": 150,
     "majority_queries": 150,
     "sentences": 226,
@@ -67,8 +67,8 @@
   },
   {
     "language": "de",
-    "raw_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\de.jsonl",
-    "majority_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\de_majority.jsonl",
+    "raw_file": "<PROJECT_ROOT>\\data\\raw\\memerag\\de.jsonl",
+    "majority_file": "<PROJECT_ROOT>\\data\\raw\\memerag\\de_majority.jsonl",
     "raw_queries": 150,
     "majority_queries": 150,
     "sentences": 272,
@@ -167,8 +167,8 @@
   },
   {
     "language": "es",
-    "raw_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\es.jsonl",
-    "majority_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\es_majority.jsonl",
+    "raw_file": "<PROJECT_ROOT>\\data\\raw\\memerag\\es.jsonl",
+    "majority_file": "<PROJECT_ROOT>\\data\\raw\\memerag\\es_majority.jsonl",
     "raw_queries": 150,
     "majority_queries": 150,
     "sentences": 276,
@@ -196,8 +196,8 @@
   },
   {
     "language": "fr",
-    "raw_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\fr.jsonl",
-    "majority_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\fr_majority.jsonl",
+    "raw_file": "<PROJECT_ROOT>\\data\\raw\\memerag\\fr.jsonl",
+    "majority_file": "<PROJECT_ROOT>\\data\\raw\\memerag\\fr_majority.jsonl",
     "raw_queries": 150,
     "majority_queries": 150,
     "sentences": 370,
@@ -263,8 +263,8 @@
   },
   {
     "language": "hi",
-    "raw_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\hi.jsonl",
-    "majority_file": "D:\\rag-llm-judge-reliability\\data\\raw\\memerag\\hi_majority.jsonl",
+    "raw_file": "<PROJECT_ROOT>\\data\\raw\\memerag\\hi.jsonl",
+    "majority_file": "<PROJECT_ROOT>\\data\\raw\\memerag\\hi_majority.jsonl",
     "raw_queries": 150,
     "majority_queries": 150,
     "sentences": 208,

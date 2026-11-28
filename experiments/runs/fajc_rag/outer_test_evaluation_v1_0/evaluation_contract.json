@@ -1,0 +1,165 @@
+{
+  "contract_id": "FAJC_RAG_OUTER_TEST_EVALUATION_CONTRACT_V1_0",
+  "status": "FROZEN",
+  "frozen_utc": "2026-11-20T00:00:00Z",
+  "frozen_before_any_outer_test_metric": true,
+  "user_confirmed_decisions_utc": "2026-11-20",
+  "evaluator_script": "fajc_outer_test_evaluation_v1_0.py",
+  "provider_calls_permitted": false,
+
+  "1_dataset_and_gold": {
+    "dataset": "MEMERAG-EXT",
+    "canonical_path": "data/processed/memerag_ext_canonical.parquet",
+    "canonical_sha256": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1",
+    "gold_column": "gold_factuality",
+    "gold_values": ["Supported", "Not Supported"],
+    "expected_gold_counts": {"Supported": 986, "Not Supported": 366},
+    "stratum_column": "gold_fine_grained_factuality",
+    "sources": [
+      "configs/experiment.yaml: evaluation.primary_memerag_label = gold_factuality",
+      "scripts/27_consolidate_baseline_analysis.py: EXPECTED_GOLD_VALUES, EXPECTED_CANONICAL_SHA256, to_binary()",
+      "reports/dataset_audit/memerag_majority_verification.json"
+    ],
+    "gold_use": "Offline scoring only, after predictions and this contract are frozen. Never sent to any provider; never used for routing, thresholds, prompts or mapping."
+  },
+
+  "2_prediction_target_and_label_mapping": {
+    "task": "Binary sentence-level factual support of a RAG answer sentence against its five supplied context passages",
+    "mapping": {"Not Supported": 0, "Supported": 1},
+    "mapping_source": "scripts/27_consolidate_baseline_analysis.py::to_binary",
+    "positive_class_note": "Metrics are reported for both classes; 'Not Supported' recall is the failure-detection rate and 'Supported' recall is 1 - false-rejection rate. No new mapping is introduced: baseline and specialist verdict strings equal the gold strings."
+  },
+
+  "3_identity": {
+    "sentence_key": ["language", "query_id", "sentence_id"],
+    "evaluation_key": ["outer_fold", "language", "query_id", "sentence_id"],
+    "normalisation": {"language": "str, strip, upper", "query_id": "str exactly as stored (e.g. '10558106#0'); never numeric", "sentence_id": "int; raw JSON value must already be int (no float/str coercion accepted)", "outer_fold": "int in {0..4}"},
+    "query_cluster_key": "query_key = language + '::' + query_id",
+    "expected_unique_sentences": 1352,
+    "expected_queries": 750,
+    "sources": ["scripts/27_consolidate_baseline_analysis.py::make_key", "fajc_heldout_verifier_runner_v1_2.py::make_key / KEY_COLS"]
+  },
+
+  "4_folds": {
+    "assignments_path": "splits/memerag_ext_nested_assignments.parquet",
+    "assignments_sha256": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164",
+    "join": "(language, query_id) -> outer_fold, many_to_one",
+    "expected_rows_per_fold": {"0": 274, "1": 277, "2": 271, "3": 261, "4": 269},
+    "expected_queries_per_fold": 150,
+    "consistency_checks": ["routing parquet outer_fold equals split outer_fold for every row", "baseline record outer_fold equals file fold and split fold", "specialist outer_evaluation_fold equals split fold"],
+    "sources": ["splits/memerag_ext_nested_manifest.json (status PASS)", "experiments/runs/fajc_rag/outer_test_routing_v1_2/routing_manifest.json fold_row_counts"]
+  },
+
+  "5_baseline_source": {
+    "paths": "experiments/runs/baseline/{judge_id}/outer_fold_{k}.jsonl, k = 0..4",
+    "excluded_paths": ["experiments/runs/baseline/gemini_3_5_flash_lite_pre_fix/ (superseded run)", "experiments/runs/baseline/smoke/", "*qwen3_8b_smoke*"],
+    "success_record": "record_type == 'baseline_judgment' (Qwen additionally status == 'success')",
+    "preserved_non_prediction_records": ["baseline_failure", "baseline_run_event"],
+    "required_field_values": {"prompt_version": "baseline-factuality-v1", "seed": 42},
+    "judges": {
+      "local_qwen3_8b": {"provider": "ollama", "model": "qwen3:8b"},
+      "gemini_3_5_flash_lite": {"provider": "google_gemini", "model": "gemini-3.5-flash-lite"},
+      "groq_gpt_oss_120b": {"provider": "groq", "model": "openai/gpt-oss-120b"}
+    },
+    "sources": ["scripts/27_consolidate_baseline_analysis.py::JUDGES, validate_success_record, collect_judge", "reports/baseline/*_independent_audit.json"]
+  },
+
+  "6_ani_source": {
+    "path": "experiments/runs/fajc_rag/outer_test_verifiers_v1_2/{judge_id}/ani.jsonl",
+    "success_record": "record_type == 'fajc_outer_test_verifier_judgment' and status == 'success'",
+    "preserved_non_prediction_records": ["fajc_outer_test_verifier_failure"],
+    "prompt_version": "fajc-ani-v2-development",
+    "prompt_instruction_sha256": "b63625854a3d58244539689f18c72ecc0c444e6018f25499a999db2f3445462b",
+    "schema_version": "fajc-verifier-schema-v1",
+    "expected_rows_per_judge": 411,
+    "audit": "experiments/runs/fajc_rag/outer_test_verifier_audits_v1_2/ani_independent_audit_v1_2.json (must be PASS, 0 failed checks, 0 problems)"
+  },
+
+  "7_con_source": {
+    "path": "experiments/runs/fajc_rag/outer_test_verifiers_v1_2/{judge_id}/con.jsonl",
+    "success_record": "record_type == 'fajc_outer_test_verifier_judgment' and status == 'success'",
+    "preserved_non_prediction_records": ["fajc_outer_test_verifier_failure"],
+    "prompt_version": "fajc-con-v0-development",
+    "prompt_instruction_sha256": "03136fe8aa89f55676c7758d65b313264f7326f5136c2e6ff421e75c0c1445d3",
+    "schema_version": "fajc-verifier-schema-v1",
+    "expected_rows_per_judge": 176,
+    "audit": "experiments/runs/fajc_rag/outer_test_verifier_audits_v1_2/con_independent_audit_v1_0.json (must be PASS, 0 failed checks, 0 problems)"
+  },
+
+  "8_routing_source": {
+    "path": "experiments/runs/fajc_rag/outer_test_routing_v1_2/outer_test_routing.parquet",
+    "sha256": "2c280a21b2c22197e751165832685236c330577a634be7e453fef2076712b916",
+    "manifest_status_required": "OUTER_TEST_ROUTING_AUDITED_PASS",
+    "audit": "experiments/runs/fajc_rag/outer_test_routing_v1_2/routing_independent_audit.json (PASS, 0 problems)",
+    "feature_audit": "experiments/runs/fajc_rag/outer_test_nli_features_v1_2/nli_outer_test_independent_audit.json (PASS, 0 failed, 0 problems)",
+    "frozen_thresholds": {"0": 0.52, "1": 0.34, "2": 0.40, "3": 0.38, "4": 0.36},
+    "rule": "if max(P_ANI,P_CON) >= threshold route to argmax(ANI,CON); otherwise NONE",
+    "expected_route_counts": {"ANI": 411, "CON": 176, "NONE": 765},
+    "modification": "none; routing is consumed as-is"
+  },
+
+  "9_final_fajc_prediction": {
+    "rule_id": "REPLACE_V1",
+    "definition": {
+      "ANI": "final = verdict of the ANI specialist run by the SAME judge model",
+      "CON": "final = verdict of the CON specialist run by the SAME judge model",
+      "NONE": "final = vanilla baseline verdict of the SAME judge"
+    },
+    "same_judge_requirement": "specialist record (provider, model) must equal the baseline record (provider, model) for that judge_id",
+    "provenance": "Not stated in any repository file (searched all .py/.md/.json/.yaml/.ps1). Structural evidence: specialists emit the full binary verdict schema (scripts/fajc_verifiers.py); the runner calls specialists only on routed rows of each judge (fajc_heldout_verifier_runner_v1_2.py); NONE rows have no specialist output. The rule was confirmed by the user on 2026-11-20 BEFORE any outer-test metric was computed.",
+    "alternatives_not_evaluated_as_primary": ["VETO_OR (Not Supported if baseline or specialist says Not Supported)"],
+    "other_fallbacks": "none. A routed row lacking a specialist success is a hard integrity failure; it is never back-filled with the baseline verdict."
+  },
+
+  "10_none_routed_treatment": "Identical to the vanilla baseline verdict of the same judge, so the paired difference on NONE rows is exactly 0 by construction. NONE rows are retained in every population-level metric.",
+
+  "11_missing_prediction_policy": "Fail closed. Any expected key without exactly one successful prediction (baseline for all 1,352; specialist for every routed key) stops the evaluator before scoring. Failure records never count as predictions. No row is ever dropped.",
+
+  "12_duplicate_prediction_policy": "Fail closed on more than one successful record per (judge, source, key), even when verdicts agree. Unexpected keys (not in the expected population or routed to another verifier) also fail.",
+
+  "13_metrics": {
+    "primary": {"name": "balanced_accuracy", "definition": "(recall_Supported + recall_NotSupported) / 2 on gold_factuality", "comparison": "paired difference FAJC - vanilla, per judge, pooled out-of-fold (each identity counted once)"},
+    "secondary": ["cohen_kappa (baseline co-primary in reports/baseline_analysis_v1)", "accuracy", "macro_f1", "macro_precision", "macro_recall (= balanced accuracy for binary)"],
+    "diagnostic": ["per-class precision/recall/F1 and support", "confusion matrix", "failure-conditioned miss rate P(pred Supported | fine-grained category) as in scripts/27", "per-fold, per-language and per-route metrics", "verdict-change and correctness-transition counts"],
+    "fold_reporting": "pooled out-of-fold metrics are primary; per-fold metrics with fold n, plus the unweighted mean of fold metrics labelled as such"
+  },
+
+  "14_confidence_intervals": {
+    "method": "paired query-cluster percentile bootstrap, stratified by outer fold (each fold's 150 query clusters resampled with replacement within the fold; both systems' predictions travel together)",
+    "cluster_unit": "query_key (750 clusters)",
+    "replicates": 10000,
+    "seed": 42,
+    "alpha": 0.05,
+    "estimator_note": "ratio metrics use resampled row totals in denominators (Σ multiplicity × cluster row count), correcting the defect in scripts/27::bootstrap_pairwise_difference",
+    "sensitivity": "primary endpoint repeated with context_group_id (736 clusters) as the cluster unit"
+  },
+
+  "15_paired_tests": {
+    "primary_test": "two-sided paired cluster permutation test: for each query cluster, independently swap the vanilla and FAJC predictions of all its rows with probability 1/2; statistic = difference in the metric; p = (1 + #{|Δ*| >= |Δobs|}) / (1 + B)",
+    "null_hypothesis": "within each query cluster the vanilla and FAJC prediction vectors are exchangeable (the two systems have the same performance distribution)",
+    "permutations": 10000,
+    "seed": 43,
+    "applied_to": ["balanced_accuracy (primary)", "cohen_kappa", "accuracy", "macro_f1"],
+    "additional_tests_for_accuracy": ["clustered McNemar (Durkalski et al., 2003) on query clusters - secondary", "exact McNemar on sentences - diagnostic only; independence assumption is violated by query clustering"],
+    "sensitivity": "primary permutation test repeated with context_group_id clusters"
+  },
+
+  "16_subgroups": {
+    "pre_specified_descriptive": ["outer fold", "language", "routing category (ANI/CON/NONE)", "gold fine-grained category (ANI, CON primary; controls; exploratory rare categories)"],
+    "inference": "subgroup CIs only (no hypothesis tests); explicitly exploratory. Route-conditioned results are subject to selection effects and are not comparable with population-level metrics."
+  },
+
+  "17_multiplicity": {
+    "primary_family": "Holm step-down across the 3 judges for the ΔBA permutation p-values, family-wise alpha 0.05",
+    "secondary_families": "separate Holm×3 families for Δκ, Δaccuracy and Δmacro-F1",
+    "not_adjusted": "subgroup, route, fold, language and sensitivity analyses are descriptive",
+    "cross_judge_summary": "the mean ΔBA across the 3 judges with a joint cluster bootstrap (same resampled clusters for all judges) is descriptive only. Sentences are not pooled across judges as independent observations."
+  },
+
+  "18_cost": {
+    "sources": "usage / latency / attempts fields in baseline and specialist JSONL records; manifests",
+    "rules": ["measured values only; missing provider usage fields are reported as unavailable, never imputed", "monetary cost = recorded expected_api_cost_usd (free tier / local); no pricing estimate is made because no pricing source exists in the repository", "failure records are counted as additional attempted requests where they represent item-level request failures"]
+  },
+
+  "19_ape_rag": "Out of scope for scoring: experiments/runs/ape and reports/ape contain no artifacts. Status reported as NOT_AVAILABLE; nothing is approximated."
+}

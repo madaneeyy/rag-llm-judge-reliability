@@ -1,0 +1,23 @@
+{
+ "protocol": "PROTOCOL_qwen_specialist_all_sentences_v1_0.md",
+ "rows": 2704,
+ "sentences": 1352,
+ "seed": 20261129,
+ "routed_bodies_hash_reproduced": "587/587",
+ "labels_included": false,
+ "instruction_sha256": {
+  "ani": "b63625854a3d58244539689f18c72ecc0c444e6018f25499a999db2f3445462b",
+  "con": "03136fe8aa89f55676c7758d65b313264f7326f5136c2e6ff421e75c0c1445d3"
+ },
+ "source_files_sha256": {
+  "experiments/runs/fajc_rag/outer_test_verifiers_v1_2/local_qwen3_8b/ani.jsonl": "273275d9a75c4314fa4fa773a4e1265dbff76a225bc14203b780961b9fb8d792",
+  "experiments/runs/fajc_rag/outer_test_verifiers_v1_2/local_qwen3_8b/con.jsonl": "b017e3b6c59493ad7eaba37d445c053ab61a61600f8d6517b382ef2fcb2e8344",
+  "experiments/runs/baseline/local_qwen3_8b/outer_fold_0.jsonl": "178d25424e8a0ba766183f853ccdc6d4e607ee2b8a39ab9a5b3a11efd51b22e4",
+  "experiments/runs/baseline/local_qwen3_8b/outer_fold_1.jsonl": "2fd8984b0db85685ffcd07039dc283a3e45c438775b7bc913a64c8b3c884ecc2",
+  "experiments/runs/baseline/local_qwen3_8b/outer_fold_2.jsonl": "73e4c09ab404bc2da5836365da7348ae399911ef498765695f12736158ab4bac",
+  "experiments/runs/baseline/local_qwen3_8b/outer_fold_3.jsonl": "395a16ac3b1aabc7a3840134dac47d145c3bed89e3cc9dc3efa43a7b3fac6bb4",
+  "experiments/runs/baseline/local_qwen3_8b/outer_fold_4.jsonl": "5f1c6e684b04061a594df6ec5ed64148dd666b0fabb80d0c91e42ee78a2370c0"
+ },
+ "upload_file_sha256": "4153f9d16f2caefef7ef9f0339941b7a7c1e856903f746aa64d9dd7c16b28958",
+ "builder_sha256": "d28587169124e93ff53178936018b0205020cc8d22b322a5d63a28f9fbcf841c"
+}

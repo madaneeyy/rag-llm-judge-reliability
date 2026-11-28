@@ -1,0 +1,53 @@
+{
+  "checks": {
+    "context_hashes": "PASS",
+    "frozen_fold_key_match": "PASS",
+    "gold_field_absence_in_artifact": "PASS",
+    "input_replay": "PASS",
+    "jsonl_structure_and_identity": "PASS",
+    "manifest": "PASS",
+    "prompt_hashes": "PASS",
+    "prompt_reconstruction": "PASS",
+    "scientific_metrics": "NOT_COMPUTED"
+  },
+  "details": {
+    "checkpoint_accounting": {
+      "failed_records_added_this_run": 0,
+      "remaining_incomplete_after_run": 0,
+      "skipped_existing_records_this_run": 0,
+      "successful_records_added_this_run": 261,
+      "total_successful_after_run": 261
+    }
+  },
+  "experiment_id": "EXP1_2_BASELINE_LIVE_GEMINI_FOLD3_AUDIT",
+  "failed_records": 0,
+  "gold_nonleakage_note": "Artifact-level check passed: no gold-derived fields are stored in the judgment records, and the manifest records gold_labels_loaded_by_runner=false and gold_labels_sent_to_provider=false. This does not cryptographically prove provider-side request contents beyond the runner's recorded prompt/input.",
+  "historical_failure_records": 0,
+  "historical_run_event_records": 0,
+  "input_normalization_note": "The runner stores raw canonical question/sentence strings in input metadata but uses stripped question/sentence strings to construct the locked transmitted prompt. The audit validates both representations accordingly.",
+  "jsonl_bytes": 3545920,
+  "jsonl_path": "<PROJECT_ROOT>\\experiments\\runs\\baseline\\gemini_3_5_flash_lite\\outer_fold_3.jsonl",
+  "jsonl_sha256": "336f43f74086d8b42a8ead6a82daea2314633c35612c624d0b21fb2eb49a55fe",
+  "judge_id": "gemini_3_5_flash_lite",
+  "languages": [
+    "DE",
+    "EN",
+    "ES",
+    "FR",
+    "HI"
+  ],
+  "manifest_path": "<PROJECT_ROOT>\\experiments\\runs\\baseline\\gemini_3_5_flash_lite\\outer_fold_3_manifest.json",
+  "manifest_sha256": "23e503ad4708349784ddf5920fd42ca46e47c9c9548a4c65f29445fca44e10db",
+  "model": "gemini-3.5-flash-lite",
+  "outer_fold": 3,
+  "physical_jsonl_records": 261,
+  "record_types": {
+    "baseline_judgment": 261
+  },
+  "scientific_metrics_computed": false,
+  "status": "PASS",
+  "statuses": {
+    "None": 261
+  },
+  "successful_records": 261
+}

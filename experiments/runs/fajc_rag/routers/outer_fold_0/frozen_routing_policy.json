@@ -1,0 +1,12 @@
+{
+  "ablation_model_artifact": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\routers\\outer_fold_0\\tfidf_router.joblib",
+  "ablation_representation": "word_tfidf",
+  "ablation_threshold": 0.44,
+  "calibration_only_selection": true,
+  "experiment_id": "EXP2_FAJC_ROUTER_0_1",
+  "outer_fold": 0,
+  "outer_test_used": false,
+  "primary_model_artifact": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\routers\\outer_fold_0\\embedding_router.joblib",
+  "primary_representation": "multilingual_sentence_embedding",
+  "primary_threshold": 0.45
+}

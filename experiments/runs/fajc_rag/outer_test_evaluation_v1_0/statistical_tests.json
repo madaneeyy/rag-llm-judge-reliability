@@ -1,0 +1,471 @@
+{
+  "primary_and_secondary_families": {
+    "balanced_accuracy": {
+      "role": "primary",
+      "method": "Holm step-down across 3 judges",
+      "alpha": 0.05,
+      "per_judge": {
+        "local_qwen3_8b": {
+          "observed_delta": -0.040321329210033285,
+          "ci95": [
+            -0.06376037221714319,
+            -0.020662278814360377
+          ],
+          "p_raw": 0.00019998000199980003,
+          "p_holm": 0.0005999400059994001,
+          "reject_h0_at_0_05": true
+        },
+        "gemini_3_5_flash_lite": {
+          "observed_delta": -0.0008701049668029537,
+          "ci95": [
+            -0.015619495871377134,
+            0.013444620624444445
+          ],
+          "p_raw": 0.9095090490950904,
+          "p_holm": 0.9095090490950904,
+          "reject_h0_at_0_05": false
+        },
+        "groq_gpt_oss_120b": {
+          "observed_delta": -0.028843702546026972,
+          "ci95": [
+            -0.04936789230271472,
+            -0.011239963149187257
+          ],
+          "p_raw": 0.0011998800119988001,
+          "p_holm": 0.0023997600239976003,
+          "reject_h0_at_0_05": true
+        }
+      }
+    },
+    "cohen_kappa": {
+      "role": "secondary",
+      "method": "Holm step-down across 3 judges",
+      "alpha": 0.05,
+      "per_judge": {
+        "local_qwen3_8b": {
+          "observed_delta": -0.06858733150027818,
+          "ci95": [
+            -0.11412888741172164,
+            -0.03116361878710488
+          ],
+          "p_raw": 0.0004999500049995,
+          "p_holm": 0.0014998500149985001,
+          "reject_h0_at_0_05": true
+        },
+        "gemini_3_5_flash_lite": {
+          "observed_delta": 0.017655153586168093,
+          "ci95": [
+            -0.006652379972362353,
+            0.04311823270143464
+          ],
+          "p_raw": 0.1663833616638336,
+          "p_holm": 0.1663833616638336,
+          "reject_h0_at_0_05": false
+        },
+        "groq_gpt_oss_120b": {
+          "observed_delta": -0.045802299779817535,
+          "ci95": [
+            -0.08044398754445112,
+            -0.014414080680648056
+          ],
+          "p_raw": 0.0032996700329967,
+          "p_holm": 0.0065993400659934,
+          "reject_h0_at_0_05": true
+        }
+      }
+    },
+    "accuracy": {
+      "role": "secondary",
+      "method": "Holm step-down across 3 judges",
+      "alpha": 0.05,
+      "per_judge": {
+        "local_qwen3_8b": {
+          "observed_delta": -0.019970414201183506,
+          "ci95": [
+            -0.034554286725222066,
+            -0.006802721088435382
+          ],
+          "p_raw": 0.0052994700529947,
+          "p_holm": 0.015898410158984102,
+          "reject_h0_at_0_05": true
+        },
+        "gemini_3_5_flash_lite": {
+          "observed_delta": 0.016272189349112454,
+          "ci95": [
+            0.004267122665778953,
+            0.029433420800533208
+          ],
+          "p_raw": 0.011698830116988301,
+          "p_holm": 0.023397660233976603,
+          "reject_h0_at_0_05": true
+        },
+        "groq_gpt_oss_120b": {
+          "observed_delta": -0.017011834319526575,
+          "ci95": [
+            -0.03047096966236978,
+            -0.0037565034982390538
+          ],
+          "p_raw": 0.015498450154984501,
+          "p_holm": 0.023397660233976603,
+          "reject_h0_at_0_05": true
+        }
+      }
+    },
+    "macro_f1": {
+      "role": "secondary",
+      "method": "Holm step-down across 3 judges",
+      "alpha": 0.05,
+      "per_judge": {
+        "local_qwen3_8b": {
+          "observed_delta": -0.03482726212192733,
+          "ci95": [
+            -0.05814865636862898,
+            -0.01582506324915237
+          ],
+          "p_raw": 0.00039996000399960006,
+          "p_holm": 0.0011998800119988001,
+          "reject_h0_at_0_05": true
+        },
+        "gemini_3_5_flash_lite": {
+          "observed_delta": 0.011777274976931928,
+          "ci95": [
+            -0.0007976129243670856,
+            0.025198280868513192
+          ],
+          "p_raw": 0.0695930406959304,
+          "p_holm": 0.0695930406959304,
+          "reject_h0_at_0_05": false
+        },
+        "groq_gpt_oss_120b": {
+          "observed_delta": -0.022657963687039873,
+          "ci95": [
+            -0.0400164246738356,
+            -0.006867795911104647
+          ],
+          "p_raw": 0.0035996400359964,
+          "p_holm": 0.0071992800719928,
+          "reject_h0_at_0_05": true
+        }
+      }
+    }
+  },
+  "per_judge_tests": {
+    "local_qwen3_8b": {
+      "permutation_query_cluster": {
+        "balanced_accuracy": {
+          "observed_delta": -0.040321329210033285,
+          "p_two_sided": 0.00019998000199980003,
+          "permutations": 10000,
+          "null_sd": 0.011511757469663922
+        },
+        "cohen_kappa": {
+          "observed_delta": -0.06858733150027818,
+          "p_two_sided": 0.0004999500049995,
+          "permutations": 10000,
+          "null_sd": 0.02112456925021583
+        },
+        "accuracy": {
+          "observed_delta": -0.019970414201183506,
+          "p_two_sided": 0.0052994700529947,
+          "permutations": 10000,
+          "null_sd": 0.0072021853411236274
+        },
+        "macro_f1": {
+          "observed_delta": -0.03482726212192733,
+          "p_two_sided": 0.00039996000399960006,
+          "permutations": 10000,
+          "null_sd": 0.010653535990557095
+        }
+      },
+      "mcnemar": {
+        "discordant_vanilla_correct_fajc_wrong": 42,
+        "discordant_vanilla_wrong_fajc_correct": 15,
+        "exact_mcnemar_sentence_level": {
+          "p_two_sided": 0.00046000500864878935,
+          "role": "diagnostic only; assumes independent sentences (violated)"
+        },
+        "clustered_mcnemar_durkalski_2003": {
+          "chi2_df1": 7.838709677419355,
+          "p_value": 0.005113909661480631,
+          "clusters": 750,
+          "role": "secondary test for Δaccuracy"
+        }
+      },
+      "bootstrap_ci95_delta": {
+        "accuracy": [
+          -0.034554286725222066,
+          -0.006802721088435382
+        ],
+        "balanced_accuracy": [
+          -0.06376037221714319,
+          -0.020662278814360377
+        ],
+        "cohen_kappa": [
+          -0.11412888741172164,
+          -0.03116361878710488
+        ],
+        "macro_precision": [
+          -0.04721715011252603,
+          -0.008103915265339599
+        ],
+        "macro_recall": [
+          -0.06376037221714319,
+          -0.020662278814360377
+        ],
+        "macro_f1": [
+          -0.05814865636862898,
+          -0.01582506324915237
+        ],
+        "supported_precision": [
+          -0.0387505757542185,
+          -0.013398482269830746
+        ],
+        "supported_recall": [
+          -0.006537955446828989,
+          0.014734774066797574
+        ],
+        "supported_f1": [
+          -0.0203942073636252,
+          -0.0024707636785225645
+        ],
+        "not_supported_precision": [
+          -0.058784623352293716,
+          0.0008370950535908773
+        ],
+        "not_supported_recall": [
+          -0.13056403447428605,
+          -0.04679734385114157
+        ],
+        "not_supported_f1": [
+          -0.09743591925400932,
+          -0.0280843834127193
+        ]
+      }
+    },
+    "gemini_3_5_flash_lite": {
+      "permutation_query_cluster": {
+        "balanced_accuracy": {
+          "observed_delta": -0.0008701049668029537,
+          "p_two_sided": 0.9095090490950904,
+          "permutations": 10000,
+          "null_sd": 0.007223261032120876
+        },
+        "cohen_kappa": {
+          "observed_delta": 0.017655153586168093,
+          "p_two_sided": 0.1663833616638336,
+          "permutations": 10000,
+          "null_sd": 0.012602817456154738
+        },
+        "accuracy": {
+          "observed_delta": 0.016272189349112454,
+          "p_two_sided": 0.011698830116988301,
+          "permutations": 10000,
+          "null_sd": 0.006296211879916255
+        },
+        "macro_f1": {
+          "observed_delta": 0.011777274976931928,
+          "p_two_sided": 0.0695930406959304,
+          "permutations": 10000,
+          "null_sd": 0.006573917857190668
+        }
+      },
+      "mcnemar": {
+        "discordant_vanilla_correct_fajc_wrong": 24,
+        "discordant_vanilla_wrong_fajc_correct": 46,
+        "exact_mcnemar_sentence_level": {
+          "p_two_sided": 0.011526409654363478,
+          "role": "diagnostic only; assumes independent sentences (violated)"
+        },
+        "clustered_mcnemar_durkalski_2003": {
+          "chi2_df1": 6.54054054054054,
+          "p_value": 0.010544330566972708,
+          "clusters": 750,
+          "role": "secondary test for Δaccuracy"
+        }
+      },
+      "bootstrap_ci95_delta": {
+        "accuracy": [
+          0.004267122665778953,
+          0.029433420800533208
+        ],
+        "balanced_accuracy": [
+          -0.015619495871377134,
+          0.013444620624444445
+        ],
+        "cohen_kappa": [
+          -0.006652379972362353,
+          0.04311823270143464
+        ],
+        "macro_precision": [
+          -0.005905374675693106,
+          0.017413925985747643
+        ],
+        "macro_recall": [
+          -0.015619495871377134,
+          0.013444620624444445
+        ],
+        "macro_f1": [
+          -0.0007976129243670856,
+          0.025198280868513192
+        ],
+        "supported_precision": [
+          -0.024787834359280145,
+          -0.0030025041433177665
+        ],
+        "supported_recall": [
+          0.022862255464235457,
+          0.05153724375358621
+        ],
+        "supported_f1": [
+          0.007181482795118118,
+          0.027940446179784653
+        ],
+        "not_supported_precision": [
+          0.009320673792149703,
+          0.040930386708114525
+        ],
+        "not_supported_recall": [
+          -0.06489675516224191,
+          -0.013697694438206412
+        ],
+        "not_supported_f1": [
+          -0.010147387845672706,
+          0.023376734734896355
+        ]
+      }
+    },
+    "groq_gpt_oss_120b": {
+      "permutation_query_cluster": {
+        "balanced_accuracy": {
+          "observed_delta": -0.028843702546026972,
+          "p_two_sided": 0.0011998800119988001,
+          "permutations": 10000,
+          "null_sd": 0.009361756483970756
+        },
+        "cohen_kappa": {
+          "observed_delta": -0.045802299779817535,
+          "p_two_sided": 0.0032996700329967,
+          "permutations": 10000,
+          "null_sd": 0.01623596243837953
+        },
+        "accuracy": {
+          "observed_delta": -0.017011834319526575,
+          "p_two_sided": 0.015498450154984501,
+          "permutations": 10000,
+          "null_sd": 0.0067606930874392025
+        },
+        "macro_f1": {
+          "observed_delta": -0.022657963687039873,
+          "p_two_sided": 0.0035996400359964,
+          "permutations": 10000,
+          "null_sd": 0.008123524548693662
+        }
+      },
+      "mcnemar": {
+        "discordant_vanilla_correct_fajc_wrong": 51,
+        "discordant_vanilla_wrong_fajc_correct": 28,
+        "exact_mcnemar_sentence_level": {
+          "p_two_sided": 0.012812402175831373,
+          "role": "diagnostic only; assumes independent sentences (violated)"
+        },
+        "clustered_mcnemar_durkalski_2003": {
+          "chi2_df1": 6.223529411764706,
+          "p_value": 0.012606356727047829,
+          "clusters": 750,
+          "role": "secondary test for Δaccuracy"
+        }
+      },
+      "bootstrap_ci95_delta": {
+        "accuracy": [
+          -0.03047096966236978,
+          -0.0037565034982390538
+        ],
+        "balanced_accuracy": [
+          -0.04936789230271472,
+          -0.011239963149187257
+        ],
+        "cohen_kappa": [
+          -0.08044398754445112,
+          -0.014414080680648056
+        ],
+        "macro_precision": [
+          -0.03631394245871194,
+          -0.005326557721083697
+        ],
+        "macro_recall": [
+          -0.04936789230271472,
+          -0.011239963149187257
+        ],
+        "macro_f1": [
+          -0.0400164246738356,
+          -0.006867795911104647
+        ],
+        "supported_precision": [
+          -0.033340696857984964,
+          -0.00847841607647105
+        ],
+        "supported_recall": [
+          -0.01629940587363151,
+          0.010406641915714972
+        ],
+        "supported_f1": [
+          -0.020775965963373444,
+          -0.001412464569708314
+        ],
+        "not_supported_precision": [
+          -0.043297168839439376,
+          0.0017203946869912086
+        ],
+        "not_supported_recall": [
+          -0.09289771415377521,
+          -0.02185759191469046
+        ],
+        "not_supported_f1": [
+          -0.06065718068380361,
+          -0.01202790000779155
+        ]
+      }
+    }
+  },
+  "sensitivity_context_group": {
+    "local_qwen3_8b": {
+      "cluster_unit": "context_group_id",
+      "clusters": 736,
+      "delta_balanced_accuracy": -0.040321329210033285,
+      "delta_balanced_accuracy_ci95": [
+        -0.06320531332618627,
+        -0.02028639447707362
+      ],
+      "permutation_p_two_sided": 9.999000099990002e-05
+    },
+    "gemini_3_5_flash_lite": {
+      "cluster_unit": "context_group_id",
+      "clusters": 736,
+      "delta_balanced_accuracy": -0.0008701049668029537,
+      "delta_balanced_accuracy_ci95": [
+        -0.015631894400809792,
+        0.013174268824692206
+      ],
+      "permutation_p_two_sided": 0.9081091890810918
+    },
+    "groq_gpt_oss_120b": {
+      "cluster_unit": "context_group_id",
+      "clusters": 736,
+      "delta_balanced_accuracy": -0.028843702546026972,
+      "delta_balanced_accuracy_ci95": [
+        -0.04841684831649081,
+        -0.01101829117346804
+      ],
+      "permutation_p_two_sided": 0.001999800019998
+    }
+  },
+  "parameters": {
+    "bootstrap_reps": 10000,
+    "bootstrap_seed": 42,
+    "permutations": 10000,
+    "permutation_seed": 43,
+    "query_clusters": 750,
+    "context_groups": 736
+  },
+  "null_hypothesis": "within each query cluster the vanilla and FAJC prediction vectors are exchangeable (the two systems have the same performance distribution)"
+}

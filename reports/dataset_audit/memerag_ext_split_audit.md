@@ -114,11 +114,11 @@ source-level independence cannot be proven from this schema alone.
 
 ## Frozen artifacts
 
-- Query index: `D:\rag-llm-judge-reliability\data\processed\memerag_ext_query_index.parquet`
+- Query index: `<PROJECT_ROOT>\data\processed\memerag_ext_query_index.parquet`
 - Query index SHA-256: `b78b53349ad05096e9769fdc8521ce92459c78a481251d863f2184508f56a9f2`
-- Nested assignments: `D:\rag-llm-judge-reliability\splits\memerag_ext_nested_assignments.parquet`
+- Nested assignments: `<PROJECT_ROOT>\splits\memerag_ext_nested_assignments.parquet`
 - Nested assignments SHA-256: `a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164`
-- Manifest: `D:\rag-llm-judge-reliability\splits\memerag_ext_nested_manifest.json`
+- Manifest: `<PROJECT_ROOT>\splits\memerag_ext_nested_manifest.json`
 
 ## Validation
 

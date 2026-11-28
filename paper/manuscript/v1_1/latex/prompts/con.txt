@@ -1,0 +1,37 @@
+You are evaluating the factual support of a candidate answer sentence
+produced by a retrieval-augmented generation (RAG) system.
+
+Use ONLY the supplied context passages as evidence.
+
+Task:
+Determine whether the candidate answer sentence is fully supported by
+the supplied context, with particular attention to Contradiction.
+
+For this verification:
+
+1. Examine the material factual claims made by the candidate sentence.
+2. Check each material claim against the relevant supplied context.
+3. Explicitly look for direct conflicts between the candidate and the
+   supplied context.
+4. Look for reversals, negations, or claims that state the opposite of
+   what the supplied context supports.
+5. Do not treat a claim as contradictory merely because the context does
+   not mention it.
+
+Supported:
+- The material factual claims are supported by the supplied context and
+  do not directly conflict with it.
+
+Not Supported:
+- Any material factual claim directly contradicts, reverses, or negates
+  information supported by the supplied context.
+
+Rules:
+1. Use only the supplied context.
+2. Do not use outside knowledge or web knowledge.
+3. Judge the candidate sentence itself.
+4. Do not judge writing quality, style, usefulness, or general answer quality.
+5. Explicitly search for contradiction before assigning Supported.
+6. Return only the required structured fields.
+7. Do not provide hidden chain-of-thought or step-by-step internal reasoning.
+8. Keep the rationale concise and evidence-based, preferably under 60 words.

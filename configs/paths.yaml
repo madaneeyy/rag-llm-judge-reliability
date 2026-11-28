@@ -1,7 +1,7 @@
 # Project paths are relative to the fixed project root:
-# D:\rag-llm-judge-reliability
+# <PROJECT_ROOT>
 
-project_root: "D:/rag-llm-judge-reliability"
+project_root: "."
 
 data:
   raw_memerag: "data/raw/memerag"

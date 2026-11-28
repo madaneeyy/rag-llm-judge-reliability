@@ -1,0 +1,67 @@
+{
+  "calibration_rows_used_for_training_or_CV": false,
+  "development_source_rows_across_folds": 3566,
+  "elapsed_seconds": 63.27,
+  "experiment_id": "EXP3_FAJC_NLI_ROUTER_V1_2",
+  "feature_manifest_sha256": "4010bdf67dfa596faf7bc199e4d1a33d5f3b1748f4ce49e85992a6bc4078bd55",
+  "feature_records": 1352,
+  "feature_table_sha256": "55daa2b39a29a9884510258a51f90a58131e0a6927d339e822049b6c5b2d5b92",
+  "files": {
+    "development_cv_fold_metrics.csv": "749e99eebdecf9ae72905e4fd87fbcc5661b027924a448bbd0c089749c1c71eb",
+    "development_cv_oof_predictions.parquet": "adda41802a9b3872bf1c33b9f545ed5a5f135d4ac6707177ed080d6d3e070aa5",
+    "development_cv_summary.csv": "08396759d4ec50f6042ac2188ed798c5a8927c68b43e8f96bd9ff26cdc770120"
+  },
+  "group_key": "query_id",
+  "independent_feature_audit_sha256": "14aa2545c57a57cf0f36d75307379fbe3bad1aaa3b340f2db970084cadc8c847",
+  "methods_compared": [
+    "NLI",
+    "Embedding",
+    "TF-IDF"
+  ],
+  "nli_feature_columns": [
+    "nli_entailment_max",
+    "nli_entailment_mean",
+    "nli_entailment_top2_mean",
+    "nli_entailment_min",
+    "nli_entailment_std",
+    "nli_neutral_max",
+    "nli_neutral_mean",
+    "nli_neutral_top2_mean",
+    "nli_neutral_min",
+    "nli_neutral_std",
+    "nli_contradiction_max",
+    "nli_contradiction_mean",
+    "nli_contradiction_top2_mean",
+    "nli_contradiction_min",
+    "nli_contradiction_std"
+  ],
+  "oof_predictions_rows": 10698,
+  "oof_rows_per_method": 3566,
+  "outer_evaluation_folds": 5,
+  "outer_test_artifact_loaded": false,
+  "outer_test_labels_or_predictions_used": false,
+  "router_classifier": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "max_iter": 2000,
+    "random_state": 42,
+    "solver": "lbfgs",
+    "type": "LogisticRegression"
+  },
+  "source_artifact_sha256": "a9269f7d7071dd3ee3b3d7e919d29d7ff8df6e18f8db435629ce8c64f9714511",
+  "splitter": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42)",
+  "status": "DEVELOPMENT_CV_COMPLETE_PENDING_REVIEW",
+  "tfidf_configuration": {
+    "dtype": "float32",
+    "input_text_source": "existing complete router_input_text; no Transformer sequence truncation applies to TF-IDF",
+    "lowercase": true,
+    "max_features": 100000,
+    "min_df": 2,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true
+  },
+  "threshold_selection_performed": false
+}

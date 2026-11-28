@@ -1,0 +1,87 @@
+{
+  "purpose": "Gap 3 text-overlap scan: documented NLI fine-tuning corpora of MoritzLaurer/mDeBERTa-v3-base-mnli-xnli vs MEMERAG-Ext benchmark text",
+  "checkpoint": {
+    "repo": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "revision": "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c",
+    "model_card": "https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-mnli-xnli/blob/8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c/README.md",
+    "documented_fine_tuning_data": "MultiNLI train (392,702 English pairs) + XNLI validation/dev (2,490 x 15 languages = 37,350); no machine-translated data",
+    "documented_evaluation_data": "XNLI test",
+    "pretraining_corpus": "CC100 (mDeBERTa-v3-base pretraining) - NOT scanned, UNRESOLVED",
+    "note": "Model-card claims were established before this task; this task did not re-download or hash model weights."
+  },
+  "local_storage": {
+    "directory": "data/raw/nli_provenance_v1_0/",
+    "git_ignored": true,
+    "git_ignore_rule": ".gitignore:85 data/raw/",
+    "handling": "Archives treated as untrusted data. Data/README/paper members extracted with Python zipfile under -I after a path-traversal check; macOS metadata members (__MACOSX/*, .DS_Store, 'Icon\\r') skipped. The scan reads the .jsonl/.tsv members directly from the zip archives. Nothing from the archives was executed."
+  },
+  "downloads": [
+    {
+      "name": "MultiNLI 1.0",
+      "url": "https://cims.nyu.edu/~sbowman/multinli/multinli_1.0.zip",
+      "local_file": "data/raw/nli_provenance_v1_0/multinli_1.0.zip",
+      "retrieval_started_utc": "2026-11-20T12:56:54Z",
+      "retrieval_completed_utc": "2026-11-20T13:08:43Z",
+      "size_bytes": 226850426,
+      "sha256": "049f507b9e36b1fcb756cfd5aeb3b7a0cfcb84bf023793652987f7e7e0957822",
+      "md5": "0f70aaf66293b3c088a864891db51353",
+      "server_headers": {"last-modified": "Mon, 16 Apr 2018 02:07:16 GMT", "etag": "\"d85767a-569edae4cfd00\"", "content-length": "226850426", "content-type": "application/zip"},
+      "headers_file_sha256": "7d3755156ba37d5ebe1c6caff5ff446198ca1c303e379cf43381e3f4eeb66654",
+      "members_used": {
+        "multinli_1.0/multinli_1.0_train.jsonl": {"bytes": 492421641, "sha256": "e440e582329a812feca8fedfed2dc6932aaddd99aad32bf894b4c3a2d4206032", "rows": 392702},
+        "multinli_1.0/multinli_1.0_dev_matched.jsonl": {"bytes": 12925073, "sha256": "9db14e02591c51b7c0401802382f01602ce97c21697a68a263f8c4b5958229a6", "rows": 10000},
+        "multinli_1.0/multinli_1.0_dev_mismatched.jsonl": {"bytes": 13460535, "sha256": "65f3a993919f6a26f1468145a7ea2a7d8f5da175f1fee93a14315ba4fda0fd0e", "rows": 10000},
+        "multinli_1.0/paper.pdf": {"bytes": 196418, "sha256": "a33e8868232e285f839829d06262e3331e7b039b833115a270f5deabfae65410", "role": "bundled data description paper containing the license statement"}
+      },
+      "fields_used": ["sentence1 (premise)", "sentence2 (hypothesis)", "pairID", "genre"],
+      "fields_not_used": "gold_label / annotator labels are parsed as part of each JSON line but never stored or used",
+      "license": {
+        "source_checked": ["project page https://cims.nyu.edu/~sbowman/multinli/ (License section: 'See details in the data description paper.'; page sha256 48c8a61495f38a379d54fce92b5690421e1d7ee8f98fbc2cad8974cc282ae974)", "bundled README.txt: 'License information ... included in the accompanying PDF'", "bundled paper.pdf (Williams, Nangia & Bowman, NAACL 2018), Data Collection section"],
+        "text": "The current version of the corpus is freely available at nyu.edu/projects/bowman/multinli/ for typical machine learning uses, and may be modified and redistributed. The majority of the corpus is released under the OANC's license, which allows all content to be freely used, modified, and shared under permissive terms. The data in the FICTION section falls under several permissive licenses; Seven Swords is available under a Creative Commons Share-Alike 3.0 Unported License, and with the explicit permission of the author, Living History and Password Incorrect are available under Creative Commons Attribution 3.0 Unported Licenses; the remaining works of fiction are in the public domain in the United States (but may be licensed differently elsewhere).",
+        "permits_this_analysis": true,
+        "attribution": "Williams et al. 2018 (cite)"
+      }
+    },
+    {
+      "name": "XNLI 1.0",
+      "url": "https://dl.fbaipublicfiles.com/XNLI/XNLI-1.0.zip",
+      "local_file": "data/raw/nli_provenance_v1_0/XNLI-1.0.zip",
+      "retrieval_started_utc": "2026-11-20T13:08:43Z",
+      "retrieval_completed_utc": "2026-11-20T13:09:22Z",
+      "size_bytes": 17865352,
+      "sha256": "4ba1d5e1afdb7161f0f23c66dc787802ccfa8a25a3ddd3b165a35e50df346ab1",
+      "md5": "53393158739ec671c34f205efc7d1666",
+      "md5_matches_server_s3_metadata": true,
+      "server_headers": {"last-modified": "Mon, 17 Jun 2019 16:30:59 GMT", "etag": "\"eb6c82bde87076002ba8caf85ae84afa-2\"", "x-amz-version-id": "YQsx0ioJIqqTz_NZmJgwrEsav3iSu6_s", "content-length": "17865352"},
+      "headers_file_sha256": "47ec004326d1b892028965c1a4b6b99a44d9fac7873cecfa36b2d21fae0720d5",
+      "huggingface_fallback_used": false,
+      "members_used": {
+        "XNLI-1.0/xnli.dev.tsv": {"bytes": 22020265, "sha256": "618976b23ddf482e4eaae3746435949a02ca5db00ef724e2a14c5f913f9cfa1e", "rows": 37350, "per_language": 2490, "languages": ["ar","bg","de","el","en","es","fr","hi","ru","sw","th","tr","ur","vi","zh"]},
+        "XNLI-1.0/xnli.test.tsv": {"bytes": 44596286, "sha256": "22f944b571ebaa1762d962288f82b3415758ca0a5f67f5c9b5d85b724d9753ba", "rows": 75150, "per_language": 5010},
+        "XNLI-1.0/README.md": {"bytes": 2848, "sha256": "a1d695dcecb338eb82df13bfb738a2530f8b25f12ca63fa012525f04f4238469"}
+      },
+      "fields_used": ["language", "sentence1 (premise)", "sentence2 (hypothesis)", "pairID"],
+      "fields_not_used": "gold_label, label1-5 not read (pandas usecols)",
+      "license": {
+        "source_checked": ["https://github.com/facebookresearch/XNLI README.md ('XNLI is licensed under the license found in the LICENSE file'; sha256 4e86be59f176e08b11ef31b1a1224f068aa52fa10d283fca0890b1a4e2b87612)", "https://raw.githubusercontent.com/facebookresearch/XNLI/main/LICENSE (sha256 1d8ca66080a2701508a70be4ddad4be28c509bcc3397a682fb8edf767fdd7a00), retrieved 2026-11-20T13:00Z"],
+        "text": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)",
+        "permits_this_analysis": true,
+        "conditions": "Non-commercial use only; attribution (Conneau et al. 2018). This analysis is non-commercial research; corpus text is not redistributed beyond truncated excerpts of flagged pairs. If this project has any commercial use, re-check.",
+        "note": "The bundled XNLI-1.0/README.md contains no license text; the license comes from the GitHub repository LICENSE file."
+      }
+    }
+  ],
+  "benchmark": {
+    "path": "data/processed/memerag_ext_canonical.parquet",
+    "sha256": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1",
+    "size_bytes": 1910988,
+    "columns_read": ["language", "query_id", "sentence_id", "sentence", "context_json"],
+    "gold_or_label_columns_read": false,
+    "sentence_rows": 1352,
+    "queries": 750,
+    "unique_passages": 3730,
+    "unique_passage_definition": "unique (language, raw passage text) across the 5 context_json passages of every row",
+    "sentences_by_language": {"DE": 272, "EN": 226, "ES": 276, "FR": 370, "HI": 208},
+    "passages_by_language": {"DE": 746, "EN": 745, "ES": 749, "FR": 749, "HI": 741}
+  }
+}

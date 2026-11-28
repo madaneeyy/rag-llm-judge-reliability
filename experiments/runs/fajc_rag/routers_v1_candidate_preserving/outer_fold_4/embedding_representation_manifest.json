@@ -1,0 +1,40 @@
+{
+  "all_context_tokens_covered": true,
+  "backbone_max_position_embeddings": 512,
+  "calibration": {
+    "all_passage_content_tokens_covered": true,
+    "candidate_complete_window_rate": 1.0,
+    "context_passages": 1850,
+    "embedding_dimension": 384,
+    "encoded_windows": 1888,
+    "max_encoded_input_tokens": 399,
+    "mean_windows_per_passage": 1.0205405405405406,
+    "source_rows": 370
+  },
+  "candidate_first_in_every_window": true,
+  "context_passages_per_candidate": 5,
+  "development": {
+    "all_passage_content_tokens_covered": true,
+    "candidate_complete_window_rate": 1.0,
+    "context_passages": 3565,
+    "embedding_dimension": 384,
+    "encoded_windows": 3639,
+    "max_encoded_input_tokens": 391,
+    "mean_windows_per_passage": 1.020757363253857,
+    "source_rows": 713
+  },
+  "embedding_dimension": 384,
+  "embedding_max_seq_length": 512,
+  "experiment_id": "EXP2_FAJC_ROUTER_0_2_CANDIDATE_PRESERVING",
+  "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "model_revision": "383bbb10e05bb8885acd71a7956dc2d823b60305c",
+  "outer_fold": 4,
+  "outer_test_used": false,
+  "passage_window_overlap_tokens": 64,
+  "passage_window_tokens": 320,
+  "pooling": "mean windows within each passage; equal-weight mean across passages; L2-normalize at each stage",
+  "representation": "candidate_preserving_passage_window_mean_pool_v1",
+  "window_audit_path": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\routers_v1_candidate_preserving\\outer_fold_4\\embedding_window_audit.parquet",
+  "window_audit_rows": 5527,
+  "window_audit_sha256": "e6869f83286c8c6f15931b42b5502b20e59afbb6da505169baf7519c6581c2b2"
+}

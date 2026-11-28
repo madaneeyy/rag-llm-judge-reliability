@@ -1,0 +1,11 @@
+Data and model outputs: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+https://creativecommons.org/licenses/by-nc/4.0/
+
+All files in this package that contain or are derived from MEMERAG-EXT (questions, passages, answer sentences,
+labels, and the judges' requests and outputs) are shared under CC BY-NC 4.0, the licence of MEMERAG
+(Cruz Blandón et al., 2025; https://github.com/amazon-science/MEMERAG). Changes: the released majority-vote files
+were converted to a canonical table, split into query-grouped folds, and used as inputs to LLM judges whose
+requests and outputs are included. The MEMERAG authors ask that the data not be used to train models; please
+respect that request.
+
+Code (all .py and .ps1 files) is licensed separately under the MIT licence (see LICENSE).

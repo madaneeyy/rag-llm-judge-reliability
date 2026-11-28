@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2026-09-21T11:09:02.284663+00:00",
+  "ollama_version": {
+    "version": "0.34.2"
+  },
+  "model": "qwen3:8b",
+  "model_id": "500a1f067a9f",
+  "seed": 42,
+  "temperature": 0,
+  "think": false,
+  "cuda_visible_devices": null,
+  "canonical_path": "/kaggle/working/rag_llm_judge/data/processed/memerag_ext_canonical.parquet",
+  "canonical_sha256": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1",
+  "language_values_observed": [
+    "DE",
+    "EN",
+    "ES",
+    "FR",
+    "HI"
+  ]
+}

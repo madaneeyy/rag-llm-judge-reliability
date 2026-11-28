@@ -1,0 +1,31 @@
+judge_id,fine_grained_category,category_role,gold_factuality,n,predicted_supported_n,predicted_not_supported_n,miss_rate,miss_rate_ci95_low,miss_rate_ci95_high
+local_qwen3_8b,Direct paraphrase,supported_control,Supported,456,414,42,0.9078947368421053,0.8771542592051432,0.9347379862700229
+local_qwen3_8b,Logical conclusion,supported_control,Supported,404,347,57,0.8589108910891089,0.8190709046454768,0.8956743002544529
+local_qwen3_8b,Adds new information,primary_failure,Not Supported,233,91,142,0.3905579399141631,0.3257918552036199,0.4590943230589153
+local_qwen3_8b,Other,unclassified,Supported,126,105,21,0.8333333333333334,0.7661290322580645,0.8951612903225806
+local_qwen3_8b,Contradiction,primary_failure,Not Supported,86,21,65,0.2441860465116279,0.13020515752032522,0.5106382978723404
+local_qwen3_8b,Mis-referencing,exploratory_failure,Not Supported,13,10,3,0.7692307692307693,0.5,1.0
+local_qwen3_8b,Nuance shift,exploratory_failure,Not Supported,11,8,3,0.7272727272727273,0.45454545454545453,1.0
+local_qwen3_8b,Wrong reasoning,exploratory_failure,Not Supported,11,3,8,0.2727272727272727,0.0,0.5454545454545454
+local_qwen3_8b,Other mistake,exploratory_failure,Not Supported,7,2,5,0.2857142857142857,0.0,0.6666666666666666
+local_qwen3_8b,Opinion as fact,exploratory_failure,Not Supported,5,4,1,0.8,0.0,1.0
+gemini_3_5_flash_lite,Direct paraphrase,supported_control,Supported,456,343,113,0.7521929824561403,0.7045939427093695,0.7966457023060797
+gemini_3_5_flash_lite,Logical conclusion,supported_control,Supported,404,274,130,0.6782178217821783,0.6280193236714976,0.7275049882629108
+gemini_3_5_flash_lite,Adds new information,primary_failure,Not Supported,233,30,203,0.12875536480686695,0.08396946564885496,0.1782608695652174
+gemini_3_5_flash_lite,Other,unclassified,Supported,126,102,24,0.8095238095238095,0.7398373983739838,0.8740740740740741
+gemini_3_5_flash_lite,Contradiction,primary_failure,Not Supported,86,3,83,0.03488372093023256,0.0,0.125
+gemini_3_5_flash_lite,Mis-referencing,exploratory_failure,Not Supported,13,2,11,0.15384615384615385,0.0,0.38461538461538464
+gemini_3_5_flash_lite,Nuance shift,exploratory_failure,Not Supported,11,1,10,0.09090909090909091,0.0,0.2727272727272727
+gemini_3_5_flash_lite,Wrong reasoning,exploratory_failure,Not Supported,11,4,7,0.36363636363636365,0.09090909090909091,0.6363636363636364
+gemini_3_5_flash_lite,Other mistake,exploratory_failure,Not Supported,7,0,7,0.0,0.0,0.0
+gemini_3_5_flash_lite,Opinion as fact,exploratory_failure,Not Supported,5,3,2,0.6,0.0,1.0
+groq_gpt_oss_120b,Direct paraphrase,supported_control,Supported,456,397,59,0.8706140350877193,0.8359899925776152,0.9024390243902439
+groq_gpt_oss_120b,Logical conclusion,supported_control,Supported,404,329,75,0.8143564356435643,0.775,0.8523022598870056
+groq_gpt_oss_120b,Adds new information,primary_failure,Not Supported,233,45,188,0.19313304721030042,0.14410480349344978,0.24454827954846065
+groq_gpt_oss_120b,Other,unclassified,Supported,126,109,17,0.8650793650793651,0.8032786885245902,0.921875
+groq_gpt_oss_120b,Contradiction,primary_failure,Not Supported,86,6,80,0.06976744186046512,0.018864976415094343,0.20408163265306123
+groq_gpt_oss_120b,Mis-referencing,exploratory_failure,Not Supported,13,1,12,0.07692307692307693,0.0,0.25
+groq_gpt_oss_120b,Nuance shift,exploratory_failure,Not Supported,11,2,9,0.18181818181818182,0.0,0.45454545454545453
+groq_gpt_oss_120b,Wrong reasoning,exploratory_failure,Not Supported,11,6,5,0.5454545454545454,0.2727272727272727,0.8181818181818182
+groq_gpt_oss_120b,Other mistake,exploratory_failure,Not Supported,7,0,7,0.0,0.0,0.0
+groq_gpt_oss_120b,Opinion as fact,exploratory_failure,Not Supported,5,4,1,0.8,0.0,1.0

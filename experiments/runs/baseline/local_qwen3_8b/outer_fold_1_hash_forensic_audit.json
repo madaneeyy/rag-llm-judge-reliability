@@ -1,0 +1,21 @@
+{
+  "audit_type": "fold_1_hash_forensic_audit",
+  "audit_version": "v6.1",
+  "timestamp_utc": "2026-09-21T12:28:51.190300+00:00",
+  "outer_fold": 1,
+  "judge_id": "local_qwen3_8b",
+  "provider": "ollama",
+  "model": "qwen3:8b",
+  "model_id": "500a1f067a9f",
+  "records": 277,
+  "expected_records": 277,
+  "hash_candidate_matches": {
+    "H0_exact_prompt": 277
+  },
+  "hash_status": "PASS",
+  "exact_prompt_mismatch_examples": [],
+  "hash_unmatched_examples": [],
+  "context_hash_errors": [],
+  "response_errors": [],
+  "status": "PASS"
+}

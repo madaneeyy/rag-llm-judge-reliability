@@ -1,0 +1,1647 @@
+{
+ "params": {
+  "normalization_norm": "unicodedata NFKC -> str.casefold -> collapse all whitespace runs to one space -> strip",
+  "normalization_alnum": "norm variant, then every char whose Unicode category starts with 'P' (punctuation) or 'S' (symbol) replaced by a space, whitespace collapsed, strip. Combining marks (M*, e.g. Devanagari matras/virama) are kept; Devanagari danda (U+0964/0965, category Po) is removed. No transliteration.",
+  "tokenization": "whitespace split of the alnum variant",
+  "shingle_n_sentence": 5,
+  "shingle_n_passage": 8,
+  "shingle_containment_threshold": 0.5,
+  "containment_definition": "benchmark-side: |distinct shared shingles| / |distinct benchmark-unit shingles|; corpus-side (secondary): |shared| / |distinct corpus-text shingles|",
+  "char_ngram": 5,
+  "char_jaccard_threshold": 0.8,
+  "char_jaccard_text": "norm variant (punctuation kept) character 5-grams, set Jaccard",
+  "candidate_generation": "inverted index over benchmark shingles; a (benchmark unit, corpus text) pair is a candidate iff it shares >=1 shingle",
+  "substring_containment": "token-boundary containment on the alnum variant: ' '+a+' ' in ' '+b+' '",
+  "substring_min_tokens_for_flag": 5,
+  "substring_note": "containment hits where the contained text has < 5 alnum tokens are counted but not flagged (short generic strings)"
+ },
+ "benchmark": {
+  "path": "data/processed/memerag_ext_canonical.parquet",
+  "sha256": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1",
+  "columns_read": [
+   "language",
+   "query_id",
+   "sentence_id",
+   "sentence",
+   "context_json"
+  ],
+  "sentence_rows": 1352,
+  "queries": 750,
+  "units_by_type_language": {
+   "passage|DE": 746,
+   "passage|EN": 745,
+   "passage|ES": 749,
+   "passage|FR": 749,
+   "passage|HI": 741,
+   "sentence|DE": 272,
+   "sentence|EN": 226,
+   "sentence|ES": 276,
+   "sentence|FR": 370,
+   "sentence|HI": 208
+  },
+  "unique_passages_definition": "unique (language, raw passage text)",
+  "units_too_short_for_shingles": {
+   "sentences_lt_5_tokens": 28,
+   "passages_lt_8_tokens": 8,
+   "units_with_0_alnum_tokens": 4
+  },
+  "sentence_tokens_min_median_max": [
+   0,
+   17.0,
+   92
+  ],
+  "passage_tokens_min_median_max": [
+   2,
+   91.0,
+   1030
+  ]
+ },
+ "corpus_row_counts": {
+  "mnli_train": 392702,
+  "mnli_dev_matched": 10000,
+  "mnli_dev_mismatched": 10000,
+  "xnli_dev": 37350,
+  "xnli_test": 75150
+ },
+ "xnli_language_row_counts": {
+  "xnli_dev": {
+   "ar": 2490,
+   "bg": 2490,
+   "de": 2490,
+   "el": 2490,
+   "en": 2490,
+   "es": 2490,
+   "fr": 2490,
+   "hi": 2490,
+   "ru": 2490,
+   "sw": 2490,
+   "th": 2490,
+   "tr": 2490,
+   "ur": 2490,
+   "vi": 2490,
+   "zh": 2490
+  },
+  "xnli_test": {
+   "ar": 5010,
+   "bg": 5010,
+   "de": 5010,
+   "el": 5010,
+   "en": 5010,
+   "es": 5010,
+   "fr": 5010,
+   "hi": 5010,
+   "ru": 5010,
+   "sw": 5010,
+   "th": 5010,
+   "tr": 5010,
+   "ur": 5010,
+   "vi": 5010,
+   "zh": 5010
+  }
+ },
+ "documented_training_corpora": [
+  "mnli_train",
+  "xnli_dev"
+ ],
+ "secondary_not_documented_as_training": [
+  "mnli_dev_matched",
+  "mnli_dev_mismatched",
+  "xnli_test"
+ ],
+ "counts": {
+  "mnli_train": {
+   "premise": {
+    "meta": {
+     "rows": 392702,
+     "unique_texts": 128144,
+     "unique_texts_with_zero_alnum_tokens": 0,
+     "short_corpus_text_in_bench_pairs_unflagged": 1349,
+     "short_corpus_text_in_bench_distinct_corpus_texts_unflagged": 246,
+     "short_bench_unit_in_corpus_pairs_unflagged": 4748,
+     "short_bench_unit_in_corpus_distinct_units_unflagged": 6,
+     "candidate_pairs_sharing_ge1_shingle": 69,
+     "seconds": 8.6
+    },
+    "units_flagged": {
+     "sentence|DE": {
+      "n_units": 272,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|EN": {
+      "n_units": 226,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 1,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 1,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 1
+     },
+     "sentence|ES": {
+      "n_units": 276,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|FR": {
+      "n_units": 370,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|HI": {
+      "n_units": 208,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|DE": {
+      "n_units": 746,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|EN": {
+      "n_units": 745,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 3,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 3
+     },
+     "passage|ES": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|FR": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|HI": {
+      "n_units": 741,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     }
+    }
+   },
+   "hypothesis": {
+    "meta": {
+     "rows": 392702,
+     "unique_texts": 391501,
+     "unique_texts_with_zero_alnum_tokens": 0,
+     "short_corpus_text_in_bench_pairs_unflagged": 8236,
+     "short_corpus_text_in_bench_distinct_corpus_texts_unflagged": 438,
+     "short_bench_unit_in_corpus_pairs_unflagged": 4652,
+     "short_bench_unit_in_corpus_distinct_units_unflagged": 6,
+     "candidate_pairs_sharing_ge1_shingle": 110,
+     "seconds": 13.8
+    },
+    "units_flagged": {
+     "sentence|DE": {
+      "n_units": 272,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|EN": {
+      "n_units": 226,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 1,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 1
+     },
+     "sentence|ES": {
+      "n_units": 276,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|FR": {
+      "n_units": 370,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|HI": {
+      "n_units": 208,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|DE": {
+      "n_units": 746,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|EN": {
+      "n_units": 745,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 1,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 1
+     },
+     "passage|ES": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|FR": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|HI": {
+      "n_units": 741,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     }
+    }
+   }
+  },
+  "mnli_dev_matched": {
+   "premise": {
+    "meta": {
+     "rows": 10000,
+     "unique_texts": 3334,
+     "unique_texts_with_zero_alnum_tokens": 0,
+     "short_corpus_text_in_bench_pairs_unflagged": 69,
+     "short_corpus_text_in_bench_distinct_corpus_texts_unflagged": 12,
+     "short_bench_unit_in_corpus_pairs_unflagged": 106,
+     "short_bench_unit_in_corpus_distinct_units_unflagged": 4,
+     "candidate_pairs_sharing_ge1_shingle": 3,
+     "seconds": 0.2
+    },
+    "units_flagged": {
+     "sentence|DE": {
+      "n_units": 272,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|EN": {
+      "n_units": 226,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|ES": {
+      "n_units": 276,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|FR": {
+      "n_units": 370,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|HI": {
+      "n_units": 208,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|DE": {
+      "n_units": 746,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|EN": {
+      "n_units": 745,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|ES": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|FR": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|HI": {
+      "n_units": 741,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     }
+    }
+   },
+   "hypothesis": {
+    "meta": {
+     "rows": 10000,
+     "unique_texts": 9999,
+     "unique_texts_with_zero_alnum_tokens": 0,
+     "short_corpus_text_in_bench_pairs_unflagged": 85,
+     "short_corpus_text_in_bench_distinct_corpus_texts_unflagged": 21,
+     "short_bench_unit_in_corpus_pairs_unflagged": 134,
+     "short_bench_unit_in_corpus_distinct_units_unflagged": 4,
+     "candidate_pairs_sharing_ge1_shingle": 2,
+     "seconds": 0.3
+    },
+    "units_flagged": {
+     "sentence|DE": {
+      "n_units": 272,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|EN": {
+      "n_units": 226,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|ES": {
+      "n_units": 276,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|FR": {
+      "n_units": 370,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|HI": {
+      "n_units": 208,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|DE": {
+      "n_units": 746,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|EN": {
+      "n_units": 745,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|ES": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|FR": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|HI": {
+      "n_units": 741,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     }
+    }
+   }
+  },
+  "mnli_dev_mismatched": {
+   "premise": {
+    "meta": {
+     "rows": 10000,
+     "unique_texts": 3335,
+     "unique_texts_with_zero_alnum_tokens": 0,
+     "short_corpus_text_in_bench_pairs_unflagged": 21,
+     "short_corpus_text_in_bench_distinct_corpus_texts_unflagged": 4,
+     "short_bench_unit_in_corpus_pairs_unflagged": 105,
+     "short_bench_unit_in_corpus_distinct_units_unflagged": 4,
+     "candidate_pairs_sharing_ge1_shingle": 5,
+     "seconds": 0.2
+    },
+    "units_flagged": {
+     "sentence|DE": {
+      "n_units": 272,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|EN": {
+      "n_units": 226,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|ES": {
+      "n_units": 276,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|FR": {
+      "n_units": 370,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|HI": {
+      "n_units": 208,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|DE": {
+      "n_units": 746,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|EN": {
+      "n_units": 745,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|ES": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|FR": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|HI": {
+      "n_units": 741,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     }
+    }
+   },
+   "hypothesis": {
+    "meta": {
+     "rows": 10000,
+     "unique_texts": 9997,
+     "unique_texts_with_zero_alnum_tokens": 0,
+     "short_corpus_text_in_bench_pairs_unflagged": 60,
+     "short_corpus_text_in_bench_distinct_corpus_texts_unflagged": 9,
+     "short_bench_unit_in_corpus_pairs_unflagged": 124,
+     "short_bench_unit_in_corpus_distinct_units_unflagged": 4,
+     "candidate_pairs_sharing_ge1_shingle": 4,
+     "seconds": 0.4
+    },
+    "units_flagged": {
+     "sentence|DE": {
+      "n_units": 272,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|EN": {
+      "n_units": 226,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|ES": {
+      "n_units": 276,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|FR": {
+      "n_units": 370,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|HI": {
+      "n_units": 208,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|DE": {
+      "n_units": 746,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|EN": {
+      "n_units": 745,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|ES": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|FR": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|HI": {
+      "n_units": 741,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     }
+    }
+   }
+  },
+  "xnli_dev": {
+   "premise": {
+    "meta": {
+     "rows": 37350,
+     "unique_texts": 12445,
+     "unique_texts_with_zero_alnum_tokens": 0,
+     "short_corpus_text_in_bench_pairs_unflagged": 0,
+     "short_corpus_text_in_bench_distinct_corpus_texts_unflagged": 0,
+     "short_bench_unit_in_corpus_pairs_unflagged": 42,
+     "short_bench_unit_in_corpus_distinct_units_unflagged": 4,
+     "candidate_pairs_sharing_ge1_shingle": 22,
+     "seconds": 0.8
+    },
+    "units_flagged": {
+     "sentence|DE": {
+      "n_units": 272,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|EN": {
+      "n_units": 226,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|ES": {
+      "n_units": 276,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|FR": {
+      "n_units": 370,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|HI": {
+      "n_units": 208,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|DE": {
+      "n_units": 746,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|EN": {
+      "n_units": 745,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|ES": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|FR": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|HI": {
+      "n_units": 741,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     }
+    }
+   },
+   "hypothesis": {
+    "meta": {
+     "rows": 37350,
+     "unique_texts": 37331,
+     "unique_texts_with_zero_alnum_tokens": 0,
+     "short_corpus_text_in_bench_pairs_unflagged": 0,
+     "short_corpus_text_in_bench_distinct_corpus_texts_unflagged": 0,
+     "short_bench_unit_in_corpus_pairs_unflagged": 76,
+     "short_bench_unit_in_corpus_distinct_units_unflagged": 4,
+     "candidate_pairs_sharing_ge1_shingle": 89,
+     "seconds": 1.2
+    },
+    "units_flagged": {
+     "sentence|DE": {
+      "n_units": 272,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|EN": {
+      "n_units": 226,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|ES": {
+      "n_units": 276,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|FR": {
+      "n_units": 370,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|HI": {
+      "n_units": 208,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|DE": {
+      "n_units": 746,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|EN": {
+      "n_units": 745,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|ES": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|FR": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|HI": {
+      "n_units": 741,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     }
+    }
+   }
+  },
+  "xnli_test": {
+   "premise": {
+    "meta": {
+     "rows": 75150,
+     "unique_texts": 25039,
+     "unique_texts_with_zero_alnum_tokens": 1,
+     "short_corpus_text_in_bench_pairs_unflagged": 2,
+     "short_corpus_text_in_bench_distinct_corpus_texts_unflagged": 1,
+     "short_bench_unit_in_corpus_pairs_unflagged": 129,
+     "short_bench_unit_in_corpus_distinct_units_unflagged": 5,
+     "candidate_pairs_sharing_ge1_shingle": 22,
+     "seconds": 1.7
+    },
+    "units_flagged": {
+     "sentence|DE": {
+      "n_units": 272,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|EN": {
+      "n_units": 226,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|ES": {
+      "n_units": 276,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|FR": {
+      "n_units": 370,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|HI": {
+      "n_units": 208,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|DE": {
+      "n_units": 746,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|EN": {
+      "n_units": 745,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|ES": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|FR": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|HI": {
+      "n_units": 741,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     }
+    }
+   },
+   "hypothesis": {
+    "meta": {
+     "rows": 75150,
+     "unique_texts": 75101,
+     "unique_texts_with_zero_alnum_tokens": 1,
+     "short_corpus_text_in_bench_pairs_unflagged": 0,
+     "short_corpus_text_in_bench_distinct_corpus_texts_unflagged": 0,
+     "short_bench_unit_in_corpus_pairs_unflagged": 200,
+     "short_bench_unit_in_corpus_distinct_units_unflagged": 4,
+     "candidate_pairs_sharing_ge1_shingle": 146,
+     "seconds": 2.9
+    },
+    "units_flagged": {
+     "sentence|DE": {
+      "n_units": 272,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|EN": {
+      "n_units": 226,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|ES": {
+      "n_units": 276,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "sentence|FR": {
+      "n_units": 370,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 3,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 3
+     },
+     "sentence|HI": {
+      "n_units": 208,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|DE": {
+      "n_units": 746,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|EN": {
+      "n_units": 745,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|ES": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|FR": {
+      "n_units": 749,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     },
+     "passage|HI": {
+      "n_units": 741,
+      "units_flagged_exact_raw": 0,
+      "units_flagged_exact_norm": 0,
+      "units_flagged_exact_alnum": 0,
+      "units_flagged_bench_in_corpus": 0,
+      "units_flagged_corpus_in_bench": 0,
+      "units_flagged_shingle_bench_containment": 0,
+      "units_flagged_shingle_corpus_containment": 0,
+      "units_flagged_char5_jaccard": 0,
+      "units_flagged_any": 0
+     }
+    }
+   }
+  }
+ },
+ "flagged_pair_total": 12,
+ "flagged_pair_tally_by_corpus_and_flag": {
+  "mnli_train": {
+   "corpus_in_bench": 5,
+   "exact_alnum": 1,
+   "shingle_corpus_containment": 1
+  },
+  "xnli_test": {
+   "shingle_corpus_containment": 6
+  }
+ },
+ "flagged_pair_tally_by_classification": {
+  "short generic string": 6,
+  "boilerplate/common phrase": 6
+ },
+ "positive_controls": [
+  {
+   "control": "CTRL1_exact_premise",
+   "type": "sentence",
+   "expected_any_of": [
+    "exact_raw"
+   ],
+   "flags_observed": [
+    "bench_in_corpus",
+    "char5_jaccard",
+    "corpus_in_bench",
+    "exact_alnum",
+    "exact_norm",
+    "exact_raw",
+    "shingle_bench_containment",
+    "shingle_corpus_containment"
+   ],
+   "detected": true,
+   "detected_by_any_flag": true,
+   "text": "The Pacific War actually began 70 minutes before the attack on Pearl Harbor, on Malaysia's east coast, near Kota Bharu."
+  },
+  {
+   "control": "CTRL2a_case_punct_DELETED_variant",
+   "type": "sentence",
+   "expected_any_of": [
+    "exact_alnum"
+   ],
+   "flags_observed": [
+    "shingle_bench_containment",
+    "shingle_corpus_containment"
+   ],
+   "detected": false,
+   "detected_by_any_flag": true,
+   "text": "  THE PACIFIC WAR ACTUALLY BEGAN 70 MINUTES BEFORE THE ATTACK ON PEARL HARBOR ON MALAYSIAS EAST COAST NEAR KOTA BHARU !! "
+  },
+  {
+   "control": "CTRL2b_case_punct_SPACED_variant",
+   "type": "sentence",
+   "expected_any_of": [
+    "exact_alnum"
+   ],
+   "flags_observed": [
+    "bench_in_corpus",
+    "corpus_in_bench",
+    "exact_alnum",
+    "shingle_bench_containment",
+    "shingle_corpus_containment"
+   ],
+   "detected": true,
+   "detected_by_any_flag": true,
+   "text": "  THE PACIFIC WAR ACTUALLY BEGAN 70 MINUTES BEFORE THE ATTACK ON PEARL HARBOR  ON MALAYSIA S EAST COAST  NEAR KOTA BHARU  !! "
+  },
+  {
+   "control": "CTRL3_one_word_substituted",
+   "type": "sentence",
+   "expected_any_of": [
+    "shingle_bench_containment",
+    "char5_jaccard"
+   ],
+   "flags_observed": [
+    "char5_jaccard",
+    "shingle_bench_containment",
+    "shingle_corpus_containment"
+   ],
+   "detected": true,
+   "detected_by_any_flag": true,
+   "text": "The Pacific War actually began 70 minutes before the attack zzzplaceholder Pearl Harbor, on Malaysia's east coast, near Kota Bharu."
+  },
+  {
+   "control": "CTRL4_premise_embedded_in_passage",
+   "type": "passage",
+   "expected_any_of": [
+    "corpus_in_bench",
+    "shingle_corpus_containment"
+   ],
+   "flags_observed": [
+    "corpus_in_bench",
+    "shingle_corpus_containment"
+   ],
+   "detected": true,
+   "detected_by_any_flag": true,
+   "text": "Electric vehicles seemed to be the most viable option, similar to the steam automobiles.  It was first invented in the early 1800s, and became a viable option o..."
+  },
+  {
+   "control": "CTRL5_hypothesis_embedded_in_longer_sentence",
+   "type": "sentence",
+   "expected_any_of": [
+    "corpus_in_bench"
+   ],
+   "flags_observed": [
+    "corpus_in_bench",
+    "shingle_bench_containment",
+    "shingle_corpus_containment"
+   ],
+   "detected": true,
+   "detected_by_any_flag": true,
+   "text": "As reported, The increased in diagnoses has been tied to environmental factors and nothing else according to sources."
+  },
+  {
+   "control": "CTRL6_xnli_hi_exact",
+   "type": "sentence",
+   "expected_any_of": [
+    "exact_raw"
+   ],
+   "flags_observed": [
+    "bench_in_corpus",
+    "char5_jaccard",
+    "corpus_in_bench",
+    "exact_alnum",
+    "exact_norm",
+    "exact_raw",
+    "shingle_bench_containment",
+    "shingle_corpus_containment"
+   ],
+   "detected": true,
+   "detected_by_any_flag": true,
+   "text": "मुझे नहीं पता था कि मैं क्या कर रहा था या कुछ भी, इसलिए वाशिंगटन में किसी निर्दिष्ट स्थान पर रिपोर्ट करना था ।"
+  },
+  {
+   "control": "CTRL7_xnli_hi_danda_removed_nfkc",
+   "type": "sentence",
+   "expected_any_of": [
+    "exact_alnum",
+    "exact_norm"
+   ],
+   "flags_observed": [
+    "bench_in_corpus",
+    "char5_jaccard",
+    "corpus_in_bench",
+    "exact_alnum",
+    "shingle_bench_containment",
+    "shingle_corpus_containment"
+   ],
+   "detected": true,
+   "detected_by_any_flag": true,
+   "text": "मुझे नहीं पता था कि मैं क्या कर रहा था या कुछ भी, इसलिए वाशिंगटन में किसी निर्दिष्ट स्थान पर रिपोर्ट करना था "
+  },
+  {
+   "control": "CTRL8_xnli_de_prefix_truncated",
+   "type": "sentence",
+   "expected_any_of": [
+    "bench_in_corpus",
+    "shingle_bench_containment"
+   ],
+   "flags_observed": [
+    "bench_in_corpus",
+    "char5_jaccard",
+    "shingle_bench_containment",
+    "shingle_corpus_containment"
+   ],
+   "detected": true,
+   "detected_by_any_flag": true,
+   "text": "nicht was ich vorhatte oder so, ich musste mich an einen bestimmten Ort in Washington melden."
+  }
+ ],
+ "positive_controls_all_detected_by_expected_flag": false,
+ "positive_controls_all_detected_by_any_flag": true,
+ "python": "3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)]",
+ "pandas": "3.0.6"
+}

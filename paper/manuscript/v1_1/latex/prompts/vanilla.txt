@@ -1,0 +1,29 @@
+You are evaluating the factual support of a candidate answer sentence produced
+by a retrieval-augmented generation (RAG) system.
+
+Use ONLY the supplied context passages as evidence.
+
+Task:
+Decide whether the candidate answer sentence is fully supported by the
+supplied context.
+
+Supported:
+- The context directly states the claim, or
+- the claim is a logically valid conclusion that follows from the context.
+
+Not Supported:
+- the sentence adds information that is not supported by the context,
+- contradicts the context,
+- makes an unsupported inference,
+- misreferences the context,
+- or otherwise contains a factual claim that the context does not support.
+
+Rules:
+1. Do not use outside knowledge or web knowledge.
+2. Do not judge writing quality, style, usefulness, or general answer quality.
+3. Judge the candidate sentence itself.
+4. If any factual portion of the candidate sentence is unsupported, choose Not
+   Supported.
+5. Return only the required structured fields.
+6. Do not provide hidden chain-of-thought or step-by-step internal reasoning.
+7. Keep the rationale concise and evidence-based, preferably under 60 words.

@@ -1,0 +1,29 @@
+{
+ "protocol": "PROTOCOL_qwen_packaging_diagnostic_v1_0.md",
+ "request_file_sha256": "8f7c459c45a054c0bdf378183ce7090eca39993417fb1cb3bcc9016b4d9a9aaa",
+ "ollama_version": "0.34.2",
+ "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+ "run_started_utc": "2026-11-27T19:15:04.503942Z",
+ "run_finished_utc": "2026-11-27T22:09:57.585948Z",
+ "success_positions": 2704,
+ "expected": 2704,
+ "failure_records": 0,
+ "gpu": "GPU 0: Tesla T4 (UUID: GPU-aa8484ff-452f-aa8b-2bef-e562fe1a68c7)\nGPU 1: Tesla T4 (UUID: GPU-5372b47c-e0a0-7e4e-89f9-ddcb56da3a10)\n",
+ "ollama_ps_samples": [
+  "NAME        ID              SIZE       PROCESSOR    CONTEXT    UNTIL              \nqwen3:8b    500a1f067a9f    10.0 GB    100% GPU     32768      4 minutes from now    \n",
+  "NAME        ID              SIZE       PROCESSOR    CONTEXT    UNTIL              \nqwen3:8b    500a1f067a9f    10.0 GB    100% GPU     32768      4 minutes from now    \n",
+  "NAME        ID              SIZE       PROCESSOR    CONTEXT    UNTIL              \nqwen3:8b    500a1f067a9f    10.0 GB    100% GPU     32768      4 minutes from now    \n",
+  "NAME        ID              SIZE       PROCESSOR    CONTEXT    UNTIL              \nqwen3:8b    500a1f067a9f    10.0 GB    100% GPU     32768      4 minutes from now    \n",
+  "NAME        ID              SIZE       PROCESSOR    CONTEXT    UNTIL              \nqwen3:8b    500a1f067a9f    10.0 GB    100% GPU     32768      4 minutes from now    \n",
+  "NAME        ID              SIZE       PROCESSOR    CONTEXT    UNTIL              \nqwen3:8b    500a1f067a9f    10.0 GB    100% GPU     32768      4 minutes from now    \n",
+  "NAME        ID              SIZE       PROCESSOR    CONTEXT    UNTIL              \nqwen3:8b    500a1f067a9f    10.0 GB    100% GPU     32768      4 minutes from now    \n",
+  "NAME        ID              SIZE       PROCESSOR    CONTEXT    UNTIL              \nqwen3:8b    500a1f067a9f    10.0 GB    100% GPU     32768      4 minutes from now    \n",
+  "NAME        ID              SIZE       PROCESSOR    CONTEXT    UNTIL              \nqwen3:8b    500a1f067a9f    10.0 GB    100% GPU     32768      4 minutes from now    \n",
+  "NAME        ID              SIZE       PROCESSOR    CONTEXT    UNTIL              \nqwen3:8b    500a1f067a9f    10.0 GB    100% GPU     32768      4 minutes from now    \n",
+  "NAME        ID              SIZE       PROCESSOR    CONTEXT    UNTIL              \nqwen3:8b    500a1f067a9f    10.0 GB    100% GPU     32768      4 minutes from now    \n",
+  "NAME        ID              SIZE       PROCESSOR    CONTEXT    UNTIL              \nqwen3:8b    500a1f067a9f    10.0 GB    100% GPU     32768      4 minutes from now    \n",
+  "NAME        ID              SIZE       PROCESSOR    CONTEXT    UNTIL              \nqwen3:8b    500a1f067a9f    10.0 GB    100% GPU     32768      4 minutes from now    \n",
+  "NAME        ID              SIZE       PROCESSOR    CONTEXT    UNTIL              \nqwen3:8b    500a1f067a9f    10.0 GB    100% GPU     32768      4 minutes from now    \n"
+ ],
+ "results_sha256": "11cd3bdfcd5eae863ebe8bb6a92eb52a219843118c8426d23d8dfae53f325e42"
+}

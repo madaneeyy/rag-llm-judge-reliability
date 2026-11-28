@@ -1,0 +1,42 @@
+{
+  "calibration_queries": 150,
+  "calibration_router_target_counts": {
+    "ANI": 54,
+    "CON": 47,
+    "NONE": 269
+  },
+  "calibration_sentence_rows": 370,
+  "development_queries": 450,
+  "development_router_target_counts": {
+    "ANI": 133,
+    "CON": 26,
+    "NONE": 554
+  },
+  "development_sentence_rows": 713,
+  "outer_fold": 4,
+  "primary_embedding": {
+    "calibration_balanced_accuracy": 0.6123156033251211,
+    "calibration_embeddings_sha256": "ac69f675694430e0ab1611fb98f2ef26abdbb073c9a14be5a93fe5c9e8d08445",
+    "calibration_macro_f1": 0.6154589371980677,
+    "calibration_special_route_rate": 0.17297297297297298,
+    "class_weight": "balanced",
+    "classifier_C": 1.0,
+    "classifier_max_iter": 2000,
+    "classifier_solver": "lbfgs",
+    "development_embeddings_sha256": "ffd66819105e8a3679b65f05b780d5829ad16794f6c83d8a813ad794ecdb8843",
+    "development_fit_balanced_accuracy": 0.5497275540976853,
+    "development_fit_macro_f1": 0.5550222931806618,
+    "embedding_dimension": 384,
+    "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "model_revision": "383bbb10e05bb8885acd71a7956dc2d823b60305c",
+    "selected_threshold": 0.51
+  },
+  "tfidf_ablation": {
+    "calibration_balanced_accuracy": 0.3480884850153747,
+    "calibration_macro_f1": 0.32112184648416536,
+    "calibration_special_route_rate": 0.04864864864864865,
+    "development_fit_balanced_accuracy": 0.9352261520226559,
+    "development_fit_macro_f1": 0.819971348386662,
+    "selected_threshold": 0.45
+  }
+}

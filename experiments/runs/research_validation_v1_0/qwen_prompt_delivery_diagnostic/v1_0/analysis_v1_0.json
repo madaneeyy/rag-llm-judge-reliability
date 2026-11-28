@@ -1,0 +1,75 @@
+{
+ "role": "DIAGNOSTIC (protocol v1.0): descriptive bootstrap intervals; no tests; frozen results unchanged",
+ "integrity_checks": {
+  "request_file_hash": true,
+  "one_success_per_request": true,
+  "request_hash_matches_upload": true,
+  "identity_matches_upload": true,
+  "valid_verdicts": true,
+  "ollama_0_34_2": true,
+  "model_digest_500a1f067a9f": true,
+  "manifest_results_hash": true
+ },
+ "stage1_no_labels": {
+  "replication_A_vs_original_agreement": 0.9763313609467456,
+  "replication_discordant": 32,
+  "packaging_A_vs_B_agreement": 0.9534023668639053,
+  "packaging_flips_A_S_to_B_NS": 16,
+  "packaging_flips_A_NS_to_B_S": 47,
+  "failure_records": 0,
+  "retried_successes": 0
+ },
+ "stage2_labels": {
+  "frozen_reference_vanilla_vs_fajc": {
+   "ba_vanilla_verdict": 0.7492573626397987,
+   "ba_fajc_verdict": 0.7089360334297654,
+   "delta": -0.040321329210033285,
+   "ci95": [
+    -0.06376037221714319,
+    -0.020662278814360377
+   ]
+  },
+  "matched_packaging_B_vs_fajcB": {
+   "ba_B": 0.7233731253948725,
+   "ba_fajc_B": 0.6996835478114366,
+   "delta": -0.023689577583435928,
+   "ci95": [
+    -0.04477790025672265,
+    -0.004454919865827038
+   ]
+  },
+  "same_run_original_packaging_A_vs_fajcA": {
+   "ba_A": 0.7451174364601691,
+   "ba_fajc_A": 0.7032748090756936,
+   "delta": -0.04184262738447553,
+   "ci95": [
+    -0.06605093192635429,
+    -0.021535573516715777
+   ]
+  },
+  "packaging_effect_on_vanilla_A_vs_B": {
+   "ba_A": 0.7451174364601691,
+   "ba_B": 0.7233731253948725,
+   "delta": -0.021744311065296618,
+   "ci95": [
+    -0.04584043122181212,
+    0.0010090565738680472
+   ]
+  },
+  "rerun_noise_original_vs_A": {
+   "ba_vanilla_verdict": 0.7492573626397987,
+   "ba_A": 0.7451174364601691,
+   "delta": -0.0041399261796295495,
+   "ci95": [
+    -0.022802437259337054,
+    0.012938569759795775
+   ]
+  }
+ },
+ "inputs_sha256": {
+  "requests": "8f7c459c45a054c0bdf378183ce7090eca39993417fb1cb3bcc9016b4d9a9aaa",
+  "results": "11cd3bdfcd5eae863ebe8bb6a92eb52a219843118c8426d23d8dfae53f325e42",
+  "manifest": "39ad9962b140cdc90fb37cc6870b5479269903c73845fe0793b2c41ba0767ace",
+  "identity_table": "6792b35e2d90c3b95abe71e2b3a1627b2da9f615a3342ae1628148427b8fd282"
+ }
+}

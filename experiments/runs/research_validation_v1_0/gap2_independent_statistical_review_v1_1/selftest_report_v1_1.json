@@ -1,0 +1,227 @@
+{
+  "mode": "selftest",
+  "created_utc": "2026-11-20T15:50:18Z",
+  "uses_real_data": false,
+  "tests": [
+    {
+      "test": "metrics_match_sklearn_200_random_datasets",
+      "status": "PASS",
+      "detail": {
+        "max_abs_diff": 4.440892098500626e-16
+      }
+    },
+    {
+      "test": "undefined_precision_is_nan",
+      "status": "PASS"
+    },
+    {
+      "test": "synthetic_shape",
+      "status": "PASS",
+      "detail": {
+        "rows": 1352,
+        "query_clusters": 750,
+        "context_groups": 736,
+        "cluster_size_min": 1,
+        "cluster_size_max": 38
+      }
+    },
+    {
+      "test": "identity_resample_reproduces_point_estimates",
+      "status": "PASS",
+      "detail": {
+        "max_abs_diff": 0.0
+      }
+    },
+    {
+      "test": "resampled_metrics_equal_expanded_row_sklearn",
+      "status": "PASS",
+      "detail": {
+        "max_abs_diff": 1.1102230246251565e-16
+      }
+    },
+    {
+      "test": "row_total_denominator_differs_from_cluster_count_denominator",
+      "status": "PASS",
+      "detail": {
+        "rows_in_replicate": 1302,
+        "clusters_in_replicate": 750,
+        "accuracy_with_wrong_denominator": 1.1573333333333333
+      }
+    },
+    {
+      "test": "fold_stratified_cluster_counts_fixed",
+      "status": "PASS",
+      "detail": {
+        "per_fold_clusters": [
+          150,
+          150,
+          150,
+          150,
+          150
+        ]
+      }
+    },
+    {
+      "test": "fold_stratified_context_counts_fixed",
+      "status": "PASS"
+    },
+    {
+      "test": "query_clusters_nested_in_folds",
+      "status": "PASS"
+    },
+    {
+      "test": "context_clusters_nested_in_folds",
+      "status": "PASS"
+    },
+    {
+      "test": "bootstrap_mean_multiplicity_close_to_1",
+      "status": "PASS",
+      "detail": 1.0
+    },
+    {
+      "test": "bootstrap_deterministic_given_seed",
+      "status": "PASS"
+    },
+    {
+      "test": "bootstrap_prefix_property_when_B_multiple_of_chunk",
+      "status": "PASS"
+    },
+    {
+      "test": "perm_pvalue_formula_hand_example",
+      "status": "PASS",
+      "detail": {
+        "count": 4,
+        "p": 0.5555555555555556,
+        "expected": 0.5555555555555556
+      }
+    },
+    {
+      "test": "full_swap_exchanges_systems",
+      "status": "PASS"
+    },
+    {
+      "test": "zero_swap_is_observed",
+      "status": "PASS"
+    },
+    {
+      "test": "partial_swap_matches_explicit_row_swap",
+      "status": "PASS"
+    },
+    {
+      "test": "identical_systems_give_p_equal_1",
+      "status": "PASS"
+    },
+    {
+      "test": "permutation_null_rejection_rate_sane",
+      "status": "PASS",
+      "detail": {
+        "rejection_rate_at_0.05_of_60_null_datasets": 0.08333333333333333,
+        "ks_uniform_p": 0.404803725804157
+      }
+    },
+    {
+      "test": "holm_hand_worked_examples",
+      "status": "PASS"
+    },
+    {
+      "test": "holm_matches_statsmodels_optional",
+      "status": "PASS"
+    },
+    {
+      "test": "clustered_mcnemar_hand_example",
+      "status": "PASS",
+      "detail": {
+        "statistic": 1.1428571428571428,
+        "expected": 1.1428571428571428,
+        "p_value": 0.28504940740260964
+      }
+    },
+    {
+      "test": "exact_mcnemar_matches_binomtest",
+      "status": "PASS",
+      "detail": {
+        "b": 6,
+        "c": 2,
+        "n_discordant": 8,
+        "p_value": 0.2890625,
+        "note": "diagnostic only; assumes independent sentences, violated by query clustering"
+      }
+    },
+    {
+      "test": "bootstrap_ci_contains_point_estimate_synthetic",
+      "status": "PASS"
+    },
+    {
+      "test": "none_route_rows_have_zero_paired_difference",
+      "status": "PASS"
+    },
+    {
+      "test": "run_path_end_to_end_synthetic",
+      "status": "PASS",
+      "detail": {
+        "n_stability_quantities": 265
+      }
+    },
+    {
+      "test": "large_B_run_extends_contract_run",
+      "status": "PASS"
+    },
+    {
+      "test": "compare_logic_synthetic",
+      "status": "PASS",
+      "detail": {
+        "unperturbed": "PASS",
+        "unperturbed_components": {
+          "pooled_point_metrics": "PASS",
+          "counts": "PASS",
+          "fold_metrics": "PASS",
+          "permutation_tests": "PASS",
+          "bootstrap_cis": "PASS",
+          "mcnemar": "PASS",
+          "holm_decisions": "PASS"
+        },
+        "point_perturbed_component": "FAIL",
+        "ci_perturbed_component": "FAIL"
+      }
+    },
+    {
+      "test": "freeze_guard_refuses_missing_manifest",
+      "status": "PASS"
+    },
+    {
+      "test": "write_guard_refuses_outside_dir",
+      "status": "PASS"
+    }
+  ],
+  "timing": {
+    "data": {
+      "rows": 1352,
+      "query_clusters": 750,
+      "context_groups": 736,
+      "folds": 5,
+      "judges": 3
+    },
+    "chunk": 10000,
+    "B_10000": {
+      "seconds_full_analysis": 0.72,
+      "peak_traced_memory_mb": 139.4
+    },
+    "B_100000": {
+      "seconds_full_analysis": 7.56,
+      "peak_traced_memory_mb": 213.1
+    },
+    "estimated_total_run_seconds": 22.7,
+    "note": "full_analysis = query-cluster bootstrap (all metrics), context-group bootstrap (all metrics), query-cluster permutation (4 metrics), context-group permutation (BA), 3 judges jointly; tracemalloc adds overhead, so seconds are conservative"
+  },
+  "n_tests": 30,
+  "n_failed": 0,
+  "status": "PASS",
+  "script_sha256": "5386b8f48ba29975f03e6d1d307d117af4fa6d2fa767c6740fb22e10b3d71742",
+  "environment": {
+    "python": "3.13.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "platform": "Windows-11-10.0.26200-SP0"
+  }
+}

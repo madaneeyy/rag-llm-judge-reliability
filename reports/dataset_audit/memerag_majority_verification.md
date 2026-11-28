@@ -11,8 +11,8 @@ This report independently compares the five raw annotator labels against the sup
 
 ## EN
 
-- Raw file: `D:\rag-llm-judge-reliability\data\raw\memerag\en.jsonl`
-- Majority file: `D:\rag-llm-judge-reliability\data\raw\memerag\en_majority.jsonl`
+- Raw file: `<PROJECT_ROOT>\data\raw\memerag\en.jsonl`
+- Majority file: `<PROJECT_ROOT>\data\raw\memerag\en_majority.jsonl`
 - Raw queries: 150
 - Majority queries: 150
 - Sentence rows: 226
@@ -49,8 +49,8 @@ This report independently compares the five raw annotator labels against the sup
 
 ## DE
 
-- Raw file: `D:\rag-llm-judge-reliability\data\raw\memerag\de.jsonl`
-- Majority file: `D:\rag-llm-judge-reliability\data\raw\memerag\de_majority.jsonl`
+- Raw file: `<PROJECT_ROOT>\data\raw\memerag\de.jsonl`
+- Majority file: `<PROJECT_ROOT>\data\raw\memerag\de_majority.jsonl`
 - Raw queries: 150
 - Majority queries: 150
 - Sentence rows: 272
@@ -88,8 +88,8 @@ This report independently compares the five raw annotator labels against the sup
 
 ## ES
 
-- Raw file: `D:\rag-llm-judge-reliability\data\raw\memerag\es.jsonl`
-- Majority file: `D:\rag-llm-judge-reliability\data\raw\memerag\es_majority.jsonl`
+- Raw file: `<PROJECT_ROOT>\data\raw\memerag\es.jsonl`
+- Majority file: `<PROJECT_ROOT>\data\raw\memerag\es_majority.jsonl`
 - Raw queries: 150
 - Majority queries: 150
 - Sentence rows: 276
@@ -122,8 +122,8 @@ This report independently compares the five raw annotator labels against the sup
 
 ## FR
 
-- Raw file: `D:\rag-llm-judge-reliability\data\raw\memerag\fr.jsonl`
-- Majority file: `D:\rag-llm-judge-reliability\data\raw\memerag\fr_majority.jsonl`
+- Raw file: `<PROJECT_ROOT>\data\raw\memerag\fr.jsonl`
+- Majority file: `<PROJECT_ROOT>\data\raw\memerag\fr_majority.jsonl`
 - Raw queries: 150
 - Majority queries: 150
 - Sentence rows: 370
@@ -160,8 +160,8 @@ This report independently compares the five raw annotator labels against the sup
 
 ## HI
 
-- Raw file: `D:\rag-llm-judge-reliability\data\raw\memerag\hi.jsonl`
-- Majority file: `D:\rag-llm-judge-reliability\data\raw\memerag\hi_majority.jsonl`
+- Raw file: `<PROJECT_ROOT>\data\raw\memerag\hi.jsonl`
+- Majority file: `<PROJECT_ROOT>\data\raw\memerag\hi_majority.jsonl`
 - Raw queries: 150
 - Majority queries: 150
 - Sentence rows: 208

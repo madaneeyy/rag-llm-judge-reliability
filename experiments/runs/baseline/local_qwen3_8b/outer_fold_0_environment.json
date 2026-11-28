@@ -1,0 +1,19 @@
+{
+  "timestamp_utc": "2026-09-21T11:11:31.139441+00:00",
+  "judge_id": "local_qwen3_8b",
+  "provider": "ollama",
+  "ollama_version": "0.34.2",
+  "model": "qwen3:8b",
+  "model_id": "500a1f067a9f",
+  "seed": 42,
+  "temperature": 0,
+  "think": false,
+  "cuda_visible_devices": null,
+  "nvidia_smi": "0, Tesla T4, 5469 MiB, 15360 MiB, 0 %\n1, Tesla T4, 0 MiB, 15360 MiB, 0 %",
+  "ollama_ps": "NAME        ID              SIZE      PROCESSOR    CONTEXT    UNTIL              \nqwen3:8b    500a1f067a9f    5.6 GB    100% GPU     4096       2 minutes from now",
+  "canonical_sha256": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1",
+  "assignments_sha256": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164",
+  "prompt_version": "baseline-factuality-v1",
+  "run_type": "official_baseline_outer_fold",
+  "outer_fold": 0
+}

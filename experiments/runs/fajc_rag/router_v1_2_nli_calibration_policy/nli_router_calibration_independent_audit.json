@@ -1,0 +1,869 @@
+{
+  "calibration_metrics_are_unbiased_final_estimates": false,
+  "calibration_used_only_for_threshold_selection": true,
+  "checks": {
+    "aggregate_calibration_prediction_identity_order_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "aggregate_calibration_prediction_row_count": {
+      "detail": {
+        "expected": 1842,
+        "observed": 1842
+      },
+      "pass": true
+    },
+    "aggregate_calibration_prediction_values_match": {
+      "detail": 0.0,
+      "pass": true
+    },
+    "aggregate_threshold_candidate_row_count": {
+      "detail": {
+        "expected": 310,
+        "observed": 310
+      },
+      "pass": true
+    },
+    "aggregate_threshold_candidate_table_matches": {
+      "detail": {
+        "fold_order_matches": true,
+        "numeric_max_abs_diff": 0.0
+      },
+      "pass": true
+    },
+    "feature_audit_hash_matches_calibration_manifest": {
+      "detail": null,
+      "pass": true
+    },
+    "feature_audit_hash_matches_manifest": {
+      "detail": null,
+      "pass": true
+    },
+    "feature_audit_pass": {
+      "detail": null,
+      "pass": true
+    },
+    "feature_manifest_hash_matches_calibration_manifest": {
+      "detail": null,
+      "pass": true
+    },
+    "feature_manifest_is_audited_pass": {
+      "detail": null,
+      "pass": true
+    },
+    "feature_rows_unique": {
+      "detail": 1352,
+      "pass": true
+    },
+    "feature_table_has_no_gold_target_columns": {
+      "detail": null,
+      "pass": true
+    },
+    "feature_table_hash_matches_manifest": {
+      "detail": null,
+      "pass": true
+    },
+    "feature_table_row_count": {
+      "detail": 1352,
+      "pass": true
+    },
+    "fold_0_calibration_count_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_calibration_identity_order_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_calibration_prediction_rows_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_classifier_classes_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_classifier_refits_from_development_only": {
+      "detail": {
+        "max_coef_abs_diff": 0.0,
+        "max_intercept_abs_diff": 0.0
+      },
+      "pass": true
+    },
+    "fold_0_dev_cal_query_disjoint": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_development_count_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_feature_join_complete": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_fold_summary.json_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_fold_summary.json_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_fold_summary_labels_metrics_marked_as_selection": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_frozen_routing_policy.json_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_frozen_routing_policy.json_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_nli_calibration_predictions.parquet_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_nli_calibration_predictions.parquet_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_nli_router.joblib_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_nli_router.joblib_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_nli_threshold_candidates.csv_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_nli_threshold_candidates.csv_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_package_feature_columns_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_package_is_expected_experiment": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_package_outer_test_embargo": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_package_source_hashes_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_policy_grid_objective_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_policy_uses_calibration_for_threshold_only": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_prediction_thresholds_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_route_predictions_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_routing_rule_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_saved_calibration_probabilities_match": {
+      "detail": 0.0,
+      "pass": true
+    },
+    "fold_0_saved_model_probabilities_match_dev_refit": {
+      "detail": 0.0,
+      "pass": true
+    },
+    "fold_0_saved_targets_match_source": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_0_selected_threshold_recomputed": {
+      "detail": {
+        "package": 0.52,
+        "policy": 0.52,
+        "recomputed": 0.52,
+        "summary": 0.52
+      },
+      "pass": true
+    },
+    "fold_0_threshold_candidate_table_matches": {
+      "detail": 7.979727989493313e-17,
+      "pass": true
+    },
+    "fold_1_calibration_count_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_calibration_identity_order_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_calibration_prediction_rows_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_classifier_classes_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_classifier_refits_from_development_only": {
+      "detail": {
+        "max_coef_abs_diff": 0.0,
+        "max_intercept_abs_diff": 0.0
+      },
+      "pass": true
+    },
+    "fold_1_dev_cal_query_disjoint": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_development_count_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_feature_join_complete": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_fold_summary.json_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_fold_summary.json_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_fold_summary_labels_metrics_marked_as_selection": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_frozen_routing_policy.json_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_frozen_routing_policy.json_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_nli_calibration_predictions.parquet_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_nli_calibration_predictions.parquet_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_nli_router.joblib_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_nli_router.joblib_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_nli_threshold_candidates.csv_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_nli_threshold_candidates.csv_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_package_feature_columns_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_package_is_expected_experiment": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_package_outer_test_embargo": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_package_source_hashes_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_policy_grid_objective_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_policy_uses_calibration_for_threshold_only": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_prediction_thresholds_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_route_predictions_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_routing_rule_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_saved_calibration_probabilities_match": {
+      "detail": 0.0,
+      "pass": true
+    },
+    "fold_1_saved_model_probabilities_match_dev_refit": {
+      "detail": 0.0,
+      "pass": true
+    },
+    "fold_1_saved_targets_match_source": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_1_selected_threshold_recomputed": {
+      "detail": {
+        "package": 0.34,
+        "policy": 0.34,
+        "recomputed": 0.34,
+        "summary": 0.34
+      },
+      "pass": true
+    },
+    "fold_1_threshold_candidate_table_matches": {
+      "detail": 9.454242944073599e-17,
+      "pass": true
+    },
+    "fold_2_calibration_count_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_calibration_identity_order_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_calibration_prediction_rows_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_classifier_classes_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_classifier_refits_from_development_only": {
+      "detail": {
+        "max_coef_abs_diff": 0.0,
+        "max_intercept_abs_diff": 0.0
+      },
+      "pass": true
+    },
+    "fold_2_dev_cal_query_disjoint": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_development_count_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_feature_join_complete": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_fold_summary.json_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_fold_summary.json_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_fold_summary_labels_metrics_marked_as_selection": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_frozen_routing_policy.json_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_frozen_routing_policy.json_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_nli_calibration_predictions.parquet_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_nli_calibration_predictions.parquet_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_nli_router.joblib_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_nli_router.joblib_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_nli_threshold_candidates.csv_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_nli_threshold_candidates.csv_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_package_feature_columns_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_package_is_expected_experiment": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_package_outer_test_embargo": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_package_source_hashes_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_policy_grid_objective_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_policy_uses_calibration_for_threshold_only": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_prediction_thresholds_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_route_predictions_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_routing_rule_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_saved_calibration_probabilities_match": {
+      "detail": 0.0,
+      "pass": true
+    },
+    "fold_2_saved_model_probabilities_match_dev_refit": {
+      "detail": 0.0,
+      "pass": true
+    },
+    "fold_2_saved_targets_match_source": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_2_selected_threshold_recomputed": {
+      "detail": {
+        "package": 0.4,
+        "policy": 0.4,
+        "recomputed": 0.4,
+        "summary": 0.4
+      },
+      "pass": true
+    },
+    "fold_2_threshold_candidate_table_matches": {
+      "detail": 8.326672684688674e-17,
+      "pass": true
+    },
+    "fold_3_calibration_count_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_calibration_identity_order_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_calibration_prediction_rows_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_classifier_classes_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_classifier_refits_from_development_only": {
+      "detail": {
+        "max_coef_abs_diff": 0.0,
+        "max_intercept_abs_diff": 0.0
+      },
+      "pass": true
+    },
+    "fold_3_dev_cal_query_disjoint": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_development_count_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_feature_join_complete": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_fold_summary.json_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_fold_summary.json_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_fold_summary_labels_metrics_marked_as_selection": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_frozen_routing_policy.json_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_frozen_routing_policy.json_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_nli_calibration_predictions.parquet_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_nli_calibration_predictions.parquet_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_nli_router.joblib_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_nli_router.joblib_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_nli_threshold_candidates.csv_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_nli_threshold_candidates.csv_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_package_feature_columns_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_package_is_expected_experiment": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_package_outer_test_embargo": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_package_source_hashes_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_policy_grid_objective_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_policy_uses_calibration_for_threshold_only": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_prediction_thresholds_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_route_predictions_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_routing_rule_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_saved_calibration_probabilities_match": {
+      "detail": 0.0,
+      "pass": true
+    },
+    "fold_3_saved_model_probabilities_match_dev_refit": {
+      "detail": 0.0,
+      "pass": true
+    },
+    "fold_3_saved_targets_match_source": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_3_selected_threshold_recomputed": {
+      "detail": {
+        "package": 0.38,
+        "policy": 0.38,
+        "recomputed": 0.38,
+        "summary": 0.38
+      },
+      "pass": true
+    },
+    "fold_3_threshold_candidate_table_matches": {
+      "detail": 8.326672684688674e-17,
+      "pass": true
+    },
+    "fold_4_calibration_count_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_calibration_identity_order_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_calibration_prediction_rows_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_classifier_classes_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_classifier_refits_from_development_only": {
+      "detail": {
+        "max_coef_abs_diff": 0.0,
+        "max_intercept_abs_diff": 0.0
+      },
+      "pass": true
+    },
+    "fold_4_dev_cal_query_disjoint": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_development_count_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_feature_join_complete": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_fold_summary.json_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_fold_summary.json_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_fold_summary_labels_metrics_marked_as_selection": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_frozen_routing_policy.json_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_frozen_routing_policy.json_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_nli_calibration_predictions.parquet_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_nli_calibration_predictions.parquet_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_nli_router.joblib_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_nli_router.joblib_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_nli_threshold_candidates.csv_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_nli_threshold_candidates.csv_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_package_feature_columns_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_package_is_expected_experiment": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_package_outer_test_embargo": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_package_source_hashes_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_policy_grid_objective_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_policy_uses_calibration_for_threshold_only": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_prediction_thresholds_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_route_predictions_match": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_routing_rule_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_saved_calibration_probabilities_match": {
+      "detail": 0.0,
+      "pass": true
+    },
+    "fold_4_saved_model_probabilities_match_dev_refit": {
+      "detail": 0.0,
+      "pass": true
+    },
+    "fold_4_saved_targets_match_source": {
+      "detail": null,
+      "pass": true
+    },
+    "fold_4_selected_threshold_recomputed": {
+      "detail": {
+        "package": 0.36,
+        "policy": 0.36,
+        "recomputed": 0.36,
+        "summary": 0.36
+      },
+      "pass": true
+    },
+    "fold_4_threshold_candidate_table_matches": {
+      "detail": 8.326672684688674e-17,
+      "pass": true
+    },
+    "frozen_threshold_grid_preserved": {
+      "detail": null,
+      "pass": true
+    },
+    "frozen_threshold_objective_preserved": {
+      "detail": null,
+      "pass": true
+    },
+    "outer_test_embargo_declared": {
+      "detail": null,
+      "pass": true
+    },
+    "root_nli_calibration_predictions_all_folds.parquet_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "root_nli_calibration_predictions_all_folds.parquet_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "root_nli_threshold_candidates_all_folds.csv_exists": {
+      "detail": null,
+      "pass": true
+    },
+    "root_nli_threshold_candidates_all_folds.csv_hash_matches": {
+      "detail": null,
+      "pass": true
+    },
+    "source_artifact_hash_matches_frozen_input": {
+      "detail": "a9269f7d7071dd3ee3b3d7e919d29d7ff8df6e18f8db435629ce8c64f9714511",
+      "pass": true
+    },
+    "source_has_dev_cal_only": {
+      "detail": null,
+      "pass": true
+    },
+    "training_manifest_hash_matches": {
+      "detail": null,
+      "pass": true
+    }
+  },
+  "experiment_id": "EXP3_FAJC_NLI_ROUTER_V1_2",
+  "feature_table_sha256": "55daa2b39a29a9884510258a51f90a58131e0a6927d339e822049b6c5b2d5b92",
+  "fold_summaries": [
+    {
+      "calibration_rows": 366,
+      "calibration_selection_balanced_accuracy": 0.5167648709315377,
+      "calibration_selection_macro_f1": 0.47409537638395144,
+      "calibration_selection_special_route_rate": 0.3087431693989071,
+      "development_rows": 712,
+      "outer_fold": 0,
+      "selected_threshold": 0.52
+    },
+    {
+      "calibration_rows": 364,
+      "calibration_selection_balanced_accuracy": 0.6017950260730044,
+      "calibration_selection_macro_f1": 0.4983737526840975,
+      "calibration_selection_special_route_rate": 0.48626373626373626,
+      "development_rows": 711,
+      "outer_fold": 1,
+      "selected_threshold": 0.34
+    },
+    {
+      "calibration_rows": 367,
+      "calibration_selection_balanced_accuracy": 0.5011826408885233,
+      "calibration_selection_macro_f1": 0.43827168001081046,
+      "calibration_selection_special_route_rate": 0.3405994550408719,
+      "development_rows": 714,
+      "outer_fold": 2,
+      "selected_threshold": 0.4
+    },
+    {
+      "calibration_rows": 375,
+      "calibration_selection_balanced_accuracy": 0.5200223546944859,
+      "calibration_selection_macro_f1": 0.45845165855579806,
+      "calibration_selection_special_route_rate": 0.368,
+      "development_rows": 716,
+      "outer_fold": 3,
+      "selected_threshold": 0.38
+    },
+    {
+      "calibration_rows": 370,
+      "calibration_selection_balanced_accuracy": 0.4584896927299838,
+      "calibration_selection_macro_f1": 0.3968253968253968,
+      "calibration_selection_special_route_rate": 0.3972972972972973,
+      "development_rows": 713,
+      "outer_fold": 4,
+      "selected_threshold": 0.36
+    }
+  ],
+  "folds_audited": 5,
+  "max_abs_classifier_coefficient_difference_vs_development_refit": 0.0,
+  "max_abs_classifier_intercept_difference_vs_development_refit": 0.0,
+  "max_abs_probability_difference_vs_development_refit": 0.0,
+  "outer_test_used_by_audit": false,
+  "policy_directory": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\router_v1_2_nli_calibration_policy",
+  "problems": [],
+  "source_artifact_sha256": "a9269f7d7071dd3ee3b3d7e919d29d7ff8df6e18f8db435629ce8c64f9714511",
+  "status": "PASS"
+}

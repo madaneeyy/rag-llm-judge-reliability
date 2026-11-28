@@ -1,0 +1,337 @@
+{
+  "classifier": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "max_iter": 2000,
+    "random_state": 42,
+    "solver": "lbfgs",
+    "type": "LogisticRegression"
+  },
+  "development_artifact_path": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\development\\fajc_development_calibration.parquet",
+  "development_artifact_sha256": "a9269f7d7071dd3ee3b3d7e919d29d7ff8df6e18f8db435629ce8c64f9714511",
+  "development_manifest_path": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\development\\fajc_development_calibration_manifest.json",
+  "development_manifest_sha256": "553cf433baba28dec19ef1ff561c5c5ad5415c7d57b952fd8099f2fe13198fe5",
+  "experiment_id": "EXP2_FAJC_ROUTER_0_1",
+  "gold_labels_used_for_partitioning": false,
+  "gold_labels_used_for_router_targets": true,
+  "judge_api_calls_made": false,
+  "judge_model_calls_made": false,
+  "model_environment": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.3",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.1",
+    "sentence_transformers": "6.1.0",
+    "sklearn": "1.9.1",
+    "torch": "2.14.1+cpu"
+  },
+  "note": "Router training uses human fine-grained labels only from the corresponding outer-training development partition. Calibration thresholds use only that outer-training calibration partition. Outer-test rows and labels are not loaded by this training step.",
+  "outer_fold_summaries": [
+    {
+      "calibration_queries": 150,
+      "calibration_router_target_counts": {
+        "ANI": 54,
+        "CON": 48,
+        "NONE": 264
+      },
+      "calibration_sentence_rows": 366,
+      "development_queries": 450,
+      "development_router_target_counts": {
+        "ANI": 125,
+        "CON": 27,
+        "NONE": 560
+      },
+      "development_sentence_rows": 712,
+      "outer_fold": 0,
+      "primary_embedding": {
+        "calibration_balanced_accuracy": 0.6198092031425365,
+        "calibration_embeddings_sha256": "b5303051641ef2200735bd21c16e63a1397515c364117ae7642053be4405ffa1",
+        "calibration_macro_f1": 0.6212517252046964,
+        "calibration_special_route_rate": 0.22404371584699453,
+        "class_weight": "balanced",
+        "classifier_C": 1.0,
+        "classifier_max_iter": 2000,
+        "classifier_solver": "lbfgs",
+        "development_embeddings_sha256": "b4e504f7c2dc4dfaeda11594906eb39eb82b61713c491e618c9cf20e10af052c",
+        "development_fit_balanced_accuracy": 0.6249365079365079,
+        "development_fit_macro_f1": 0.5628335822087956,
+        "embedding_dimension": 384,
+        "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "model_revision": "383bbb10e05bb8885acd71a7956dc2d823b60305c",
+        "selected_threshold": 0.45
+      },
+      "tfidf_ablation": {
+        "calibration_balanced_accuracy": 0.3382435465768799,
+        "calibration_macro_f1": 0.2910979678495602,
+        "calibration_special_route_rate": 0.00546448087431694,
+        "development_fit_balanced_accuracy": 0.9354999999999999,
+        "development_fit_macro_f1": 0.8160093998355435,
+        "selected_threshold": 0.44
+      }
+    },
+    {
+      "calibration_queries": 150,
+      "calibration_router_target_counts": {
+        "ANI": 72,
+        "CON": 15,
+        "NONE": 277
+      },
+      "calibration_sentence_rows": 364,
+      "development_queries": 450,
+      "development_router_target_counts": {
+        "ANI": 119,
+        "CON": 25,
+        "NONE": 567
+      },
+      "development_sentence_rows": 711,
+      "outer_fold": 1,
+      "primary_embedding": {
+        "calibration_balanced_accuracy": 0.35399117529081425,
+        "calibration_embeddings_sha256": "aedefc60d50671734bf812031377a1e8d941c4d6d03950d1876dbeb08eb7fc01",
+        "calibration_macro_f1": 0.3531307330302305,
+        "calibration_special_route_rate": 0.12087912087912088,
+        "class_weight": "balanced",
+        "classifier_C": 1.0,
+        "classifier_max_iter": 2000,
+        "classifier_solver": "lbfgs",
+        "development_embeddings_sha256": "10da3d3e25b8224ad294c66ab57db63c82d6a15cb5c9e3e93a694712e49524d6",
+        "development_fit_balanced_accuracy": 0.6464543348203479,
+        "development_fit_macro_f1": 0.5605723300351608,
+        "embedding_dimension": 384,
+        "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "model_revision": "383bbb10e05bb8885acd71a7956dc2d823b60305c",
+        "selected_threshold": 0.44
+      },
+      "tfidf_ablation": {
+        "calibration_balanced_accuracy": 0.3404699826179971,
+        "calibration_macro_f1": 0.325078847199565,
+        "calibration_special_route_rate": 0.07692307692307693,
+        "development_fit_balanced_accuracy": 0.9329114361794101,
+        "development_fit_macro_f1": 0.7991847022362819,
+        "selected_threshold": 0.39
+      }
+    },
+    {
+      "calibration_queries": 150,
+      "calibration_router_target_counts": {
+        "ANI": 51,
+        "CON": 52,
+        "NONE": 264
+      },
+      "calibration_sentence_rows": 367,
+      "development_queries": 450,
+      "development_router_target_counts": {
+        "ANI": 129,
+        "CON": 30,
+        "NONE": 555
+      },
+      "development_sentence_rows": 714,
+      "outer_fold": 2,
+      "primary_embedding": {
+        "calibration_balanced_accuracy": 0.6273538552950317,
+        "calibration_embeddings_sha256": "6dd8095ff7df515de9e5bffdbea75ab7576d21d2552ab7ca0f96f5b270e9ea11",
+        "calibration_macro_f1": 0.6579569491103645,
+        "calibration_special_route_rate": 0.18256130790190736,
+        "class_weight": "balanced",
+        "classifier_C": 1.0,
+        "classifier_max_iter": 2000,
+        "classifier_solver": "lbfgs",
+        "development_embeddings_sha256": "a2cfc03c55a7fe9095dfa091e507e687f4f2784cf24272201d8e8cc404f21538",
+        "development_fit_balanced_accuracy": 0.5784272644737761,
+        "development_fit_macro_f1": 0.5519366994397218,
+        "embedding_dimension": 384,
+        "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "model_revision": "383bbb10e05bb8885acd71a7956dc2d823b60305c",
+        "selected_threshold": 0.47
+      },
+      "tfidf_ablation": {
+        "calibration_balanced_accuracy": 0.3388294711824124,
+        "calibration_macro_f1": 0.29868233715120024,
+        "calibration_special_route_rate": 0.021798365122615803,
+        "development_fit_balanced_accuracy": 0.9356658984565961,
+        "development_fit_macro_f1": 0.8166876667844721,
+        "selected_threshold": 0.4
+      }
+    },
+    {
+      "calibration_queries": 150,
+      "calibration_router_target_counts": {
+        "ANI": 61,
+        "CON": 50,
+        "NONE": 264
+      },
+      "calibration_sentence_rows": 375,
+      "development_queries": 450,
+      "development_router_target_counts": {
+        "ANI": 134,
+        "CON": 24,
+        "NONE": 558
+      },
+      "development_sentence_rows": 716,
+      "outer_fold": 3,
+      "primary_embedding": {
+        "calibration_balanced_accuracy": 0.6370889220069548,
+        "calibration_embeddings_sha256": "793f5cdff5a9f6ee61dbd6614be650280017a8be64e37c6bfa1f34a540596f52",
+        "calibration_macro_f1": 0.6565718157181571,
+        "calibration_special_route_rate": 0.17333333333333334,
+        "class_weight": "balanced",
+        "classifier_C": 1.0,
+        "classifier_max_iter": 2000,
+        "classifier_solver": "lbfgs",
+        "development_embeddings_sha256": "f0ff4179012cae55c4e1c3af52a9d98e497e65ab4b1108ebbff0a3d54545ad68",
+        "development_fit_balanced_accuracy": 0.5584889174200681,
+        "development_fit_macro_f1": 0.541160409556314,
+        "embedding_dimension": 384,
+        "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "model_revision": "383bbb10e05bb8885acd71a7956dc2d823b60305c",
+        "selected_threshold": 0.49
+      },
+      "tfidf_ablation": {
+        "calibration_balanced_accuracy": 0.3333333333333333,
+        "calibration_macro_f1": 0.2754303599374022,
+        "calibration_special_route_rate": 0.0,
+        "development_fit_balanced_accuracy": 0.3333333333333333,
+        "development_fit_macro_f1": 0.2919937205651491,
+        "selected_threshold": 0.95
+      }
+    },
+    {
+      "calibration_queries": 150,
+      "calibration_router_target_counts": {
+        "ANI": 54,
+        "CON": 47,
+        "NONE": 269
+      },
+      "calibration_sentence_rows": 370,
+      "development_queries": 450,
+      "development_router_target_counts": {
+        "ANI": 133,
+        "CON": 26,
+        "NONE": 554
+      },
+      "development_sentence_rows": 713,
+      "outer_fold": 4,
+      "primary_embedding": {
+        "calibration_balanced_accuracy": 0.6123156033251211,
+        "calibration_embeddings_sha256": "ac69f675694430e0ab1611fb98f2ef26abdbb073c9a14be5a93fe5c9e8d08445",
+        "calibration_macro_f1": 0.6154589371980677,
+        "calibration_special_route_rate": 0.17297297297297298,
+        "class_weight": "balanced",
+        "classifier_C": 1.0,
+        "classifier_max_iter": 2000,
+        "classifier_solver": "lbfgs",
+        "development_embeddings_sha256": "ffd66819105e8a3679b65f05b780d5829ad16794f6c83d8a813ad794ecdb8843",
+        "development_fit_balanced_accuracy": 0.5497275540976853,
+        "development_fit_macro_f1": 0.5550222931806618,
+        "embedding_dimension": 384,
+        "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "model_revision": "383bbb10e05bb8885acd71a7956dc2d823b60305c",
+        "selected_threshold": 0.51
+      },
+      "tfidf_ablation": {
+        "calibration_balanced_accuracy": 0.3480884850153747,
+        "calibration_macro_f1": 0.32112184648416536,
+        "calibration_special_route_rate": 0.04864864864864865,
+        "development_fit_balanced_accuracy": 0.9352261520226559,
+        "development_fit_macro_f1": 0.819971348386662,
+        "selected_threshold": 0.45
+      }
+    }
+  ],
+  "outer_test_used": false,
+  "primary_router": {
+    "batch_size": 64,
+    "device": "cpu",
+    "embedding_dimension": 384,
+    "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "model_revision": "383bbb10e05bb8885acd71a7956dc2d823b60305c",
+    "representation": "multilingual_sentence_embedding"
+  },
+  "seed": 42,
+  "status": "PASS",
+  "tfidf_ablation": {
+    "dtype": "float32",
+    "lowercase": true,
+    "max_features": 100000,
+    "min_df": 2,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true
+  },
+  "threshold_selection": {
+    "calibration_only": true,
+    "candidate_grid": [
+      0.34,
+      0.35,
+      0.36,
+      0.37,
+      0.38,
+      0.39,
+      0.4,
+      0.41,
+      0.42,
+      0.43,
+      0.44,
+      0.45,
+      0.46,
+      0.47,
+      0.48,
+      0.49,
+      0.5,
+      0.51,
+      0.52,
+      0.53,
+      0.54,
+      0.55,
+      0.56,
+      0.57,
+      0.58,
+      0.59,
+      0.6,
+      0.61,
+      0.62,
+      0.63,
+      0.64,
+      0.65,
+      0.66,
+      0.67,
+      0.68,
+      0.69,
+      0.7,
+      0.71,
+      0.72,
+      0.73,
+      0.74,
+      0.75,
+      0.76,
+      0.77,
+      0.78,
+      0.79,
+      0.8,
+      0.81,
+      0.82,
+      0.83,
+      0.84,
+      0.85,
+      0.86,
+      0.87,
+      0.88,
+      0.89,
+      0.9,
+      0.91,
+      0.92,
+      0.93,
+      0.94,
+      0.95
+    ],
+    "objective": [
+      "maximize 3-class balanced accuracy",
+      "maximize 3-class macro-F1",
+      "minimize special-route rate",
+      "maximize threshold"
+    ]
+  },
+  "timestamp_utc": "2026-10-10T03:25:25.883814+00:00"
+}

@@ -17,7 +17,7 @@ from pathlib import Path
 from typing import Any, NoReturn
 
 
-PROJECT_ROOT = Path(r"D:\rag-llm-judge-reliability")
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 AUDIT_JSON = PROJECT_ROOT / "reports" / "baseline" / "baseline_smoke_independent_audit.json"
 LEDGER = PROJECT_ROOT / "experiments" / "ledger.csv"
 

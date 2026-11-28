@@ -1,0 +1,69 @@
+{
+  "calibration_queries": 150,
+  "calibration_router_target_counts": {
+    "ANI": 51,
+    "CON": 52,
+    "NONE": 264
+  },
+  "calibration_sentence_rows": 367,
+  "development_queries": 450,
+  "development_router_target_counts": {
+    "ANI": 129,
+    "CON": 30,
+    "NONE": 555
+  },
+  "development_sentence_rows": 714,
+  "outer_fold": 2,
+  "primary_embedding": {
+    "calibration_balanced_accuracy": 0.5992161433337904,
+    "calibration_embeddings_sha256": "850b3fc87687a30b5916af7d95b9d3e6051823e7f1125561343e7d3452071e87",
+    "calibration_macro_f1": 0.46316330199825345,
+    "calibration_special_route_rate": 0.6893732970027248,
+    "calibration_window_stats": {
+      "all_passage_content_tokens_covered": true,
+      "candidate_complete_window_rate": 1.0,
+      "context_passages": 1835,
+      "embedding_dimension": 384,
+      "encoded_windows": 1868,
+      "max_encoded_input_tokens": 399,
+      "mean_windows_per_passage": 1.017983651226158,
+      "source_rows": 367
+    },
+    "class_weight": "balanced",
+    "classifier_C": 1.0,
+    "classifier_max_iter": 2000,
+    "classifier_solver": "lbfgs",
+    "context_passages_per_candidate": 5,
+    "development_embeddings_sha256": "83d78e0f2809d9251cc5957c9f80d2d2a8d83e54e11b0dc9774ba4d6fbce2518",
+    "development_fit_balanced_accuracy": 0.576869893148963,
+    "development_fit_macro_f1": 0.3972209828555766,
+    "development_window_stats": {
+      "all_passage_content_tokens_covered": true,
+      "candidate_complete_window_rate": 1.0,
+      "context_passages": 3570,
+      "embedding_dimension": 384,
+      "encoded_windows": 3638,
+      "max_encoded_input_tokens": 400,
+      "mean_windows_per_passage": 1.019047619047619,
+      "source_rows": 714
+    },
+    "embedding_dimension": 384,
+    "embedding_max_seq_length": 512,
+    "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "model_revision": "383bbb10e05bb8885acd71a7956dc2d823b60305c",
+    "passage_window_overlap_tokens": 64,
+    "passage_window_tokens": 320,
+    "representation": "candidate_preserving_passage_window_mean_pool_v1",
+    "selected_threshold": 0.35,
+    "window_audit_rows": 5506,
+    "window_audit_sha256": "4c3466eba22a0717c9f1f025a5b8fde04dd94be29f9446d6ef4cc261467286ef"
+  },
+  "tfidf_ablation": {
+    "calibration_balanced_accuracy": 0.3388294711824124,
+    "calibration_macro_f1": 0.29868233715120024,
+    "calibration_special_route_rate": 0.021798365122615803,
+    "development_fit_balanced_accuracy": 0.9356658984565961,
+    "development_fit_macro_f1": 0.8166876667844721,
+    "selected_threshold": 0.4
+  }
+}

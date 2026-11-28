@@ -1,0 +1,70 @@
+{
+  "development_artifact_sha256": "a9269f7d7071dd3ee3b3d7e919d29d7ff8df6e18f8db435629ce8c64f9714511",
+  "experiment_id": "EXP2_FAJC_ROUTER_0_1B",
+  "judge_api_calls_by_audit": false,
+  "notes": [
+    "Audit reads only the method-development/calibration artifact and frozen router packages.",
+    "The outer-test partition is not loaded.",
+    "The primary embedding model is pinned to a specific Hugging Face revision."
+  ],
+  "outer_folds": {
+    "0": {
+      "calibration_queries": 150,
+      "calibration_rows": 366,
+      "development_queries": 450,
+      "embedding_calibration_prediction_sha256": "7fff5dcb538485ac5a91c08bb6ae236747d6634fdd8e06991d52d93e4160c7a9",
+      "embedding_router_sha256": "3d8ddab9acd512e19565e32433792e3c22902bf3c15a45c57032b74105bddcbe",
+      "embedding_threshold": 0.45,
+      "tfidf_calibration_prediction_sha256": "e46a0642568976d32dc65e722e190ec92024b32a69dd60c40eae224f04af9ccc",
+      "tfidf_router_sha256": "2ea3f17fde9d2c0e709336d86ee31633351c8c5a75305dbe3f51d53fb7ade466",
+      "tfidf_threshold": 0.44
+    },
+    "1": {
+      "calibration_queries": 150,
+      "calibration_rows": 364,
+      "development_queries": 450,
+      "embedding_calibration_prediction_sha256": "909e5cda6b9d63430003ab617e628e070bdfaa72874c4f7173b4dbaf0168ae76",
+      "embedding_router_sha256": "96011ac20eb9cfa1d91981568efd653860a4b5d1d767a6172a35dfcd153de9ca",
+      "embedding_threshold": 0.44,
+      "tfidf_calibration_prediction_sha256": "73283abc0da96181908e2789dbc5d75aa70fd34f5ba773eccb48925b264b3cc8",
+      "tfidf_router_sha256": "ae62685fca13d2ccf51a9929448a085cff9b7230eaf0292c3cf8e2655445273f",
+      "tfidf_threshold": 0.39
+    },
+    "2": {
+      "calibration_queries": 150,
+      "calibration_rows": 367,
+      "development_queries": 450,
+      "embedding_calibration_prediction_sha256": "3aa1d4a9357da3887d6a34c5ef8f64563ba1f9b1e0fa4ae3b2b1099ec208f0b2",
+      "embedding_router_sha256": "67350bb0d9be94c02e0ccd7d3ea9d3112bdb3ab032fbdd34e0b5012ab92a0e4d",
+      "embedding_threshold": 0.47,
+      "tfidf_calibration_prediction_sha256": "08fba4cd2b24ac3db5bfe5719ee6b0b75b328cd04db47f7f2bca0582fff62666",
+      "tfidf_router_sha256": "71849db03b88aa8d58b7aa4950da27ac10dedb00ad3b0e84fb0e6616d3501646",
+      "tfidf_threshold": 0.4
+    },
+    "3": {
+      "calibration_queries": 150,
+      "calibration_rows": 375,
+      "development_queries": 450,
+      "embedding_calibration_prediction_sha256": "c5ed6d05786e3b606c03aafc5f4e9ddede7a244e25c78fe9dcf20bb3ea7d9ce2",
+      "embedding_router_sha256": "586579bd1cf9d82329230b8a5c1276323b5ff2528a8763dcbf7c0cfbba2b789f",
+      "embedding_threshold": 0.49,
+      "tfidf_calibration_prediction_sha256": "523faa70c8ac2227ccaac80dd285468684310ee9805bdf5222bcbc29b4fc1bcc",
+      "tfidf_router_sha256": "76fc593a167aa54bbada8b8231439fb3fd15e06b5ec5e2c1bc1f6ff929c6481a",
+      "tfidf_threshold": 0.95
+    },
+    "4": {
+      "calibration_queries": 150,
+      "calibration_rows": 370,
+      "development_queries": 450,
+      "embedding_calibration_prediction_sha256": "62e4693ef9ec1dfabf74ce021e37d6cf9fe8ca2c5c0c1ae6b5961239f68635f9",
+      "embedding_router_sha256": "96900c5214f2c31af4d8b23111ab81cd299871256e50a662118870663e3f8d9b",
+      "embedding_threshold": 0.51,
+      "tfidf_calibration_prediction_sha256": "f1f0985f19e200f117659890d8ee0f94bd2b0166bdf7be1dcbad762719b18ab2",
+      "tfidf_router_sha256": "8c9d796d1e3ab86ba5bd2c6fbe1e4f668156e52cfc007c09fccf29f77929ee2e",
+      "tfidf_threshold": 0.45
+    }
+  },
+  "outer_test_used_by_audit": false,
+  "problems": [],
+  "status": "PASS"
+}

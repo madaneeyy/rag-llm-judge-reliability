@@ -1,0 +1,56 @@
+{
+  "generated_utc": "2026-11-20T16:04:30.995882+00:00",
+  "run_results_sha256": "da2ac72b41924bdeefec64b50df8517a077695df7ae4150ac19c5dc6981fd6e8",
+  "freeze_manifest_sha256": "a2dcbaaaf8555b0a0fb1afa422b753e7aed3549320d93f0d1feecdd9f6792e4c",
+  "primary": {
+    "local_qwen3_8b": {
+      "delta_ba": -0.040321329210033285,
+      "ci_B10k": [
+        -0.06376037221714319,
+        -0.020662278814360377
+      ],
+      "p_B10k": 0.00019998000199980003,
+      "holm_B10k": 0.0005999400059994001,
+      "reject_B10k": true,
+      "ci_B100k": [
+        -0.06361527426610872,
+        -0.02086550094166735
+      ],
+      "holm_B100k": 5.999940000599994e-05
+    },
+    "gemini_3_5_flash_lite": {
+      "delta_ba": -0.0008701049668029537,
+      "ci_B10k": [
+        -0.015619495871377134,
+        0.013444620624444445
+      ],
+      "p_B10k": 0.9095090490950904,
+      "holm_B10k": 0.9095090490950904,
+      "reject_B10k": false,
+      "ci_B100k": [
+        -0.01573616517298369,
+        0.013021878157578434
+      ],
+      "holm_B100k": 0.9074409255907441
+    },
+    "groq_gpt_oss_120b": {
+      "delta_ba": -0.028843702546026972,
+      "ci_B10k": [
+        -0.04936789230271472,
+        -0.011239963149187257
+      ],
+      "p_B10k": 0.0011998800119988001,
+      "holm_B10k": 0.0023997600239976003,
+      "reject_B10k": true,
+      "ci_B100k": [
+        -0.049169760182553486,
+        -0.011058129459672685
+      ],
+      "holm_B100k": 0.0035199648003519965
+    }
+  },
+  "any_holm_decision_change": false,
+  "nonfinite_replicates_total": 0,
+  "tie_band_replicates_total": 5424,
+  "comparison_with_original": "NOT PERFORMED (Gate 2 not authorised)"
+}

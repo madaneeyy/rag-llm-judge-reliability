@@ -1,0 +1,127 @@
+{
+  "development_artifact_sha256": "a9269f7d7071dd3ee3b3d7e919d29d7ff8df6e18f8db435629ce8c64f9714511",
+  "experiment_id": "EXP2_FAJC_ROUTER_0_2_CANDIDATE_PRESERVING",
+  "judge_api_calls_by_audit": false,
+  "notes": [
+    "Audit reads only the method-development/calibration artifact, window manifests, and frozen router packages.",
+    "The outer-test partition is not loaded.",
+    "The primary embedding model and tokenizer are pinned to a specific Hugging Face revision.",
+    "Audit independently reconstructs every window input hash and checks the full candidate, <=512-token input length, and gap-free context token coverage.",
+    "No outer-fold performance has been evaluated by this package audit."
+  ],
+  "outer_folds": {
+    "0": {
+      "calibration_queries": 150,
+      "calibration_rows": 366,
+      "development_queries": 450,
+      "embedding_calibration_prediction_sha256": "e9fe48bef5aa7fedf064894386cca254710816d1faa121dbc011870b6ab7cef8",
+      "embedding_router_sha256": "5ef8cc2cf5953439eda2ec8074885e0459da5b1805bc58c5be51ff288d789d54",
+      "embedding_threshold": 0.42,
+      "embedding_window_audit": {
+        "all_context_content_tokens_covered": true,
+        "all_source_rows_represented": true,
+        "candidate_token_observations": 120835,
+        "candidate_visible_in_every_window": true,
+        "context_passage_groups_checked": 5390,
+        "max_reconstructed_input_tokens": 400,
+        "sha256": "769521cb29a9c85d067893e1d1c03846908c156d836a73e52f4f4c1a413a1cfe",
+        "source_rows": 1078,
+        "window_rows": 5506
+      },
+      "tfidf_calibration_prediction_sha256": "e46a0642568976d32dc65e722e190ec92024b32a69dd60c40eae224f04af9ccc",
+      "tfidf_router_sha256": "af7ded86621b48064da669608cad9dcb0cbb19ec96a2ed347246b3f27f4f89e0",
+      "tfidf_threshold": 0.44
+    },
+    "1": {
+      "calibration_queries": 150,
+      "calibration_rows": 364,
+      "development_queries": 450,
+      "embedding_calibration_prediction_sha256": "c9fd90609326efa305c9a7fc8774db104449ddee81d0ece0fcefec647c3e5365",
+      "embedding_router_sha256": "f7f653e674d390b1081cc23e5adfdf20db1ed4bea92bf7a97c45f76ea1210b44",
+      "embedding_threshold": 0.38,
+      "embedding_window_audit": {
+        "all_context_content_tokens_covered": true,
+        "all_source_rows_represented": true,
+        "candidate_token_observations": 122333,
+        "candidate_visible_in_every_window": true,
+        "context_passage_groups_checked": 5375,
+        "max_reconstructed_input_tokens": 400,
+        "sha256": "7fd834c98834f9dc04efb8b6e18cb4fe04f8341d0ed1b24de50f17f75579531c",
+        "source_rows": 1075,
+        "window_rows": 5474
+      },
+      "tfidf_calibration_prediction_sha256": "73283abc0da96181908e2789dbc5d75aa70fd34f5ba773eccb48925b264b3cc8",
+      "tfidf_router_sha256": "295e13c89b253b83afcba3113a3d4516448f1d1621a2fdbffb3213aebe37af2d",
+      "tfidf_threshold": 0.39
+    },
+    "2": {
+      "calibration_queries": 150,
+      "calibration_rows": 367,
+      "development_queries": 450,
+      "embedding_calibration_prediction_sha256": "717fa888d49bbaaa9902c62f6dfbd08a165068be961e0a5b7cd43763c36831e9",
+      "embedding_router_sha256": "615e026c2f8c69c7c31d38bad2d8200474783439e48d33a8936d822584379bd8",
+      "embedding_threshold": 0.35,
+      "embedding_window_audit": {
+        "all_context_content_tokens_covered": true,
+        "all_source_rows_represented": true,
+        "candidate_token_observations": 122932,
+        "candidate_visible_in_every_window": true,
+        "context_passage_groups_checked": 5405,
+        "max_reconstructed_input_tokens": 400,
+        "sha256": "4c3466eba22a0717c9f1f025a5b8fde04dd94be29f9446d6ef4cc261467286ef",
+        "source_rows": 1081,
+        "window_rows": 5506
+      },
+      "tfidf_calibration_prediction_sha256": "08fba4cd2b24ac3db5bfe5719ee6b0b75b328cd04db47f7f2bca0582fff62666",
+      "tfidf_router_sha256": "811d468922b3877effab3371108b61a89be25fd407d6ef9faaef2f214a566613",
+      "tfidf_threshold": 0.4
+    },
+    "3": {
+      "calibration_queries": 150,
+      "calibration_rows": 375,
+      "development_queries": 450,
+      "embedding_calibration_prediction_sha256": "0b0fa541498897d26ebafe0ad5dca92e295387f0accf809f761d09a6f14a73f2",
+      "embedding_router_sha256": "4d7815f08cf861760d33032fe7b9d617acca94de4a8029fd9b7be8fb50e5dfb7",
+      "embedding_threshold": 0.47,
+      "embedding_window_audit": {
+        "all_context_content_tokens_covered": true,
+        "all_source_rows_represented": true,
+        "candidate_token_observations": 120934,
+        "candidate_visible_in_every_window": true,
+        "context_passage_groups_checked": 5455,
+        "max_reconstructed_input_tokens": 400,
+        "sha256": "e081de7a33d451dc5a2d5a9716b74a8d04881f45447f417793104b22056ff000",
+        "source_rows": 1091,
+        "window_rows": 5559
+      },
+      "tfidf_calibration_prediction_sha256": "523faa70c8ac2227ccaac80dd285468684310ee9805bdf5222bcbc29b4fc1bcc",
+      "tfidf_router_sha256": "72b547477bb935f6118e7f77631057e5fd09f371d27561a5f1c7c50379948c31",
+      "tfidf_threshold": 0.95
+    },
+    "4": {
+      "calibration_queries": 150,
+      "calibration_rows": 370,
+      "development_queries": 450,
+      "embedding_calibration_prediction_sha256": "bab2e770b7a207040481ec075cf6f6c117582b5dbcbc0009b3d546effab8fd69",
+      "embedding_router_sha256": "c384656311dcca3542dedbb1ada214bd09e138ea8a4b6f14c111ae4a0c61ebb7",
+      "embedding_threshold": 0.58,
+      "embedding_window_audit": {
+        "all_context_content_tokens_covered": true,
+        "all_source_rows_represented": true,
+        "candidate_token_observations": 121806,
+        "candidate_visible_in_every_window": true,
+        "context_passage_groups_checked": 5415,
+        "max_reconstructed_input_tokens": 399,
+        "sha256": "e6869f83286c8c6f15931b42b5502b20e59afbb6da505169baf7519c6581c2b2",
+        "source_rows": 1083,
+        "window_rows": 5527
+      },
+      "tfidf_calibration_prediction_sha256": "f1f0985f19e200f117659890d8ee0f94bd2b0166bdf7be1dcbad762719b18ab2",
+      "tfidf_router_sha256": "2b7446af6da6463cdae36f49eb3ee1a7bc972d2339ec5f095bbb5f0d2f548b43",
+      "tfidf_threshold": 0.45
+    }
+  },
+  "outer_test_used_by_audit": false,
+  "problems": [],
+  "status": "PASS"
+}

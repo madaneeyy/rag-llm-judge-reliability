@@ -1,0 +1,16 @@
+{
+  "calibration_queries": 150,
+  "calibration_query_target": 150,
+  "calibration_query_target_error": 0,
+  "calibration_sentences": 370,
+  "calibration_share_of_outer_train_queries": 0.25,
+  "development_queries": 450,
+  "development_sentences": 713,
+  "development_share_of_outer_train_queries": 0.75,
+  "outer_test_context_group_overlap_with_method_rows": 0,
+  "outer_test_queries": 150,
+  "outer_test_query_overlap_with_method_rows": 0,
+  "outer_test_sentences": 269,
+  "outer_train_queries": 600,
+  "outer_train_sentences": 1083
+}

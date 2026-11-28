@@ -1,0 +1,572 @@
+{
+  "fold": 4,
+  "status": "PASS",
+  "records": 269,
+  "checks_total": 54,
+  "checks_failed": [],
+  "whitespace_stripped_question_or_sentence_records": 119,
+  "run_sessions": [
+    {
+      "run_started_utc": "2026-09-21T15:41:34.832916+00:00",
+      "records": 3,
+      "first": "2026-09-21T15:41:39.194687+00:00",
+      "last": "2026-09-21T15:41:44.875984+00:00"
+    },
+    {
+      "run_started_utc": "2026-09-21T15:41:51.300039+00:00",
+      "records": 47,
+      "first": "2026-09-21T15:41:53.950428+00:00",
+      "last": "2026-09-21T15:44:52.770016+00:00"
+    },
+    {
+      "run_started_utc": "2026-09-21T15:45:10.298806+00:00",
+      "records": 219,
+      "first": "2026-09-21T15:45:12.688314+00:00",
+      "last": "2026-09-21T15:59:16.157971+00:00"
+    }
+  ],
+  "log": {
+    "sessions_already_completed": [
+      0,
+      3,
+      50
+    ],
+    "remaining_at_session_start": [
+      269,
+      266,
+      219
+    ],
+    "successful_records_added": [
+      219
+    ],
+    "previously_successful_skipped": [
+      50
+    ],
+    "failure_records_added": [
+      0
+    ],
+    "remaining_incomplete": [
+      0
+    ],
+    "gold_columns_loaded_none_lines": 3,
+    "traceback_lines": 0,
+    "sha256": "ee1906fc113c019e86fec5ea81aaf28ab566adfe1efac2a672a27e4f7f26c78a"
+  },
+  "file_sha256": {
+    "outer_fold_4.jsonl": "5f1c6e684b04061a594df6ec5ed64148dd666b0fabb80d0c91e42ee78a2370c0",
+    "outer_fold_4_manifest.json": "ef2d478f3150176c7516decbe8ee1f75f05640960f26ee011a922e6c0b011436",
+    "outer_fold_4_environment.json": "15d6b4ab1de58e90e4e938e7daa03caada5068250bb3dfaa7ebbf14e3416b5ee",
+    "outer_fold_4_run.log": "ee1906fc113c019e86fec5ea81aaf28ab566adfe1efac2a672a27e4f7f26c78a"
+  },
+  "environment_hardware": {
+    "gpu_inventory": "GPU 0: Tesla T4 (UUID: GPU-26fef63c-2821-4811-de69-14ef05f9c226)\nGPU 1: Tesla T4 (UUID: GPU-16a9d845-f1c9-41d3-a3b8-4fd2bd1e56f5)",
+    "environment_timestamp_utc": "2026-09-21T15:45:10.262227+00:00"
+  },
+  "checks": [
+    {
+      "id": "A1",
+      "check": "JSONL SHA-256 equals the hash recorded by the outer-test evaluation manifest",
+      "passed": 1,
+      "total": 1,
+      "status": "PASS",
+      "detail": {
+        "jsonl_sha256": "5f1c6e684b04061a594df6ec5ed64148dd666b0fabb80d0c91e42ee78a2370c0"
+      }
+    },
+    {
+      "id": "B1",
+      "check": "every line is valid JSON",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "B2",
+      "check": "every record is record_type=baseline_judgment, status=success (no failure/event records exist)",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": {
+        "('baseline_judgment', 'success')": 269
+      }
+    },
+    {
+      "id": "B3",
+      "check": "no gold/router-label key anywhere in any record (recursive)",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "id": "C:judge_id",
+      "check": "judge_id == 'local_qwen3_8b'",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": {
+        "'local_qwen3_8b'": 269
+      }
+    },
+    {
+      "id": "C:provider",
+      "check": "provider == 'ollama'",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": {
+        "'ollama'": 269
+      }
+    },
+    {
+      "id": "C:model",
+      "check": "model == 'qwen3:8b'",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": {
+        "'qwen3:8b'": 269
+      }
+    },
+    {
+      "id": "C:model_id",
+      "check": "model_id == '500a1f067a9f'",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": {
+        "'500a1f067a9f'": 269
+      }
+    },
+    {
+      "id": "C:prompt_version",
+      "check": "prompt_version == 'baseline-factuality-v1'",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": {
+        "'baseline-factuality-v1'": 269
+      }
+    },
+    {
+      "id": "C:seed",
+      "check": "seed == 42",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": {
+        "42": 269
+      }
+    },
+    {
+      "id": "C:temperature",
+      "check": "temperature == 0",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": {
+        "0": 269
+      }
+    },
+    {
+      "id": "C:think",
+      "check": "think == False",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": {
+        "False": 269
+      }
+    },
+    {
+      "id": "C:tools_enabled",
+      "check": "tools_enabled == False",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": {
+        "False": 269
+      }
+    },
+    {
+      "id": "C:web_search_enabled",
+      "check": "web_search_enabled == False",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": {
+        "False": 269
+      }
+    },
+    {
+      "id": "C:external_retrieval_enabled",
+      "check": "external_retrieval_enabled == False",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": {
+        "False": 269
+      }
+    },
+    {
+      "id": "C:expected_api_cost_usd",
+      "check": "expected_api_cost_usd == 0.0",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": {
+        "0.0": 269
+      }
+    },
+    {
+      "id": "C:outer_fold",
+      "check": "outer_fold == 4",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "C:ollama_version",
+      "check": "ollama_version == 0.34.2 where the field is present",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": {
+        "records_with_field": 269,
+        "records_without_field": 0
+      }
+    },
+    {
+      "id": "D1",
+      "check": "identity field types (sentence_id int, query_id str, language str)",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "D2",
+      "check": "identity keys unique within fold",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": {
+        "duplicates": 0
+      }
+    },
+    {
+      "id": "D3",
+      "check": "identity set equals the frozen split's fold membership",
+      "passed": 1,
+      "total": 1,
+      "status": "PASS",
+      "detail": {
+        "expected": 269,
+        "observed": 269,
+        "missing": [],
+        "unexpected": []
+      }
+    },
+    {
+      "id": "D4",
+      "check": "record count == 269",
+      "passed": 1,
+      "total": 1,
+      "status": "PASS",
+      "detail": 269
+    },
+    {
+      "id": "E_question",
+      "check": "input.question == canonical query (stripped)",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "E_candidate",
+      "check": "input.candidate_sentence == canonical sentence (stripped)",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "E_context",
+      "check": "input.context_texts == canonical context passages (exact)",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "F_formatter_agree",
+      "check": "independent formatter == locked module's format_user_input",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "F_exact_prompt",
+      "check": "exact_prompt rebuilt from canonical text + locked prompt source matches byte-for-byte",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "id": "F_prompt_hash",
+      "check": "full_request_text_sha256 == SHA-256(rebuilt exact_prompt)",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "F_ctx_hash",
+      "check": "context_text_sha256 == SHA-256 of each canonical passage",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "G_body_duplicated",
+      "check": "request_body_sha256 reproduced by payload [system=SYSTEM_INSTRUCTION, user=SYSTEM_INSTRUCTION+user_input]",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "G_spec_value",
+      "check": "request_body_sha256_spec (where present) equals the documented spec",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "H_raw_model",
+      "check": "raw_response.model == qwen3:8b",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "H_done",
+      "check": "raw_response.done is true",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "H_role",
+      "check": "raw message role == assistant",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "H_schema",
+      "check": "raw message content is valid JSON matching the locked schema {verdict enum, non-empty rationale}, no extra keys",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "H_matches_stored",
+      "check": "raw content verdict and rationale == stored verdict and rationale",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "H_stored_verdict_allowed",
+      "check": "stored verdict in {Supported, Not Supported}",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "H_usage_consistent",
+      "check": "stored usage counts == raw response counts",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "I_latency_positive",
+      "check": "request latency > 0",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "I_latency_ge_model_duration",
+      "check": "client latency >= Ollama total_duration",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "K_attempts_1",
+      "check": "attempts_used == 1",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "K_retry_errors_empty",
+      "check": "retry_errors == []",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "G_neg_control",
+      "check": "negative control: single-delivery payload [user=user_input only] does NOT reproduce any recorded body hash",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "I1",
+      "check": "run_started_utc <= timestamp_utc",
+      "passed": 269,
+      "total": 269,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "I2",
+      "check": "timestamps non-decreasing in file order within each run session",
+      "passed": 3,
+      "total": 3,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "J1",
+      "check": "manifest status PASS, 0 failures, 0 remaining, unique total == rows",
+      "passed": 1,
+      "total": 1,
+      "status": "PASS",
+      "detail": {
+        "status": "PASS",
+        "successful_records_added": 219,
+        "skipped_existing_successes": 50,
+        "failure_records_added": 0,
+        "remaining_incomplete_records": 0,
+        "unique_successful_records_total": 269
+      }
+    },
+    {
+      "id": "J2",
+      "check": "manifest gold flags false and model identity matches",
+      "passed": 1,
+      "total": 1,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "J3",
+      "check": "environment: model/prompt/seed/temperature/think match; canonical and split hashes equal locked values",
+      "passed": 1,
+      "total": 1,
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "id": "J4",
+      "check": "environment gold flags False where present; if absent, embargo affirmed by manifest and run log",
+      "passed": 1,
+      "total": 1,
+      "status": "PASS",
+      "detail": {
+        "environment_flags": {
+          "gold_columns_loaded": false,
+          "gold_labels_sent": false
+        },
+        "absent_fields_covered_by_manifest_and_log": true
+      }
+    },
+    {
+      "id": "J5",
+      "check": "log: zero failure records added and zero remaining at end",
+      "passed": 1,
+      "total": 1,
+      "status": "PASS",
+      "detail": {
+        "failure_records_added": [
+          0
+        ],
+        "remaining_incomplete": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "J6",
+      "check": "log: every session states 'Gold-label columns loaded: NONE'",
+      "passed": 1,
+      "total": 1,
+      "status": "PASS",
+      "detail": {
+        "sessions_started": 3,
+        "none_lines": 3
+      }
+    },
+    {
+      "id": "J7",
+      "check": "log/manifest/records agree: rows - already_completed_at_last_session == successful_records_added",
+      "passed": 1,
+      "total": 1,
+      "status": "PASS",
+      "detail": {
+        "already_completed_per_session": [
+          0,
+          3,
+          50
+        ],
+        "successful_records_added": [
+          219
+        ]
+      }
+    },
+    {
+      "id": "J8",
+      "check": "number of distinct record sessions == number of log sessions",
+      "passed": 1,
+      "total": 1,
+      "status": "PASS",
+      "detail": {
+        "record_sessions": 3,
+        "log_sessions": 3
+      }
+    },
+    {
+      "id": "Z1",
+      "check": "historical files byte-identical before and after this audit",
+      "passed": 1,
+      "total": 1,
+      "status": "PASS",
+      "detail": null
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "audit": "qwen_baseline_independent_audit_v1_0",
+  "created_utc": "2026-11-20T15:33:00.219769+00:00",
+  "script": "experiments/runs/research_validation_v1_0/gap1_qwen_baseline_audit/qwen_baseline_independent_audit_v1_0.py",
+  "script_sha256": "f25b2d2172d770248b03f18df8adb681d88cfd9cea4388a476ec855e695baf19",
+  "status": "PASS",
+  "records_total": 1352,
+  "prompt_module": {
+    "path": "src/prompts/baseline_judge.py",
+    "sha256": "ed43178da303f20b2b5db66cb2f634b3807d0d02378fb412ab47c99a7037b85b",
+    "equals_value_recorded_by_historical_audit_v5": true
+  },
+  "inputs_sha256": {
+    "canonical": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1",
+    "assignments": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164"
+  },
+  "gold_label_columns_loaded": false,
+  "historical_files_modified": false,
+  "environment": {
+    "python": "3.13.1",
+    "pandas": "3.0.6",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "status": "PASS",
+      "records": 274,
+      "checks_total": 54,
+      "checks_failed": [],
+      "whitespace_stripped_question_or_sentence_records": 124,
+      "run_sessions": [
+        {
+          "run_started_utc": "2026-09-21T11:11:31.188898+00:00",
+          "records": 274,
+          "first": "2026-09-21T11:11:37.618223+00:00",
+          "last": "2026-09-21T11:25:07.567065+00:00"
+        }
+      ],
+      "log": {
+        "sessions_already_completed": [
+          0
+        ],
+        "remaining_at_session_start": [
+          274
+        ],
+        "successful_records_added": [
+          274
+        ],
+        "previously_successful_skipped": [
+          0
+        ],
+        "failure_records_added": [
+          0
+        ],
+        "remaining_incomplete": [
+          0
+        ],
+        "gold_columns_loaded_none_lines": 1,
+        "traceback_lines": 0,
+        "sha256": "27fb599c9a99bedd855ff6b8cef732789dc4a4782fc24d3f7cdd6e852a000092"
+      },
+      "file_sha256": {
+        "outer_fold_0.jsonl": "178d25424e8a0ba766183f853ccdc6d4e607ee2b8a39ab9a5b3a11efd51b22e4",
+        "outer_fold_0_manifest.json": "bb9ce8db08d26ec9ec34fcb248d31bde43c321c1a9a2982478f6e4f515d6e409",
+        "outer_fold_0_environment.json": "a19ce24195b805fb24ed5b57a881c64ffadd5d8264a795f9e5428e2fed8ef921",
+        "outer_fold_0_run.log": "27fb599c9a99bedd855ff6b8cef732789dc4a4782fc24d3f7cdd6e852a000092"
+      },
+      "environment_hardware": {
+        "gpu_inventory": null,
+        "environment_timestamp_utc": "2026-09-21T11:11:31.139441+00:00"
+      }
+    },
+    {
+      "fold": 1,
+      "status": "PASS",
+      "records": 277,
+      "checks_total": 54,
+      "checks_failed": [],
+      "whitespace_stripped_question_or_sentence_records": 126,
+      "run_sessions": [
+        {
+          "run_started_utc": "2026-09-21T11:52:03.556519+00:00",
+          "records": 277,
+          "first": "2026-09-21T11:52:05.878575+00:00",
+          "last": "2026-09-21T12:05:30.532307+00:00"
+        }
+      ],
+      "log": {
+        "sessions_already_completed": [
+          0
+        ],
+        "remaining_at_session_start": [
+          277
+        ],
+        "successful_records_added": [
+          277
+        ],
+        "previously_successful_skipped": [
+          0
+        ],
+        "failure_records_added": [
+          0
+        ],
+        "remaining_incomplete": [
+          0
+        ],
+        "gold_columns_loaded_none_lines": 1,
+        "traceback_lines": 0,
+        "sha256": "1cb018427affd7d971fec9ac33cf9f7cd39901164ca83d64cb9492899b4d5a59"
+      },
+      "file_sha256": {
+        "outer_fold_1.jsonl": "2fd8984b0db85685ffcd07039dc283a3e45c438775b7bc913a64c8b3c884ecc2",
+        "outer_fold_1_manifest.json": "318962d646403337af7c5faa6c5bb6122c5795b42d3254fab5d12249ca979eb2",
+        "outer_fold_1_environment.json": "5772ee9a22f083956f8af4045c73983d86224777214d06b0b5cdccc8a4ef0f49",
+        "outer_fold_1_run.log": "1cb018427affd7d971fec9ac33cf9f7cd39901164ca83d64cb9492899b4d5a59"
+      },
+      "environment_hardware": {
+        "gpu_inventory": "GPU 0: Tesla T4 (UUID: GPU-7c45016e-15d5-cfc5-c0ea-8ebb55869829)\nGPU 1: Tesla T4 (UUID: GPU-7ff271d8-e6c5-a969-b669-a248ca744445)",
+        "environment_timestamp_utc": "2026-09-21T11:52:03.513473+00:00"
+      }
+    },
+    {
+      "fold": 2,
+      "status": "PASS",
+      "records": 271,
+      "checks_total": 54,
+      "checks_failed": [],
+      "whitespace_stripped_question_or_sentence_records": 119,
+      "run_sessions": [
+        {
+          "run_started_utc": "2026-09-21T12:57:19.596777+00:00",
+          "records": 271,
+          "first": "2026-09-21T12:57:22.142305+00:00",
+          "last": "2026-09-21T13:10:38.284846+00:00"
+        }
+      ],
+      "log": {
+        "sessions_already_completed": [
+          0
+        ],
+        "remaining_at_session_start": [
+          271
+        ],
+        "successful_records_added": [
+          271
+        ],
+        "previously_successful_skipped": [
+          0
+        ],
+        "failure_records_added": [
+          0
+        ],
+        "remaining_incomplete": [
+          0
+        ],
+        "gold_columns_loaded_none_lines": 1,
+        "traceback_lines": 0,
+        "sha256": "6ac5bea06df6865f1a71cb2c5a9dbdbb6a0ba29d342d4ddb4ae8a636fb813423"
+      },
+      "file_sha256": {
+        "outer_fold_2.jsonl": "73e4c09ab404bc2da5836365da7348ae399911ef498765695f12736158ab4bac",
+        "outer_fold_2_manifest.json": "64b42703627eaec78d360b2f0edc08ec17ca059275bd8babda910a07be8a96ca",
+        "outer_fold_2_environment.json": "eb89a37b0ae145b6e1926c6e413356bb35c8c4567cdd7d853091f52b98d6fb36",
+        "outer_fold_2_run.log": "6ac5bea06df6865f1a71cb2c5a9dbdbb6a0ba29d342d4ddb4ae8a636fb813423"
+      },
+      "environment_hardware": {
+        "gpu_inventory": "GPU 0: Tesla T4 (UUID: GPU-7c45016e-15d5-cfc5-c0ea-8ebb55869829)\nGPU 1: Tesla T4 (UUID: GPU-7ff271d8-e6c5-a969-b669-a248ca744445)",
+        "environment_timestamp_utc": "2026-09-21T12:57:19.555751+00:00"
+      }
+    },
+    {
+      "fold": 3,
+      "status": "PASS",
+      "records": 261,
+      "checks_total": 54,
+      "checks_failed": [],
+      "whitespace_stripped_question_or_sentence_records": 110,
+      "run_sessions": [
+        {
+          "run_started_utc": "2026-09-21T13:16:49.040572+00:00",
+          "records": 261,
+          "first": "2026-09-21T13:16:52.607121+00:00",
+          "last": "2026-09-21T13:29:59.987910+00:00"
+        }
+      ],
+      "log": {
+        "sessions_already_completed": [
+          0
+        ],
+        "remaining_at_session_start": [
+          261
+        ],
+        "successful_records_added": [
+          261
+        ],
+        "previously_successful_skipped": [
+          0
+        ],
+        "failure_records_added": [
+          0
+        ],
+        "remaining_incomplete": [
+          0
+        ],
+        "gold_columns_loaded_none_lines": 1,
+        "traceback_lines": 0,
+        "sha256": "e47e4e8767385858764f564bafa029f703ae91fa6c64601f8f2b84e51dea5f2a"
+      },
+      "file_sha256": {
+        "outer_fold_3.jsonl": "395a16ac3b1aabc7a3840134dac47d145c3bed89e3cc9dc3efa43a7b3fac6bb4",
+        "outer_fold_3_manifest.json": "f808010187fcf8c2494f2c7e47af8a0f3cdd70532ca4c62ad164fb5170dfc92f",
+        "outer_fold_3_environment.json": "4231bce7ffae4c742eb5948ce43f2bc0a2831c9121088d7cec88d0c8ac5dca79",
+        "outer_fold_3_run.log": "e47e4e8767385858764f564bafa029f703ae91fa6c64601f8f2b84e51dea5f2a"
+      },
+      "environment_hardware": {
+        "gpu_inventory": "GPU 0: Tesla T4 (UUID: GPU-7c45016e-15d5-cfc5-c0ea-8ebb55869829)\nGPU 1: Tesla T4 (UUID: GPU-7ff271d8-e6c5-a969-b669-a248ca744445)",
+        "environment_timestamp_utc": "2026-09-21T13:16:49.003463+00:00"
+      }
+    },
+    {
+      "fold": 4,
+      "status": "PASS",
+      "records": 269,
+      "checks_total": 54,
+      "checks_failed": [],
+      "whitespace_stripped_question_or_sentence_records": 119,
+      "run_sessions": [
+        {
+          "run_started_utc": "2026-09-21T15:41:34.832916+00:00",
+          "records": 3,
+          "first": "2026-09-21T15:41:39.194687+00:00",
+          "last": "2026-09-21T15:41:44.875984+00:00"
+        },
+        {
+          "run_started_utc": "2026-09-21T15:41:51.300039+00:00",
+          "records": 47,
+          "first": "2026-09-21T15:41:53.950428+00:00",
+          "last": "2026-09-21T15:44:52.770016+00:00"
+        },
+        {
+          "run_started_utc": "2026-09-21T15:45:10.298806+00:00",
+          "records": 219,
+          "first": "2026-09-21T15:45:12.688314+00:00",
+          "last": "2026-09-21T15:59:16.157971+00:00"
+        }
+      ],
+      "log": {
+        "sessions_already_completed": [
+          0,
+          3,
+          50
+        ],
+        "remaining_at_session_start": [
+          269,
+          266,
+          219
+        ],
+        "successful_records_added": [
+          219
+        ],
+        "previously_successful_skipped": [
+          50
+        ],
+        "failure_records_added": [
+          0
+        ],
+        "remaining_incomplete": [
+          0
+        ],
+        "gold_columns_loaded_none_lines": 3,
+        "traceback_lines": 0,
+        "sha256": "ee1906fc113c019e86fec5ea81aaf28ab566adfe1efac2a672a27e4f7f26c78a"
+      },
+      "file_sha256": {
+        "outer_fold_4.jsonl": "5f1c6e684b04061a594df6ec5ed64148dd666b0fabb80d0c91e42ee78a2370c0",
+        "outer_fold_4_manifest.json": "ef2d478f3150176c7516decbe8ee1f75f05640960f26ee011a922e6c0b011436",
+        "outer_fold_4_environment.json": "15d6b4ab1de58e90e4e938e7daa03caada5068250bb3dfaa7ebbf14e3416b5ee",
+        "outer_fold_4_run.log": "ee1906fc113c019e86fec5ea81aaf28ab566adfe1efac2a672a27e4f7f26c78a"
+      },
+      "environment_hardware": {
+        "gpu_inventory": "GPU 0: Tesla T4 (UUID: GPU-26fef63c-2821-4811-de69-14ef05f9c226)\nGPU 1: Tesla T4 (UUID: GPU-16a9d845-f1c9-41d3-a3b8-4fd2bd1e56f5)",
+        "environment_timestamp_utc": "2026-09-21T15:45:10.262227+00:00"
+      }
+    }
+  ],
+  "historical_issues": [
+    {
+      "historical_report": "outer_fold_1_independent_audit.json",
+      "status": "FAIL",
+      "failed_check": "required_output_fields",
+      "historical_detail": "\"missing=['exact_prompt', 'prompt_sha256', 'context_sha256', 'request_body_sha256']\"",
+      "classification": "AUDITOR_DEFECT",
+      "independent_evidence": "Fields exist nested under record['input'] (exact_prompt, full_request_text_sha256, request_body_sha256); this audit reproduces all of them (F_exact_prompt, F_prompt_hash, G_body_duplicated)."
+    },
+    {
+      "historical_report": "outer_fold_1_independent_audit.json",
+      "status": "FAIL",
+      "failed_check": "raw_response_schema",
+      "historical_detail": "\"error_count=1108, examples=['record 1: invalid raw verdict=None', 'record 1: rationale is not string', \\\"record 1: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_e",
+      "classification": "AUDITOR_DEFECT",
+      "independent_evidence": "raw_response is the Ollama envelope; the verdict is JSON inside message.content and matches the stored verdict/rationale for every record (H_schema, H_matches_stored)."
+    },
+    {
+      "historical_report": "outer_fold_1_independent_audit.json",
+      "status": "FAIL",
+      "failed_check": "log_has_zero_failures",
+      "historical_detail": "\"log=outer_fold_1_run.log\"",
+      "classification": "AUDITOR_DEFECT",
+      "independent_evidence": "The log states 'Failure records added: 0' and 'Remaining incomplete: 0' and its counts agree with the records (J5, J7); the historical log-pattern check did not match these lines."
+    },
+    {
+      "historical_report": "outer_fold_1_independent_audit.json",
+      "status": "FAIL",
+      "failed_check": "log_has_zero_remaining",
+      "historical_detail": "\"log=outer_fold_1_run.log\"",
+      "classification": "AUDITOR_DEFECT",
+      "independent_evidence": "The log states 'Failure records added: 0' and 'Remaining incomplete: 0' and its counts agree with the records (J5, J7); the historical log-pattern check did not match these lines."
+    },
+    {
+      "historical_report": "outer_fold_1_independent_audit_v4.json",
+      "status": "FAIL",
+      "failed_check": "record_metadata_integrity",
+      "historical_detail": "{\"error_count\": 277, \"examples\": [{\"record\": 1, \"key\": [\"DE\", \"1040819#0\", 0], \"field\": \"provider\", \"expected\": \"local\", \"actual\": \"ollama\"}, {\"record\": 2, \"key\": [\"DE\", \"10570817#0\", 0], \"field\": \"provider\", \"expected\": \"local\", \"actual\": \"ollama\"}, {\"record\": 3, \"key\": [\"DE\", \"10830295#0\", 0], \"fi",
+      "classification": "AUDITOR_DEFECT",
+      "independent_evidence": "Auditor expected provider 'local' (the configs/experiment.yaml alias); records, manifest and environment consistently say 'ollama' (C:provider)."
+    },
+    {
+      "historical_report": "outer_fold_1_independent_audit_v4.json",
+      "status": "FAIL",
+      "failed_check": "exact_prompt_reconstruction",
+      "historical_detail": "{\"error_count\": 277, \"examples\": [{\"record\": 1, \"key\": [\"DE\", \"1040819#0\", 0], \"error\": \"exact_prompt_mismatch\"}, {\"record\": 2, \"key\": [\"DE\", \"10570817#0\", 0], \"error\": \"exact_prompt_mismatch\"}, {\"record\": 3, \"key\": [\"DE\", \"10830295#0\", 0], \"error\": \"exact_prompt_mismatch\"}, {\"record\": 4, \"key\": [\"D",
+      "classification": "AUDITOR_DEFECT (cause of the auditor's expected value UNRESOLVED; auditor source not in repository)",
+      "independent_evidence": "This audit rebuilds exact_prompt byte-for-byte from canonical text and the locked prompt module, and the recorded hashes are SHA-256(exact_prompt) and the request-body hash (F_*, G_*). The historical 'actual' value equals the recorded hash; its 'expected' value matches neither convention."
+    },
+    {
+      "historical_report": "outer_fold_1_independent_audit_v4.json",
+      "status": "FAIL",
+      "failed_check": "manifest:status",
+      "historical_detail": "{\"expected\": \"complete\", \"actual\": \"PASS\"}",
+      "classification": "AUDITOR_DEFECT",
+      "independent_evidence": "Auditor expected manifest status 'complete'; the runner's manifests use 'PASS' on all folds (J1)."
+    },
+    {
+      "historical_report": "outer_fold_1_independent_audit_v4.json",
+      "status": "FAIL",
+      "failed_check": "manifest:provider",
+      "historical_detail": "{\"expected\": \"local\", \"actual\": \"ollama\"}",
+      "classification": "AUDITOR_DEFECT",
+      "independent_evidence": "Auditor expected provider 'local' (the configs/experiment.yaml alias); records, manifest and environment consistently say 'ollama' (C:provider)."
+    },
+    {
+      "historical_report": "outer_fold_1_independent_audit_v4.json",
+      "status": "FAIL",
+      "failed_check": "environment:provider",
+      "historical_detail": "{\"expected\": \"local\", \"actual\": \"ollama\"}",
+      "classification": "AUDITOR_DEFECT",
+      "independent_evidence": "Auditor expected provider 'local' (the configs/experiment.yaml alias); records, manifest and environment consistently say 'ollama' (C:provider)."
+    },
+    {
+      "historical_report": "outer_fold_1_independent_audit_v4.json",
+      "status": "FAIL",
+      "failed_check": "run_log:success_277",
+      "historical_detail": "\"outer_fold_1_run.log\"",
+      "classification": "AUDITOR_DEFECT",
+      "independent_evidence": "The log states 'Failure records added: 0' and 'Remaining incomplete: 0' and its counts agree with the records (J5, J7); the historical log-pattern check did not match these lines."
+    },
+    {
+      "historical_report": "outer_fold_1_independent_audit_v4.json",
+      "status": "FAIL",
+      "failed_check": "run_log:failures_0",
+      "historical_detail": "\"outer_fold_1_run.log\"",
+      "classification": "AUDITOR_DEFECT",
+      "independent_evidence": "The log states 'Failure records added: 0' and 'Remaining incomplete: 0' and its counts agree with the records (J5, J7); the historical log-pattern check did not match these lines."
+    },
+    {
+      "historical_report": "outer_fold_1_independent_audit_v4.json",
+      "status": "FAIL",
+      "failed_check": "run_log:successful_total_277",
+      "historical_detail": "\"outer_fold_1_run.log\"",
+      "classification": "AUDITOR_DEFECT",
+      "independent_evidence": "The log states 'Failure records added: 0' and 'Remaining incomplete: 0' and its counts agree with the records (J5, J7); the historical log-pattern check did not match these lines."
+    },
+    {
+      "historical_report": "outer_fold_1_independent_audit_v5.json",
+      "status": "FAIL",
+      "failed_check": "exact_prompt_reconstruction",
+      "historical_detail": "{\"error_count\": 277, \"examples\": [{\"record\": 1, \"key\": [\"DE\", \"1040819#0\", 0], \"error\": \"full_request_sha256_mismatch\", \"expected\": \"5cf1406f4a8a107a88ebd20843f3db7ef9a1e8f7aaa8286bd62cdcc62c3b2d6f\", \"actual\": \"b8eada7eb18647d425873dc50176bdb908068956139ad6ebd0feda0ae3a9e41c\"}, {\"record\": 2, \"key\": ",
+      "classification": "AUDITOR_DEFECT (cause of the auditor's expected value UNRESOLVED; auditor source not in repository)",
+      "independent_evidence": "This audit rebuilds exact_prompt byte-for-byte from canonical text and the locked prompt module, and the recorded hashes are SHA-256(exact_prompt) and the request-body hash (F_*, G_*). The historical 'actual' value equals the recorded hash; its 'expected' value matches neither convention."
+    }
+  ],
+  "prompt_delivery_comparability": {
+    "qwen_vanilla_baseline": {
+      "delivery": "messages=[system: SYSTEM_INSTRUCTION, user: SYSTEM_INSTRUCTION + '\\n\\n' + user_input] (instruction delivered twice)",
+      "evidence": "recorded request_body_sha256 reproduced with the duplicated payload for 1352/1352 records; the single-delivery payload reproduces none (negative control G_neg_control)"
+    },
+    "qwen_specialists_outer_test": {
+      "delivery": "messages=[system: specialist instruction, user: user_text] (instruction delivered once)",
+      "evidence_counts": {
+        "records": 587,
+        "system_message_matches_frozen_specialist_instruction_sha256": 587,
+        "user_text_excludes_instruction": 587,
+        "user_text_starts_with_QUESTION": 587,
+        "exact_prompt_is_instruction_plus_user": 587
+      },
+      "code_reference": "scripts/33_run_fajc_verifier_development.py::call_qwen; fajc_heldout_verifier_runner_v1_2.py (local_qwen3_8b branch)"
+    },
+    "hosted_judges_for_reference": {
+      "baseline": "single user message: SYSTEM_INSTRUCTION + '\\n\\n' + prompt (scripts/16_run_baseline_live.py)",
+      "single_user_message_pattern_present_in_hosted_runner": true
+    },
+    "classification": "COMPARABILITY LIMITATION (unresolved by audit). For Qwen 3 8B, the vanilla-vs-FAJC-RAG contrast also changes prompt packaging (instruction twice vs once). The audit confirms what was sent; it cannot estimate the effect. A development-rows-only A/B diagnostic is required to characterise it."
+  }
+}

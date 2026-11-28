@@ -7,7 +7,7 @@ Purpose:
     calls and writes NO split files.
 
 Run from:
-    D:\rag-llm-judge-reliability
+    <PROJECT_ROOT>
 
 Command:
     python scripts\05_inspect_canonical_schema.py
@@ -23,7 +23,7 @@ from typing import Any
 import pandas as pd
 
 
-PROJECT_ROOT = Path(r"D:\rag-llm-judge-reliability")
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 CANONICAL_PATH = PROJECT_ROOT / "data" / "processed" / "memerag_ext_canonical.parquet"
 
 EXPECTED_ROWS = 1352

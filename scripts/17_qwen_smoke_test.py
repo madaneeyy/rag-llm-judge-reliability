@@ -21,7 +21,7 @@ Design
 - Does not modify any existing artifacts.
 
 Run from:
-    D:\\rag-llm-judge-reliability
+    <PROJECT_ROOT>
 
 Command:
     python scripts\\17_qwen_smoke_test.py
@@ -41,7 +41,7 @@ from urllib.request import Request, urlopen
 
 import pandas as pd
 
-PROJECT_ROOT = Path(r"D:\rag-llm-judge-reliability")
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 

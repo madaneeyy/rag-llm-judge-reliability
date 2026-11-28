@@ -1,0 +1,4149 @@
+{
+  "overall": "INCONCLUSIVE",
+  "components": {
+    "pooled_point_metrics": {
+      "verdict": "INCONCLUSIVE",
+      "counts": {
+        "INCONCLUSIVE": 54
+      }
+    },
+    "counts": {
+      "verdict": "PASS",
+      "counts": {
+        "PASS": 18
+      }
+    },
+    "fold_metrics": {
+      "verdict": "INCONCLUSIVE",
+      "counts": {
+        "NOT_FOUND": 270
+      }
+    },
+    "permutation_tests": {
+      "verdict": "PASS",
+      "counts": {
+        "NOT_FOUND": 12,
+        "PASS": 12
+      }
+    },
+    "bootstrap_cis": {
+      "verdict": "INCONCLUSIVE",
+      "counts": {
+        "NOT_FOUND": 24
+      }
+    },
+    "mcnemar": {
+      "verdict": "INCONCLUSIVE",
+      "counts": {
+        "NOT_FOUND": 9
+      }
+    },
+    "holm_decisions": {
+      "verdict": "PASS",
+      "items": [
+        {
+          "family_judge": "balanced_accuracy/local_qwen3_8b",
+          "mine_reject": true,
+          "ref_reject": true,
+          "status": "PASS"
+        },
+        {
+          "family_judge": "cohen_kappa/local_qwen3_8b",
+          "mine_reject": true,
+          "ref_reject": true,
+          "status": "PASS"
+        },
+        {
+          "family_judge": "accuracy/local_qwen3_8b",
+          "mine_reject": true,
+          "ref_reject": true,
+          "status": "PASS"
+        },
+        {
+          "family_judge": "macro_f1/local_qwen3_8b",
+          "mine_reject": true,
+          "ref_reject": true,
+          "status": "PASS"
+        },
+        {
+          "family_judge": "balanced_accuracy/gemini_3_5_flash_lite",
+          "mine_reject": false,
+          "ref_reject": false,
+          "status": "PASS"
+        },
+        {
+          "family_judge": "cohen_kappa/gemini_3_5_flash_lite",
+          "mine_reject": false,
+          "ref_reject": false,
+          "status": "PASS"
+        },
+        {
+          "family_judge": "accuracy/gemini_3_5_flash_lite",
+          "mine_reject": true,
+          "ref_reject": true,
+          "status": "PASS"
+        },
+        {
+          "family_judge": "macro_f1/gemini_3_5_flash_lite",
+          "mine_reject": false,
+          "ref_reject": false,
+          "status": "PASS"
+        },
+        {
+          "family_judge": "balanced_accuracy/groq_gpt_oss_120b",
+          "mine_reject": true,
+          "ref_reject": true,
+          "status": "PASS"
+        },
+        {
+          "family_judge": "cohen_kappa/groq_gpt_oss_120b",
+          "mine_reject": true,
+          "ref_reject": true,
+          "status": "PASS"
+        },
+        {
+          "family_judge": "accuracy/groq_gpt_oss_120b",
+          "mine_reject": true,
+          "ref_reject": true,
+          "status": "PASS"
+        },
+        {
+          "family_judge": "macro_f1/groq_gpt_oss_120b",
+          "mine_reject": true,
+          "ref_reject": true,
+          "status": "PASS"
+        }
+      ]
+    }
+  },
+  "items": {
+    "pooled/local_qwen3_8b/vanilla/accuracy": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.8084319526627219,
+      "candidates": [
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "vanilla",
+          "accuracy"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "vanilla",
+          "accuracy",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "vanilla",
+          "accuracy",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/vanilla/balanced_accuracy": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.7492573626397987,
+      "candidates": [
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "vanilla",
+          "balanced_accuracy"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "vanilla",
+          "balanced_accuracy",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "vanilla",
+          "balanced_accuracy",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/vanilla/cohen_kappa": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.5067861831170808,
+      "candidates": [
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "vanilla",
+          "cohen_kappa"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "vanilla",
+          "cohen_kappa",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "vanilla",
+          "cohen_kappa",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/vanilla/macro_f1": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.7533303794142365,
+      "candidates": [
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "vanilla",
+          "macro_f1"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "vanilla",
+          "macro_f1",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "vanilla",
+          "macro_f1",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/vanilla/macro_precision": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.7579351083200712,
+      "candidates": [
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "vanilla",
+          "macro_precision"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "vanilla",
+          "macro_precision",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "vanilla",
+          "macro_precision",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/vanilla/macro_recall": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.7492573626397987,
+      "candidates": [
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "vanilla",
+          "macro_recall"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "vanilla",
+          "macro_recall",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "vanilla",
+          "macro_recall",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/vanilla/n": {
+      "mine": 1352.0,
+      "reference": 1352.0,
+      "reference_path": [
+        "per_judge",
+        "local_qwen3_8b",
+        "vanilla",
+        "n"
+      ],
+      "abs_diff": 0.0,
+      "status": "PASS",
+      "component": "counts",
+      "kind": "count"
+    },
+    "pooled/local_qwen3_8b/vanilla/support_supported": {
+      "mine": 986.0,
+      "reference": 986.0,
+      "reference_path": [
+        "per_judge",
+        "local_qwen3_8b",
+        "vanilla",
+        "support_supported"
+      ],
+      "abs_diff": 0.0,
+      "status": "PASS",
+      "component": "counts",
+      "kind": "count"
+    },
+    "pooled/local_qwen3_8b/vanilla/support_not_supported": {
+      "mine": 366.0,
+      "reference": 366.0,
+      "reference_path": [
+        "per_judge",
+        "local_qwen3_8b",
+        "vanilla",
+        "support_not_supported"
+      ],
+      "abs_diff": 0.0,
+      "status": "PASS",
+      "component": "counts",
+      "kind": "count"
+    },
+    "fold/local_qwen3_8b/0/vanilla/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8357664233576643,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/0/vanilla/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7528555111364934,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/0/vanilla/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.5346818627820968,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/0/vanilla/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7668085106382978,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/0/vanilla/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7863610639501981,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/0/vanilla/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.7528555111364934,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/1/vanilla/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8122743682310469,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/1/vanilla/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7866265750286369,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/1/vanilla/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.5815466852594271,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/1/vanilla/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7906638762934542,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/1/vanilla/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7956693843790619,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/1/vanilla/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.7866265750286369,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/2/vanilla/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7970479704797048,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/2/vanilla/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7471747319617502,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/2/vanilla/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.4779883024550834,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/2/vanilla/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7387700019278967,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/2/vanilla/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.732108843537415,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/2/vanilla/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.7471747319617502,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/3/vanilla/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7739463601532567,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/3/vanilla/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.6837064676616915,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/3/vanilla/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.3652776060343761,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/3/vanilla/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.6826322623194081,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/3/vanilla/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.6815983606557376,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/3/vanilla/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.6837064676616915,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/4/vanilla/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8215613382899628,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/4/vanilla/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7529004752585966,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/4/vanilla/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.5285182209888264,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/4/vanilla/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7638279192273925,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/4/vanilla/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7788179996917861,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/4/vanilla/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.7529004752585966,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/fajc/accuracy": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.7884615384615384,
+      "candidates": [
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "fajc",
+          "accuracy"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "fajc",
+          "accuracy",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "fajc",
+          "accuracy",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/fajc/balanced_accuracy": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.7089360334297654,
+      "candidates": [
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "fajc",
+          "balanced_accuracy"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "fajc",
+          "balanced_accuracy",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "fajc",
+          "balanced_accuracy",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/fajc/cohen_kappa": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.4381988516168026,
+      "candidates": [
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "fajc",
+          "cohen_kappa"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "fajc",
+          "cohen_kappa",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "fajc",
+          "cohen_kappa",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/fajc/macro_f1": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.7185031172923091,
+      "candidates": [
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "fajc",
+          "macro_f1"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "fajc",
+          "macro_f1",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "fajc",
+          "macro_f1",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/fajc/macro_precision": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.7323717948717949,
+      "candidates": [
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "fajc",
+          "macro_precision"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "fajc",
+          "macro_precision",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "fajc",
+          "macro_precision",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/fajc/macro_recall": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.7089360334297654,
+      "candidates": [
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "fajc",
+          "macro_recall"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "fajc",
+          "macro_recall",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "fajc",
+          "macro_recall",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/fajc/n": {
+      "mine": 1352.0,
+      "reference": 1352.0,
+      "reference_path": [
+        "per_judge",
+        "local_qwen3_8b",
+        "fajc",
+        "n"
+      ],
+      "abs_diff": 0.0,
+      "status": "PASS",
+      "component": "counts",
+      "kind": "count"
+    },
+    "pooled/local_qwen3_8b/fajc/support_supported": {
+      "mine": 986.0,
+      "reference": 986.0,
+      "reference_path": [
+        "per_judge",
+        "local_qwen3_8b",
+        "fajc",
+        "support_supported"
+      ],
+      "abs_diff": 0.0,
+      "status": "PASS",
+      "component": "counts",
+      "kind": "count"
+    },
+    "pooled/local_qwen3_8b/fajc/support_not_supported": {
+      "mine": 366.0,
+      "reference": 366.0,
+      "reference_path": [
+        "per_judge",
+        "local_qwen3_8b",
+        "fajc",
+        "support_not_supported"
+      ],
+      "abs_diff": 0.0,
+      "status": "PASS",
+      "component": "counts",
+      "kind": "count"
+    },
+    "fold/local_qwen3_8b/0/fajc/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8138686131386861,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/0/fajc/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7038121073672188,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/0/fajc/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.4497125305190201,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/0/fajc/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7228865488726277,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/0/fajc/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7589569160997732,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/0/fajc/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.7038121073672188,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/1/fajc/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8014440433212996,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/1/fajc/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7711626575028636,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/1/fajc/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.5541802007432768,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/1/fajc/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7768256060938987,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/1/fajc/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7846620971620972,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/1/fajc/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.7711626575028636,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/2/fajc/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7675276752767528,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/2/fajc/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.6785714285714286,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/2/fajc/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.3660936397727695,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/2/fajc/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.682899648966401,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/2/fajc/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.6881105006105006,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/2/fajc/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.6785714285714286,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/3/fajc/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7739463601532567,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/3/fajc/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.6661691542288557,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/3/fajc/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.3423446508648302,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/3/fajc/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.6709966883879928,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/3/fajc/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.6768755516328331,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/3/fajc/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.6661691542288557,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/4/fajc/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7843866171003717,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/4/fajc/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.6930039138943249,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/4/fajc/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.41451516061242866,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/4/fajc/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7058446455505278,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/4/fajc/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7285253227408143,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/4/fajc/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.6930039138943249,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/delta/accuracy": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": -0.019970414201183506,
+      "candidates": [
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "delta_fajc_minus_vanilla",
+          "accuracy"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "accuracy",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "accuracy",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/delta/balanced_accuracy": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": -0.040321329210033285,
+      "candidates": [
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "delta_fajc_minus_vanilla",
+          "balanced_accuracy"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "balanced_accuracy",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "balanced_accuracy",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/delta/cohen_kappa": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": -0.06858733150027818,
+      "candidates": [
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "delta_fajc_minus_vanilla",
+          "cohen_kappa"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "cohen_kappa",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "cohen_kappa",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/delta/macro_f1": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": -0.03482726212192744,
+      "candidates": [
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "delta_fajc_minus_vanilla",
+          "macro_f1"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "macro_f1",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "macro_f1",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/delta/macro_precision": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": -0.025563313448276226,
+      "candidates": [
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "delta_fajc_minus_vanilla",
+          "macro_precision"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "macro_precision",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "macro_precision",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/local_qwen3_8b/delta/macro_recall": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": -0.040321329210033285,
+      "candidates": [
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "delta_fajc_minus_vanilla",
+          "macro_recall"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "macro_recall",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "local_qwen3_8b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "macro_recall",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/0/delta/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.021897810218978186,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/0/delta/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.04904340376927463,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/0/delta/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": -0.08496933226307674,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/0/delta/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": -0.04392196176567009,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/0/delta/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": -0.027404147850424887,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/0/delta/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": -0.04904340376927463,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/1/delta/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.010830324909747335,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/1/delta/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.015463917525773252,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/1/delta/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": -0.027366484516150313,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/1/delta/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": -0.013838270199555525,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/1/delta/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": -0.011007287216964645,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/1/delta/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": -0.015463917525773252,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/2/delta/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.029520295202951963,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/2/delta/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.06860330339032161,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/2/delta/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": -0.1118946626823139,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/2/delta/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": -0.05587035296149567,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/2/delta/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": -0.0439983429269144,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/2/delta/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": -0.06860330339032161,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/3/delta/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.0,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/3/delta/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.01753731343283582,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/3/delta/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": -0.02293295516954591,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/3/delta/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": -0.011635573931415344,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/3/delta/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": -0.004722809022904562,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/3/delta/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": -0.01753731343283582,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/4/delta/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.03717472118959109,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/4/delta/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.05989656136427168,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/4/delta/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": -0.11400306037639774,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/4/delta/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": -0.05798327367686462,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/4/delta/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": -0.05029267695097184,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/local_qwen3_8b/4/delta/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": -0.05989656136427168,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "perm/local_qwen3_8b/balanced_accuracy/p_value": {
+      "status": "NOT_FOUND",
+      "mine": 0.00019998000199980003,
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "perm/local_qwen3_8b/balanced_accuracy/holm_adjusted_p": {
+      "mine": 0.0005999400059994001,
+      "reference": 0.0005999400059994001,
+      "reference_path": [
+        "primary_and_secondary_families",
+        "balanced_accuracy",
+        "per_judge",
+        "local_qwen3_8b",
+        "p_holm"
+      ],
+      "abs_diff": 0.0,
+      "tolerance_pass": 0.0013851556770137878,
+      "tolerance_fail": 0.0027703113540275756,
+      "status": "PASS",
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "ci/local_qwen3_8b/balanced_accuracy/delta/lo": {
+      "status": "NOT_FOUND",
+      "mine": -0.06376037221714319,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "ci/local_qwen3_8b/balanced_accuracy/delta/hi": {
+      "status": "NOT_FOUND",
+      "mine": -0.020662278814360377,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "perm/local_qwen3_8b/cohen_kappa/p_value": {
+      "status": "NOT_FOUND",
+      "mine": 0.0004999500049995,
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "perm/local_qwen3_8b/cohen_kappa/holm_adjusted_p": {
+      "mine": 0.0014998500149985001,
+      "reference": 0.0014998500149985001,
+      "reference_path": [
+        "primary_and_secondary_families",
+        "cohen_kappa",
+        "per_judge",
+        "local_qwen3_8b",
+        "p_holm"
+      ],
+      "abs_diff": 0.0,
+      "tolerance_pass": 0.0021891371559998765,
+      "tolerance_fail": 0.004378274311999753,
+      "status": "PASS",
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "ci/local_qwen3_8b/cohen_kappa/delta/lo": {
+      "status": "NOT_FOUND",
+      "mine": -0.11412888741172164,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "ci/local_qwen3_8b/cohen_kappa/delta/hi": {
+      "status": "NOT_FOUND",
+      "mine": -0.03116361878710488,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "perm/local_qwen3_8b/accuracy/p_value": {
+      "status": "NOT_FOUND",
+      "mine": 0.0052994700529947,
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "perm/local_qwen3_8b/accuracy/holm_adjusted_p": {
+      "mine": 0.015898410158984102,
+      "reference": 0.015898410158984102,
+      "reference_path": [
+        "primary_and_secondary_families",
+        "accuracy",
+        "per_judge",
+        "local_qwen3_8b",
+        "p_holm"
+      ],
+      "abs_diff": 0.0,
+      "tolerance_pass": 0.007075738991998123,
+      "tolerance_fail": 0.014151477983996246,
+      "status": "PASS",
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "ci/local_qwen3_8b/accuracy/delta/lo": {
+      "status": "NOT_FOUND",
+      "mine": -0.034554286725222066,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "ci/local_qwen3_8b/accuracy/delta/hi": {
+      "status": "NOT_FOUND",
+      "mine": -0.006802721088435382,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "perm/local_qwen3_8b/macro_f1/p_value": {
+      "status": "NOT_FOUND",
+      "mine": 0.00039996000399960006,
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "perm/local_qwen3_8b/macro_f1/holm_adjusted_p": {
+      "mine": 0.0011998800119988001,
+      "reference": 0.0011998800119988001,
+      "reference_path": [
+        "primary_and_secondary_families",
+        "macro_f1",
+        "per_judge",
+        "local_qwen3_8b",
+        "p_holm"
+      ],
+      "abs_diff": 0.0,
+      "tolerance_pass": 0.0019583178903992936,
+      "tolerance_fail": 0.003916635780798587,
+      "status": "PASS",
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "ci/local_qwen3_8b/macro_f1/delta/lo": {
+      "status": "NOT_FOUND",
+      "mine": -0.05814865636862887,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "ci/local_qwen3_8b/macro_f1/delta/hi": {
+      "status": "NOT_FOUND",
+      "mine": -0.01582506324915237,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "mcnemar_clustered/local_qwen3_8b/statistic": {
+      "status": "NOT_FOUND",
+      "mine": 7.838709677419355,
+      "component": "mcnemar",
+      "kind": "point"
+    },
+    "mcnemar_clustered/local_qwen3_8b/p_value": {
+      "status": "NOT_FOUND",
+      "mine": 0.005113909661480631,
+      "component": "mcnemar",
+      "kind": "point"
+    },
+    "mcnemar_exact/local_qwen3_8b/p_value": {
+      "status": "NOT_FOUND",
+      "mine": 0.00046000500864878935,
+      "component": "mcnemar",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/vanilla/accuracy": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.7707100591715976,
+      "candidates": [
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "vanilla",
+          "accuracy"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "vanilla",
+          "accuracy",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "vanilla",
+          "accuracy",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/vanilla/balanced_accuracy": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.8058612930757378,
+      "candidates": [
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "vanilla",
+          "balanced_accuracy"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "vanilla",
+          "balanced_accuracy",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "vanilla",
+          "balanced_accuracy",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/vanilla/cohen_kappa": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.5130090445161231,
+      "candidates": [
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "vanilla",
+          "cohen_kappa"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "vanilla",
+          "cohen_kappa",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "vanilla",
+          "cohen_kappa",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/vanilla/macro_f1": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.7491933399078923,
+      "candidates": [
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "vanilla",
+          "macro_f1"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "vanilla",
+          "macro_f1",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "vanilla",
+          "macro_f1",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/vanilla/macro_precision": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.7455135904622092,
+      "candidates": [
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "vanilla",
+          "macro_precision"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "vanilla",
+          "macro_precision",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "vanilla",
+          "macro_precision",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/vanilla/macro_recall": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.8058612930757378,
+      "candidates": [
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "vanilla",
+          "macro_recall"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "vanilla",
+          "macro_recall",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "vanilla",
+          "macro_recall",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/vanilla/n": {
+      "mine": 1352.0,
+      "reference": 1352.0,
+      "reference_path": [
+        "per_judge",
+        "gemini_3_5_flash_lite",
+        "vanilla",
+        "n"
+      ],
+      "abs_diff": 0.0,
+      "status": "PASS",
+      "component": "counts",
+      "kind": "count"
+    },
+    "pooled/gemini_3_5_flash_lite/vanilla/support_supported": {
+      "mine": 986.0,
+      "reference": 986.0,
+      "reference_path": [
+        "per_judge",
+        "gemini_3_5_flash_lite",
+        "vanilla",
+        "support_supported"
+      ],
+      "abs_diff": 0.0,
+      "status": "PASS",
+      "component": "counts",
+      "kind": "count"
+    },
+    "pooled/gemini_3_5_flash_lite/vanilla/support_not_supported": {
+      "mine": 366.0,
+      "reference": 366.0,
+      "reference_path": [
+        "per_judge",
+        "gemini_3_5_flash_lite",
+        "vanilla",
+        "support_not_supported"
+      ],
+      "abs_diff": 0.0,
+      "status": "PASS",
+      "component": "counts",
+      "kind": "count"
+    },
+    "fold/gemini_3_5_flash_lite/0/vanilla/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7700729927007299,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/0/vanilla/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8126070816676185,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/0/vanilla/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.5036517338547358,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/0/vanilla/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7429528702255975,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/0/vanilla/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7383907670531875,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/0/vanilla/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.8126070816676185,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/1/vanilla/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8122743682310469,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/1/vanilla/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8484249713631157,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/1/vanilla/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.6281687232175125,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/1/vanilla/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.808864118895966,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/1/vanilla/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.8174772988205824,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/1/vanilla/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.8484249713631157,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/2/vanilla/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7380073800738007,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/2/vanilla/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7713343958272965,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/2/vanilla/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.43777576483651337,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/2/vanilla/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.708668332197744,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/2/vanilla/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7078754578754579,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/2/vanilla/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.7713343958272965,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/3/vanilla/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7701149425287356,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/3/vanilla/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7922885572139304,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/3/vanilla/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.4737903225806451,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/3/vanilla/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7296270718232044,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/3/vanilla/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.718944099378882,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/3/vanilla/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.7922885572139304,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/4/vanilla/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7620817843866171,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/4/vanilla/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7851551579535925,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/4/vanilla/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.4866412213740458,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/4/vanilla/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7370478983382209,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/4/vanilla/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7314499659632403,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/4/vanilla/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.7851551579535925,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/fajc/accuracy": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.7869822485207101,
+      "candidates": [
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "fajc",
+          "accuracy"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "fajc",
+          "accuracy",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "fajc",
+          "accuracy",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/fajc/balanced_accuracy": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.8049911881089349,
+      "candidates": [
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "fajc",
+          "balanced_accuracy"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "fajc",
+          "balanced_accuracy",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "fajc",
+          "balanced_accuracy",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/fajc/cohen_kappa": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.5306641981022912,
+      "candidates": [
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "fajc",
+          "cohen_kappa"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "fajc",
+          "cohen_kappa",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "fajc",
+          "cohen_kappa",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/fajc/macro_f1": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.7609706148848242,
+      "candidates": [
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "fajc",
+          "macro_f1"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "fajc",
+          "macro_f1",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "fajc",
+          "macro_f1",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/fajc/macro_precision": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.7510125889436234,
+      "candidates": [
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "fajc",
+          "macro_precision"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "fajc",
+          "macro_precision",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "fajc",
+          "macro_precision",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/fajc/macro_recall": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.8049911881089349,
+      "candidates": [
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "fajc",
+          "macro_recall"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "fajc",
+          "macro_recall",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "fajc",
+          "macro_recall",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/fajc/n": {
+      "mine": 1352.0,
+      "reference": 1352.0,
+      "reference_path": [
+        "per_judge",
+        "gemini_3_5_flash_lite",
+        "fajc",
+        "n"
+      ],
+      "abs_diff": 0.0,
+      "status": "PASS",
+      "component": "counts",
+      "kind": "count"
+    },
+    "pooled/gemini_3_5_flash_lite/fajc/support_supported": {
+      "mine": 986.0,
+      "reference": 986.0,
+      "reference_path": [
+        "per_judge",
+        "gemini_3_5_flash_lite",
+        "fajc",
+        "support_supported"
+      ],
+      "abs_diff": 0.0,
+      "status": "PASS",
+      "component": "counts",
+      "kind": "count"
+    },
+    "pooled/gemini_3_5_flash_lite/fajc/support_not_supported": {
+      "mine": 366.0,
+      "reference": 366.0,
+      "reference_path": [
+        "per_judge",
+        "gemini_3_5_flash_lite",
+        "fajc",
+        "support_not_supported"
+      ],
+      "abs_diff": 0.0,
+      "status": "PASS",
+      "component": "counts",
+      "kind": "count"
+    },
+    "fold/gemini_3_5_flash_lite/0/fajc/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.791970802919708,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/0/fajc/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8173186750428327,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/0/fajc/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.5323672076172226,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/0/fajc/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7607353504404443,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/0/fajc/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7487548267950082,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/0/fajc/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.8173186750428327,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/1/fajc/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8158844765342961,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/1/fajc/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8416953035509737,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/1/fajc/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.6281487720775975,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/1/fajc/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.810663021189337,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/1/fajc/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.8113453710468637,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/1/fajc/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.8416953035509737,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/2/fajc/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7638376383763837,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/2/fajc/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7885757751376412,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/2/fajc/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.47881483262215274,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/2/fajc/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7323126311890357,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/2/fajc/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7249294184076793,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/2/fajc/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.7885757751376412,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/3/fajc/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7739463601532567,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/3/fajc/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7713930348258706,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/3/fajc/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.4595135305886069,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/3/fajc/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7251209367915603,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/3/fajc/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7115707821590174,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/3/fajc/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.7713930348258706,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/4/fajc/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7881040892193308,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/4/fajc/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7858191221694157,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/4/fajc/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.5161717837871951,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/4/fajc/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7556766575840146,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/4/fajc/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7440327007996181,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/4/fajc/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.7858191221694157,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/delta/accuracy": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.016272189349112454,
+      "candidates": [
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "delta_fajc_minus_vanilla",
+          "accuracy"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "accuracy",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "accuracy",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/delta/balanced_accuracy": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": -0.0008701049668029537,
+      "candidates": [
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "delta_fajc_minus_vanilla",
+          "balanced_accuracy"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "balanced_accuracy",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "balanced_accuracy",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/delta/cohen_kappa": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.017655153586168093,
+      "candidates": [
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "delta_fajc_minus_vanilla",
+          "cohen_kappa"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "cohen_kappa",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "cohen_kappa",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/delta/macro_f1": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.011777274976931928,
+      "candidates": [
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "delta_fajc_minus_vanilla",
+          "macro_f1"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "macro_f1",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "macro_f1",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/delta/macro_precision": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.005498998481414219,
+      "candidates": [
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "delta_fajc_minus_vanilla",
+          "macro_precision"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "macro_precision",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "macro_precision",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/gemini_3_5_flash_lite/delta/macro_recall": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": -0.0008701049668029537,
+      "candidates": [
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "delta_fajc_minus_vanilla",
+          "macro_recall"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "macro_recall",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "gemini_3_5_flash_lite",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "macro_recall",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/0/delta/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.021897810218978075,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/0/delta/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.004711593375214207,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/0/delta/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.028715473762486732,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/0/delta/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.01778248021484674,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/0/delta/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.010364059741820641,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/0/delta/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.004711593375214207,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/1/delta/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.0036101083032491488,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/1/delta/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.006729667812142015,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/1/delta/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": -1.995113991504205e-05,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/1/delta/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.0017989022933709853,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/1/delta/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": -0.006131927773718737,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/1/delta/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": -0.006729667812142015,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/2/delta/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.02583025830258301,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/2/delta/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.01724137931034475,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/2/delta/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.04103906778563937,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/2/delta/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.023644298991291612,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/2/delta/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.017053960532221413,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/2/delta/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.01724137931034475,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/3/delta/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.003831417624521105,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/3/delta/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.020895522388059806,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/3/delta/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": -0.014276791992038185,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/3/delta/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": -0.0045061350316440985,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/3/delta/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": -0.007373317219864672,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/3/delta/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": -0.020895522388059806,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/4/delta/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.026022304832713727,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/4/delta/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.000663964215823265,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/4/delta/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.029530562413149275,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/4/delta/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.018628759245793658,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/4/delta/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.01258273483637784,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/gemini_3_5_flash_lite/4/delta/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.000663964215823265,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "perm/gemini_3_5_flash_lite/balanced_accuracy/p_value": {
+      "status": "NOT_FOUND",
+      "mine": 0.9095090490950904,
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "perm/gemini_3_5_flash_lite/balanced_accuracy/holm_adjusted_p": {
+      "mine": 0.9095090490950904,
+      "reference": 0.9095090490950904,
+      "reference_path": [
+        "primary_and_secondary_families",
+        "balanced_accuracy",
+        "per_judge",
+        "gemini_3_5_flash_lite",
+        "p_holm"
+      ],
+      "abs_diff": 0.0,
+      "tolerance_pass": 0.016228600798268204,
+      "tolerance_fail": 0.03245720159653641,
+      "status": "PASS",
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "ci/gemini_3_5_flash_lite/balanced_accuracy/delta/lo": {
+      "status": "NOT_FOUND",
+      "mine": -0.015619495871377134,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "ci/gemini_3_5_flash_lite/balanced_accuracy/delta/hi": {
+      "status": "NOT_FOUND",
+      "mine": 0.013444620624444445,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "perm/gemini_3_5_flash_lite/cohen_kappa/p_value": {
+      "status": "NOT_FOUND",
+      "mine": 0.1663833616638336,
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "perm/gemini_3_5_flash_lite/cohen_kappa/holm_adjusted_p": {
+      "mine": 0.1663833616638336,
+      "reference": 0.1663833616638336,
+      "reference_path": [
+        "primary_and_secondary_families",
+        "cohen_kappa",
+        "per_judge",
+        "gemini_3_5_flash_lite",
+        "p_holm"
+      ],
+      "abs_diff": 0.0,
+      "tolerance_pass": 0.02106750587043663,
+      "tolerance_fail": 0.04213501174087326,
+      "status": "PASS",
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "ci/gemini_3_5_flash_lite/cohen_kappa/delta/lo": {
+      "status": "NOT_FOUND",
+      "mine": -0.006652379972362353,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "ci/gemini_3_5_flash_lite/cohen_kappa/delta/hi": {
+      "status": "NOT_FOUND",
+      "mine": 0.04311823270143464,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "perm/gemini_3_5_flash_lite/accuracy/p_value": {
+      "status": "NOT_FOUND",
+      "mine": 0.011698830116988301,
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "perm/gemini_3_5_flash_lite/accuracy/holm_adjusted_p": {
+      "mine": 0.023397660233976603,
+      "reference": 0.023397660233976603,
+      "reference_path": [
+        "primary_and_secondary_families",
+        "accuracy",
+        "per_judge",
+        "gemini_3_5_flash_lite",
+        "p_holm"
+      ],
+      "abs_diff": 0.0,
+      "tolerance_pass": 0.008551062573421291,
+      "tolerance_fail": 0.017102125146842583,
+      "status": "PASS",
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "ci/gemini_3_5_flash_lite/accuracy/delta/lo": {
+      "status": "NOT_FOUND",
+      "mine": 0.004267122665778953,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "ci/gemini_3_5_flash_lite/accuracy/delta/hi": {
+      "status": "NOT_FOUND",
+      "mine": 0.029433420800533208,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "perm/gemini_3_5_flash_lite/macro_f1/p_value": {
+      "status": "NOT_FOUND",
+      "mine": 0.0695930406959304,
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "perm/gemini_3_5_flash_lite/macro_f1/holm_adjusted_p": {
+      "mine": 0.0695930406959304,
+      "reference": 0.0695930406959304,
+      "reference_path": [
+        "primary_and_secondary_families",
+        "macro_f1",
+        "per_judge",
+        "gemini_3_5_flash_lite",
+        "p_holm"
+      ],
+      "abs_diff": 0.0,
+      "tolerance_pass": 0.014394426630623394,
+      "tolerance_fail": 0.028788853261246788,
+      "status": "PASS",
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "ci/gemini_3_5_flash_lite/macro_f1/delta/lo": {
+      "status": "NOT_FOUND",
+      "mine": -0.0007976129243668691,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "ci/gemini_3_5_flash_lite/macro_f1/delta/hi": {
+      "status": "NOT_FOUND",
+      "mine": 0.02519828086851341,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "mcnemar_clustered/gemini_3_5_flash_lite/statistic": {
+      "status": "NOT_FOUND",
+      "mine": 6.54054054054054,
+      "component": "mcnemar",
+      "kind": "point"
+    },
+    "mcnemar_clustered/gemini_3_5_flash_lite/p_value": {
+      "status": "NOT_FOUND",
+      "mine": 0.010544330566972708,
+      "component": "mcnemar",
+      "kind": "point"
+    },
+    "mcnemar_exact/gemini_3_5_flash_lite/p_value": {
+      "status": "NOT_FOUND",
+      "mine": 0.011526409654363478,
+      "component": "mcnemar",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/vanilla/accuracy": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.8409763313609467,
+      "candidates": [
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "vanilla",
+          "accuracy"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "vanilla",
+          "accuracy",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "vanilla",
+          "accuracy",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/vanilla/balanced_accuracy": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.8359962978973388,
+      "candidates": [
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "vanilla",
+          "balanced_accuracy"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "vanilla",
+          "balanced_accuracy",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "vanilla",
+          "balanced_accuracy",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/vanilla/cohen_kappa": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.625263635566694,
+      "candidates": [
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "vanilla",
+          "cohen_kappa"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "vanilla",
+          "cohen_kappa",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "vanilla",
+          "cohen_kappa",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/vanilla/macro_f1": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.8117131910235359,
+      "candidates": [
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "vanilla",
+          "macro_f1"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "vanilla",
+          "macro_f1",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "vanilla",
+          "macro_f1",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/vanilla/macro_precision": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.7977382276603633,
+      "candidates": [
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "vanilla",
+          "macro_precision"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "vanilla",
+          "macro_precision",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "vanilla",
+          "macro_precision",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/vanilla/macro_recall": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.8359962978973388,
+      "candidates": [
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "vanilla",
+          "macro_recall"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "vanilla",
+          "macro_recall",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "vanilla",
+          "macro_recall",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/vanilla/n": {
+      "mine": 1352.0,
+      "reference": 1352.0,
+      "reference_path": [
+        "per_judge",
+        "groq_gpt_oss_120b",
+        "vanilla",
+        "n"
+      ],
+      "abs_diff": 0.0,
+      "status": "PASS",
+      "component": "counts",
+      "kind": "count"
+    },
+    "pooled/groq_gpt_oss_120b/vanilla/support_supported": {
+      "mine": 986.0,
+      "reference": 986.0,
+      "reference_path": [
+        "per_judge",
+        "groq_gpt_oss_120b",
+        "vanilla",
+        "support_supported"
+      ],
+      "abs_diff": 0.0,
+      "status": "PASS",
+      "component": "counts",
+      "kind": "count"
+    },
+    "pooled/groq_gpt_oss_120b/vanilla/support_not_supported": {
+      "mine": 366.0,
+      "reference": 366.0,
+      "reference_path": [
+        "per_judge",
+        "groq_gpt_oss_120b",
+        "vanilla",
+        "support_not_supported"
+      ],
+      "abs_diff": 0.0,
+      "status": "PASS",
+      "component": "counts",
+      "kind": "count"
+    },
+    "fold/groq_gpt_oss_120b/0/vanilla/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8394160583941606,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/0/vanilla/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8439463163906339,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/0/vanilla/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.6151685393258426,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/0/vanilla/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.805798969072165,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/0/vanilla/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7877448638318203,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/0/vanilla/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.8439463163906339,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/1/vanilla/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8664259927797834,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/1/vanilla/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8758304696449026,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/1/vanilla/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.7191823985533057,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/1/vanilla/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.8588933404926136,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/1/vanilla/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.85136003426858,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/1/vanilla/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.8758304696449026,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/2/vanilla/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8376383763837638,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/2/vanilla/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8280570849029267,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/2/vanilla/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.603036154204674,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/2/vanilla/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.8004418262150221,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/2/vanilla/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.78463230672533,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/2/vanilla/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.8280570849029267,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/3/vanilla/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8275862068965517,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/3/vanilla/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8003731343283582,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/3/vanilla/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.5523156089193825,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/3/vanilla/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7751937984496124,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/3/vanilla/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7596774193548387,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/3/vanilla/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.8003731343283582,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/4/vanilla/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8327137546468402,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/4/vanilla/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.812133072407045,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/4/vanilla/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.5960826187059963,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/4/vanilla/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7976327799789358,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/4/vanilla/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7873873873873873,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/4/vanilla/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.812133072407045,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/fajc/accuracy": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.8239644970414202,
+      "candidates": [
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "fajc",
+          "accuracy"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "fajc",
+          "accuracy",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "fajc",
+          "accuracy",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/fajc/balanced_accuracy": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.8071525953513118,
+      "candidates": [
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "fajc",
+          "balanced_accuracy"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "fajc",
+          "balanced_accuracy",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "fajc",
+          "balanced_accuracy",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/fajc/cohen_kappa": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.5794613357868764,
+      "candidates": [
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "fajc",
+          "cohen_kappa"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "fajc",
+          "cohen_kappa",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "fajc",
+          "cohen_kappa",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/fajc/macro_f1": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.7890552273364958,
+      "candidates": [
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "fajc",
+          "macro_f1"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "fajc",
+          "macro_f1",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "fajc",
+          "macro_f1",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/fajc/macro_precision": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.7775429670285645,
+      "candidates": [
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "fajc",
+          "macro_precision"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "fajc",
+          "macro_precision",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "fajc",
+          "macro_precision",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/fajc/macro_recall": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": 0.8071525953513118,
+      "candidates": [
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "fajc",
+          "macro_recall"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "fajc",
+          "macro_recall",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "fajc",
+          "macro_recall",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/fajc/n": {
+      "mine": 1352.0,
+      "reference": 1352.0,
+      "reference_path": [
+        "per_judge",
+        "groq_gpt_oss_120b",
+        "fajc",
+        "n"
+      ],
+      "abs_diff": 0.0,
+      "status": "PASS",
+      "component": "counts",
+      "kind": "count"
+    },
+    "pooled/groq_gpt_oss_120b/fajc/support_supported": {
+      "mine": 986.0,
+      "reference": 986.0,
+      "reference_path": [
+        "per_judge",
+        "groq_gpt_oss_120b",
+        "fajc",
+        "support_supported"
+      ],
+      "abs_diff": 0.0,
+      "status": "PASS",
+      "component": "counts",
+      "kind": "count"
+    },
+    "pooled/groq_gpt_oss_120b/fajc/support_not_supported": {
+      "mine": 366.0,
+      "reference": 366.0,
+      "reference_path": [
+        "per_judge",
+        "groq_gpt_oss_120b",
+        "fajc",
+        "support_not_supported"
+      ],
+      "abs_diff": 0.0,
+      "status": "PASS",
+      "component": "counts",
+      "kind": "count"
+    },
+    "fold/groq_gpt_oss_120b/0/fajc/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8321167883211679,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/0/fajc/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8243146773272416,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/0/fajc/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.5904600987782688,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/0/fajc/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7938906331763476,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/0/fajc/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7775537634408602,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/0/fajc/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.8243146773272416,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/1/fajc/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8375451263537906,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/1/fajc/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8417239404352805,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/1/fajc/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.6569045718532384,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/1/fajc/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.8277672612714686,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/1/fajc/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.8210903024432247,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/1/fajc/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.8417239404352805,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/2/fajc/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8191881918819188,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/2/fajc/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7912923790205737,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/2/fajc/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.547764193032047,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/2/fajc/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7732295028775382,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/2/fajc/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7612735542560104,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/2/fajc/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.7912923790205737,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/3/fajc/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7969348659003831,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/3/fajc/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.7337064676616916,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/3/fajc/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.44903811685983974,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/3/fajc/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7242499750822287,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/3/fajc/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7168410524696107,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/3/fajc/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.7337064676616916,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/4/fajc/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8327137546468402,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/4/fajc/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.8164313670673748,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/4/fajc/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.5993711732583155,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/4/fajc/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.7991238114203216,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/4/fajc/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.7876795018426738,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/4/fajc/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.8164313670673748,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/delta/accuracy": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": -0.017011834319526575,
+      "candidates": [
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "delta_fajc_minus_vanilla",
+          "accuracy"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "accuracy",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "accuracy",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/delta/balanced_accuracy": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": -0.028843702546026972,
+      "candidates": [
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "delta_fajc_minus_vanilla",
+          "balanced_accuracy"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "balanced_accuracy",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "balanced_accuracy",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/delta/cohen_kappa": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": -0.045802299779817535,
+      "candidates": [
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "delta_fajc_minus_vanilla",
+          "cohen_kappa"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "cohen_kappa",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "cohen_kappa",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/delta/macro_f1": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": -0.022657963687040095,
+      "candidates": [
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "delta_fajc_minus_vanilla",
+          "macro_f1"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "macro_f1",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "macro_f1",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/delta/macro_precision": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": -0.020195260631798773,
+      "candidates": [
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "delta_fajc_minus_vanilla",
+          "macro_precision"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "macro_precision",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "macro_precision",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "pooled/groq_gpt_oss_120b/delta/macro_recall": {
+      "status": "INCONCLUSIVE",
+      "reason": "ambiguous_match",
+      "mine": -0.028843702546026972,
+      "candidates": [
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "delta_fajc_minus_vanilla",
+          "macro_recall"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "macro_recall",
+          "[0]"
+        ],
+        [
+          "per_judge",
+          "groq_gpt_oss_120b",
+          "ci95",
+          "delta_fajc_minus_vanilla",
+          "macro_recall",
+          "[1]"
+        ]
+      ],
+      "component": "pooled_point_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/0/delta/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.007299270072992692,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/0/delta/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.01963163906339227,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/0/delta/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": -0.024708440547573818,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/0/delta/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": -0.011908335895817412,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/0/delta/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": -0.01019110039096005,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/0/delta/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": -0.01963163906339227,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/1/delta/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.028880866425992746,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/1/delta/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.034106529209622094,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/1/delta/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": -0.06227782670006732,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/1/delta/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": -0.031126079221144964,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/1/delta/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": -0.030269731825355306,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/1/delta/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": -0.034106529209622094,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/2/delta/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.01845018450184499,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/2/delta/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.03676470588235303,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/2/delta/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": -0.055271961172627004,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/2/delta/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": -0.027212323337483912,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/2/delta/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": -0.02335875246931962,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/2/delta/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": -0.03676470588235303,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/3/delta/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.03065134099616862,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/3/delta/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": -0.06666666666666665,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/3/delta/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": -0.10327749205954273,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/3/delta/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": -0.05094382336738379,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/3/delta/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": -0.04283636688522796,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/3/delta/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": -0.06666666666666665,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/4/delta/accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.0,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/4/delta/balanced_accuracy": {
+      "status": "NOT_FOUND",
+      "mine": 0.004298294660329827,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/4/delta/cohen_kappa": {
+      "status": "NOT_FOUND",
+      "mine": 0.003288554552319134,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/4/delta/macro_f1": {
+      "status": "NOT_FOUND",
+      "mine": 0.0014910314413858483,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/4/delta/macro_precision": {
+      "status": "NOT_FOUND",
+      "mine": 0.00029211445528642965,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "fold/groq_gpt_oss_120b/4/delta/macro_recall": {
+      "status": "NOT_FOUND",
+      "mine": 0.004298294660329827,
+      "component": "fold_metrics",
+      "kind": "point"
+    },
+    "perm/groq_gpt_oss_120b/balanced_accuracy/p_value": {
+      "status": "NOT_FOUND",
+      "mine": 0.0011998800119988001,
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "perm/groq_gpt_oss_120b/balanced_accuracy/holm_adjusted_p": {
+      "mine": 0.0023997600239976003,
+      "reference": 0.0023997600239976003,
+      "reference_path": [
+        "primary_and_secondary_families",
+        "balanced_accuracy",
+        "per_judge",
+        "groq_gpt_oss_120b",
+        "p_holm"
+      ],
+      "abs_diff": 0.0,
+      "tolerance_pass": 0.0027678157024338588,
+      "tolerance_fail": 0.0055356314048677175,
+      "status": "PASS",
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "ci/groq_gpt_oss_120b/balanced_accuracy/delta/lo": {
+      "status": "NOT_FOUND",
+      "mine": -0.04936789230271472,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "ci/groq_gpt_oss_120b/balanced_accuracy/delta/hi": {
+      "status": "NOT_FOUND",
+      "mine": -0.011239963149187257,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "perm/groq_gpt_oss_120b/cohen_kappa/p_value": {
+      "status": "NOT_FOUND",
+      "mine": 0.0032996700329967,
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "perm/groq_gpt_oss_120b/cohen_kappa/holm_adjusted_p": {
+      "mine": 0.0065993400659934,
+      "reference": 0.0065993400659934,
+      "reference_path": [
+        "primary_and_secondary_families",
+        "cohen_kappa",
+        "per_judge",
+        "groq_gpt_oss_120b",
+        "p_holm"
+      ],
+      "abs_diff": 0.0,
+      "tolerance_pass": 0.004580231881182183,
+      "tolerance_fail": 0.009160463762364367,
+      "status": "PASS",
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "ci/groq_gpt_oss_120b/cohen_kappa/delta/lo": {
+      "status": "NOT_FOUND",
+      "mine": -0.08044398754445112,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "ci/groq_gpt_oss_120b/cohen_kappa/delta/hi": {
+      "status": "NOT_FOUND",
+      "mine": -0.014414080680648056,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "perm/groq_gpt_oss_120b/accuracy/p_value": {
+      "status": "NOT_FOUND",
+      "mine": 0.015498450154984501,
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "perm/groq_gpt_oss_120b/accuracy/holm_adjusted_p": {
+      "mine": 0.023397660233976603,
+      "reference": 0.023397660233976603,
+      "reference_path": [
+        "primary_and_secondary_families",
+        "accuracy",
+        "per_judge",
+        "groq_gpt_oss_120b",
+        "p_holm"
+      ],
+      "abs_diff": 0.0,
+      "tolerance_pass": 0.008551062573421291,
+      "tolerance_fail": 0.017102125146842583,
+      "status": "PASS",
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "ci/groq_gpt_oss_120b/accuracy/delta/lo": {
+      "status": "NOT_FOUND",
+      "mine": -0.03047096966236978,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "ci/groq_gpt_oss_120b/accuracy/delta/hi": {
+      "status": "NOT_FOUND",
+      "mine": -0.0037565034982390538,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "perm/groq_gpt_oss_120b/macro_f1/p_value": {
+      "status": "NOT_FOUND",
+      "mine": 0.0035996400359964,
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "perm/groq_gpt_oss_120b/macro_f1/holm_adjusted_p": {
+      "mine": 0.0071992800719928,
+      "reference": 0.0071992800719928,
+      "reference_path": [
+        "primary_and_secondary_families",
+        "macro_f1",
+        "per_judge",
+        "groq_gpt_oss_120b",
+        "p_holm"
+      ],
+      "abs_diff": 0.0,
+      "tolerance_pass": 0.00478245140100775,
+      "tolerance_fail": 0.0095649028020155,
+      "status": "PASS",
+      "component": "permutation_tests",
+      "kind": "pvalue"
+    },
+    "ci/groq_gpt_oss_120b/macro_f1/delta/lo": {
+      "status": "NOT_FOUND",
+      "mine": -0.0400164246738356,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "ci/groq_gpt_oss_120b/macro_f1/delta/hi": {
+      "status": "NOT_FOUND",
+      "mine": -0.0068677959111047545,
+      "component": "bootstrap_cis",
+      "kind": "ci"
+    },
+    "mcnemar_clustered/groq_gpt_oss_120b/statistic": {
+      "status": "NOT_FOUND",
+      "mine": 6.223529411764706,
+      "component": "mcnemar",
+      "kind": "point"
+    },
+    "mcnemar_clustered/groq_gpt_oss_120b/p_value": {
+      "status": "NOT_FOUND",
+      "mine": 0.012606356727047829,
+      "component": "mcnemar",
+      "kind": "point"
+    },
+    "mcnemar_exact/groq_gpt_oss_120b/p_value": {
+      "status": "NOT_FOUND",
+      "mine": 0.012812402175831373,
+      "component": "mcnemar",
+      "kind": "point"
+    }
+  },
+  "created_utc": "2026-11-20T16:13:02Z",
+  "script_sha256": "5386b8f48ba29975f03e6d1d307d117af4fa6d2fa767c6740fb22e10b3d71742",
+  "reference_file_sha256": {
+    "statistical_tests.json": "04a371c8818a38884de78d3349c145102213d2cb74a4b57a6b716ea4e487d360",
+    "per_judge_metrics.json": "07016367a8329cc3659288e723bde5e11330fc9c33eec556ae20e5d10028f2a0",
+    "fold_metrics.json": "9bfb1677a5d2e8343a3d68b08a7b9e487272cbad1178e10298cf89c97facf780"
+  },
+  "mapping_sha256": null
+}

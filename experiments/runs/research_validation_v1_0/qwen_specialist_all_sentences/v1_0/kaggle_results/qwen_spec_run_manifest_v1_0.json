@@ -1,0 +1,24 @@
+{
+ "protocol": "PROTOCOL_qwen_specialist_all_sentences_v1_0.md",
+ "request_file_sha256": "4153f9d16f2caefef7ef9f0339941b7a7c1e856903f746aa64d9dd7c16b28958",
+ "ollama_version": "0.34.2",
+ "ollama_versions": [
+  "0.34.2",
+  "0.34.2"
+ ],
+ "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+ "model_digests": [
+  "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41"
+ ],
+ "n_gpu_servers": 2,
+ "run_started_utc": "2026-11-28T06:58:03.414452Z",
+ "run_finished_utc": "2026-11-28T08:29:22.520575Z",
+ "time_budget_hours": 10.0,
+ "time_budget_hit": false,
+ "success_positions": 2704,
+ "expected": 2704,
+ "failure_records": 0,
+ "gpu": "GPU 0: Tesla T4 (UUID: GPU-3bed633a-2cb2-8cbb-82a4-76dad170d773)\nGPU 1: Tesla T4 (UUID: GPU-bd7885c0-57b4-df14-669c-b15f66874b8d)\n",
+ "results_sha256": "b6f7e3b80f4054de5eb861f0d89acc58831ba4b34004fbeabcb34edbc0546ba0"
+}

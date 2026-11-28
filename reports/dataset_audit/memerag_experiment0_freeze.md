@@ -17,7 +17,7 @@ The released *_majority.jsonl labels are the official benchmark gold labels. No 
 
 ## Canonical dataset
 
-- Path: `D:\rag-llm-judge-reliability\data\processed\memerag_ext_canonical.parquet`
+- Path: `<PROJECT_ROOT>\data\processed\memerag_ext_canonical.parquet`
 - SHA-256: `8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1`
 - Rows: **1352**
 

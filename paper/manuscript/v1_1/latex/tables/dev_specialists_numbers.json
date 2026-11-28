@@ -1,0 +1,56 @@
+{
+ "local_qwen3_8b:ANI": {
+  "rows": 640,
+  "distinct_sentences": 165,
+  "prompt": "fajc-ani-v2-development",
+  "vanilla_miss": 0.4203125,
+  "specialist_miss": 0.5140625,
+  "fixed": 0,
+  "broke": 60
+ },
+ "local_qwen3_8b:CON": {
+  "rows": 132,
+  "distinct_sentences": 34,
+  "prompt": "fajc-con-v0-development",
+  "vanilla_miss": 0.3333333333333333,
+  "specialist_miss": 0.3939393939393939,
+  "fixed": 0,
+  "broke": 8
+ },
+ "gemini_3_5_flash_lite:ANI": {
+  "rows": 640,
+  "distinct_sentences": 165,
+  "prompt": "fajc-ani-v2-development",
+  "vanilla_miss": 0.128125,
+  "specialist_miss": 0.1390625,
+  "fixed": 16,
+  "broke": 23
+ },
+ "gemini_3_5_flash_lite:CON": {
+  "rows": 132,
+  "distinct_sentences": 34,
+  "prompt": "fajc-con-v0-development",
+  "vanilla_miss": 0.0,
+  "specialist_miss": 0.030303030303030304,
+  "fixed": 0,
+  "broke": 4
+ },
+ "groq_gpt_oss_120b:ANI": {
+  "rows": 640,
+  "distinct_sentences": 165,
+  "prompt": "fajc-ani-v2-development",
+  "vanilla_miss": 0.1734375,
+  "specialist_miss": 0.25,
+  "fixed": 19,
+  "broke": 68
+ },
+ "groq_gpt_oss_120b:CON": {
+  "rows": 132,
+  "distinct_sentences": 34,
+  "prompt": "fajc-con-v0-development",
+  "vanilla_miss": 0.12121212121212122,
+  "specialist_miss": 0.12878787878787878,
+  "fixed": 8,
+  "broke": 9
+ }
+}

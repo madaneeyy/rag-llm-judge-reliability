@@ -1,0 +1,32 @@
+{
+  "review_id": "INDEPENDENT_STATISTICAL_REVIEW_V1_0",
+  "frozen_utc": "2026-11-20T15:35:19Z",
+  "script": "independent_review_v1_0.py",
+  "script_sha256": "219a02975025ea8bdf4efd4a3517eb74f8d185306781cbd0f54018ea186eb7ec",
+  "protocol": "validation_protocol.md",
+  "protocol_sha256": "bfe9cbcf0efa5bd77b2884dcb2c34500e7e9ff0c3cb800296034ce97ed79007e",
+  "selftest_report_sha256": "a1b26b8c0ee86d3326aa7ca3e854ee661074861540adf1e39379696464b43a79",
+  "preflight_report_sha256": "b627db418b6a3bc58fd76cd1f881197b0f35527c76d58f1172136960ad9777c7",
+  "identity_table_sha256_from_preflight": "cc689c151fb69d8fe8a19ecb812e7f138939dfbde0133e31bc4ffe98608aaf6c",
+  "contract_json_sha256": "d48b5946f2658c67bf133ed709f556aa9a339007d4845f1af24472a2689a77bb",
+  "contract_md_sha256": "ea3622496ea554646f532a440fc421b073ad4929162a2dd4e69c17fe3c02772e",
+  "contract_erratum_sha256": "40d747c65f8bcbb2fc7eda3381547208aa716f20c89aa4c8502fb005d989b7d9",
+  "environment": {
+    "python": "3.13.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "statements": {
+    "no_metric_computed_on_real_data": true,
+    "no_prediction_vs_gold_comparison_on_real_data": true,
+    "no_existing_evaluation_result_read": true,
+    "existing_evaluator_script_not_opened": true,
+    "files_read_from_evaluation_directory": [
+      "evaluation_contract.json",
+      "evaluation_contract.md",
+      "contract_erratum.md"
+    ]
+  }
+}

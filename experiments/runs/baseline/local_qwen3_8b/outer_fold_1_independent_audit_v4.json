@@ -1,0 +1,2822 @@
+{
+  "audit_type": "independent_qwen_baseline_output_audit",
+  "audit_version": "v4",
+  "timestamp_utc": "2026-09-21T12:18:22.703134+00:00",
+  "status": "FAIL",
+  "judge_id": "local_qwen3_8b",
+  "provider": "local",
+  "model": "qwen3:8b",
+  "model_id": "500a1f067a9f",
+  "ollama_version": "0.34.2",
+  "outer_fold": 1,
+  "expected_rows": 277,
+  "observed_records": 277,
+  "expected_queries": 150,
+  "canonical_sha256": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1",
+  "assignments_sha256": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164",
+  "prompt_module_sha256": "ed43178da303f20b2b5db66cb2f634b3807d0d02378fb412ab47c99a7037b85b",
+  "jsonl_sha256": "2fd8984b0db85685ffcd07039dc283a3e45c438775b7bc913a64c8b3c884ecc2",
+  "manifest_sha256": "318962d646403337af7c5faa6c5bb6122c5795b42d3254fab5d12249ca979eb2",
+  "environment_sha256": "5772ee9a22f083956f8af4045c73983d86224777214d06b0b5cdccc8a4ef0f49",
+  "checks_passed": 72,
+  "checks_failed": 8,
+  "warnings": [
+    {
+      "name": "request_body_sha256_not_recorded",
+      "detail": "Fold 1 Qwen records do not contain a serialized request_body_sha256. The audit therefore validates the exact prompt, full-request SHA256, context hashes, and raw response instead. Future baseline folds should preserve serialized request-body provenance."
+    }
+  ],
+  "checks": [
+    {
+      "name": "file_exists:canonical",
+      "status": "PASS",
+      "detail": "/kaggle/working/rag_llm_judge/data/processed/memerag_ext_canonical.parquet"
+    },
+    {
+      "name": "file_exists:assignments",
+      "status": "PASS",
+      "detail": "/kaggle/working/rag_llm_judge/splits/memerag_ext_nested_assignments.parquet"
+    },
+    {
+      "name": "file_exists:jsonl",
+      "status": "PASS",
+      "detail": "/kaggle/working/rag_llm_judge/experiments/runs/baseline/local_qwen3_8b/outer_fold_1.jsonl"
+    },
+    {
+      "name": "file_exists:manifest",
+      "status": "PASS",
+      "detail": "/kaggle/working/rag_llm_judge/experiments/runs/baseline/local_qwen3_8b/outer_fold_1_manifest.json"
+    },
+    {
+      "name": "file_exists:environment",
+      "status": "PASS",
+      "detail": "/kaggle/working/rag_llm_judge/experiments/runs/baseline/local_qwen3_8b/outer_fold_1_environment.json"
+    },
+    {
+      "name": "file_exists:run_log",
+      "status": "PASS",
+      "detail": "/kaggle/working/rag_llm_judge/experiments/runs/baseline/local_qwen3_8b/outer_fold_1_run.log"
+    },
+    {
+      "name": "canonical_frozen_hash",
+      "status": "PASS",
+      "detail": {
+        "expected": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1",
+        "actual": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1"
+      }
+    },
+    {
+      "name": "assignments_frozen_hash",
+      "status": "PASS",
+      "detail": {
+        "expected": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164",
+        "actual": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164"
+      }
+    },
+    {
+      "name": "baseline_prompt_module_exists",
+      "status": "PASS",
+      "detail": [
+        "/kaggle/working/rag_llm_judge/src/prompts/baseline_judge.py",
+        "/kaggle/working/rag_llm_judge/baseline_judge.py"
+      ]
+    },
+    {
+      "name": "baseline_prompt_module_frozen_hash",
+      "status": "PASS",
+      "detail": {
+        "expected": "ed43178da303f20b2b5db66cb2f634b3807d0d02378fb412ab47c99a7037b85b",
+        "actual": "ed43178da303f20b2b5db66cb2f634b3807d0d02378fb412ab47c99a7037b85b"
+      }
+    },
+    {
+      "name": "locked_prompt_objects_present",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "prompt_version_matches",
+      "status": "PASS",
+      "detail": {
+        "expected": "baseline-factuality-v1",
+        "actual": "baseline-factuality-v1"
+      }
+    },
+    {
+      "name": "factuality_pydantic_schema_available",
+      "status": "PASS",
+      "detail": "FactualityJudgment.model_json_schema()"
+    },
+    {
+      "name": "canonical_required_columns",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "assignment_required_columns",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "one_assignment_per_query",
+      "status": "PASS",
+      "detail": {
+        "duplicate_count": 0,
+        "examples": {}
+      }
+    },
+    {
+      "name": "expected_query_count",
+      "status": "PASS",
+      "detail": {
+        "expected": 150,
+        "actual": 150
+      }
+    },
+    {
+      "name": "expected_row_count",
+      "status": "PASS",
+      "detail": {
+        "expected": 277,
+        "actual": 277
+      }
+    },
+    {
+      "name": "jsonl_parse",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "jsonl_row_count",
+      "status": "PASS",
+      "detail": {
+        "expected": 277,
+        "actual": 277
+      }
+    },
+    {
+      "name": "all_records_baseline_judgments",
+      "status": "PASS",
+      "detail": {
+        "baseline_judgment": 277
+      }
+    },
+    {
+      "name": "unique_output_keys",
+      "status": "PASS",
+      "detail": {
+        "duplicate_count": 0,
+        "examples": []
+      }
+    },
+    {
+      "name": "exact_outer_fold_keyset",
+      "status": "PASS",
+      "detail": {
+        "missing_count": 0,
+        "unexpected_count": 0,
+        "missing_examples": [],
+        "unexpected_examples": []
+      }
+    },
+    {
+      "name": "record_metadata_integrity",
+      "status": "FAIL",
+      "detail": {
+        "error_count": 277,
+        "examples": [
+          {
+            "record": 1,
+            "key": [
+              "DE",
+              "1040819#0",
+              0
+            ],
+            "field": "provider",
+            "expected": "local",
+            "actual": "ollama"
+          },
+          {
+            "record": 2,
+            "key": [
+              "DE",
+              "10570817#0",
+              0
+            ],
+            "field": "provider",
+            "expected": "local",
+            "actual": "ollama"
+          },
+          {
+            "record": 3,
+            "key": [
+              "DE",
+              "10830295#0",
+              0
+            ],
+            "field": "provider",
+            "expected": "local",
+            "actual": "ollama"
+          },
+          {
+            "record": 4,
+            "key": [
+              "DE",
+              "10830295#0",
+              1
+            ],
+            "field": "provider",
+            "expected": "local",
+            "actual": "ollama"
+          },
+          {
+            "record": 5,
+            "key": [
+              "DE",
+              "11437936#0",
+              0
+            ],
+            "field": "provider",
+            "expected": "local",
+            "actual": "ollama"
+          },
+          {
+            "record": 6,
+            "key": [
+              "DE",
+              "11485106#0",
+              0
+            ],
+            "field": "provider",
+            "expected": "local",
+            "actual": "ollama"
+          },
+          {
+            "record": 7,
+            "key": [
+              "DE",
+              "11485106#0",
+              1
+            ],
+            "field": "provider",
+            "expected": "local",
+            "actual": "ollama"
+          },
+          {
+            "record": 8,
+            "key": [
+              "DE",
+              "11738985#0",
+              0
+            ],
+            "field": "provider",
+            "expected": "local",
+            "actual": "ollama"
+          },
+          {
+            "record": 9,
+            "key": [
+              "DE",
+              "11961220#0",
+              0
+            ],
+            "field": "provider",
+            "expected": "local",
+            "actual": "ollama"
+          },
+          {
+            "record": 10,
+            "key": [
+              "DE",
+              "11987635#0",
+              0
+            ],
+            "field": "provider",
+            "expected": "local",
+            "actual": "ollama"
+          }
+        ]
+      }
+    },
+    {
+      "name": "canonical_input_correspondence",
+      "status": "PASS",
+      "detail": {
+        "error_count": 0,
+        "examples": []
+      }
+    },
+    {
+      "name": "exact_prompt_reconstruction",
+      "status": "FAIL",
+      "detail": {
+        "error_count": 277,
+        "examples": [
+          {
+            "record": 1,
+            "key": [
+              "DE",
+              "1040819#0",
+              0
+            ],
+            "error": "exact_prompt_mismatch"
+          },
+          {
+            "record": 2,
+            "key": [
+              "DE",
+              "10570817#0",
+              0
+            ],
+            "error": "exact_prompt_mismatch"
+          },
+          {
+            "record": 3,
+            "key": [
+              "DE",
+              "10830295#0",
+              0
+            ],
+            "error": "exact_prompt_mismatch"
+          },
+          {
+            "record": 4,
+            "key": [
+              "DE",
+              "10830295#0",
+              1
+            ],
+            "error": "exact_prompt_mismatch"
+          },
+          {
+            "record": 5,
+            "key": [
+              "DE",
+              "11437936#0",
+              0
+            ],
+            "error": "exact_prompt_mismatch"
+          },
+          {
+            "record": 6,
+            "key": [
+              "DE",
+              "11485106#0",
+              0
+            ],
+            "error": "exact_prompt_mismatch"
+          },
+          {
+            "record": 7,
+            "key": [
+              "DE",
+              "11485106#0",
+              1
+            ],
+            "error": "exact_prompt_mismatch"
+          },
+          {
+            "record": 8,
+            "key": [
+              "DE",
+              "11738985#0",
+              0
+            ],
+            "error": "exact_prompt_mismatch"
+          },
+          {
+            "record": 9,
+            "key": [
+              "DE",
+              "11961220#0",
+              0
+            ],
+            "error": "exact_prompt_mismatch"
+          },
+          {
+            "record": 10,
+            "key": [
+              "DE",
+              "11987635#0",
+              0
+            ],
+            "error": "exact_prompt_mismatch"
+          }
+        ]
+      }
+    },
+    {
+      "name": "context_hash_integrity",
+      "status": "PASS",
+      "detail": {
+        "error_count": 0,
+        "examples": []
+      }
+    },
+    {
+      "name": "raw_response_integrity",
+      "status": "PASS",
+      "detail": {
+        "error_count": 0,
+        "examples": []
+      }
+    },
+    {
+      "name": "no_gold_or_human_label_fields",
+      "status": "PASS",
+      "detail": {
+        "error_count": 0,
+        "examples": []
+      }
+    },
+    {
+      "name": "manifest:status",
+      "status": "FAIL",
+      "detail": {
+        "expected": "complete",
+        "actual": "PASS"
+      }
+    },
+    {
+      "name": "manifest:judge_id",
+      "status": "PASS",
+      "detail": {
+        "expected": "local_qwen3_8b",
+        "actual": "local_qwen3_8b"
+      }
+    },
+    {
+      "name": "manifest:provider",
+      "status": "FAIL",
+      "detail": {
+        "expected": "local",
+        "actual": "ollama"
+      }
+    },
+    {
+      "name": "manifest:model",
+      "status": "PASS",
+      "detail": {
+        "expected": "qwen3:8b",
+        "actual": "qwen3:8b"
+      }
+    },
+    {
+      "name": "manifest:model_id",
+      "status": "PASS",
+      "detail": {
+        "expected": "500a1f067a9f",
+        "actual": "500a1f067a9f"
+      }
+    },
+    {
+      "name": "manifest:ollama_version",
+      "status": "PASS",
+      "detail": {
+        "expected": "0.34.2",
+        "actual": "0.34.2"
+      }
+    },
+    {
+      "name": "manifest:outer_fold",
+      "status": "PASS",
+      "detail": {
+        "expected": 1,
+        "actual": 1
+      }
+    },
+    {
+      "name": "manifest:prompt_version",
+      "status": "PASS",
+      "detail": {
+        "expected": "baseline-factuality-v1",
+        "actual": "baseline-factuality-v1"
+      }
+    },
+    {
+      "name": "manifest:sentence_rows_in_fold",
+      "status": "PASS",
+      "detail": {
+        "expected": 277,
+        "actual": 277
+      }
+    },
+    {
+      "name": "manifest:unique_queries_in_fold",
+      "status": "PASS",
+      "detail": {
+        "expected": 150,
+        "actual": 150
+      }
+    },
+    {
+      "name": "manifest:successful_records_added",
+      "status": "PASS",
+      "detail": {
+        "expected": 277,
+        "actual": 277
+      }
+    },
+    {
+      "name": "manifest:failure_records_added",
+      "status": "PASS",
+      "detail": {
+        "expected": 0,
+        "actual": 0
+      }
+    },
+    {
+      "name": "manifest:remaining_incomplete_records",
+      "status": "PASS",
+      "detail": {
+        "expected": 0,
+        "actual": 0
+      }
+    },
+    {
+      "name": "manifest:unique_successful_records_total",
+      "status": "PASS",
+      "detail": {
+        "expected": 277,
+        "actual": 277
+      }
+    },
+    {
+      "name": "manifest:gold_columns_loaded",
+      "status": "PASS",
+      "detail": {
+        "expected": false,
+        "actual": false
+      }
+    },
+    {
+      "name": "manifest:gold_labels_sent_to_provider",
+      "status": "PASS",
+      "detail": {
+        "expected": false,
+        "actual": false
+      }
+    },
+    {
+      "name": "manifest:tools_enabled",
+      "status": "PASS",
+      "detail": {
+        "expected": false,
+        "actual": false
+      }
+    },
+    {
+      "name": "manifest:web_search_enabled",
+      "status": "PASS",
+      "detail": {
+        "expected": false,
+        "actual": false
+      }
+    },
+    {
+      "name": "manifest:external_retrieval_enabled",
+      "status": "PASS",
+      "detail": {
+        "expected": false,
+        "actual": false
+      }
+    },
+    {
+      "name": "manifest:canonical_sha256",
+      "status": "PASS",
+      "detail": {
+        "expected": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1",
+        "actual": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1"
+      }
+    },
+    {
+      "name": "manifest:assignments_sha256",
+      "status": "PASS",
+      "detail": {
+        "expected": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164",
+        "actual": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164"
+      }
+    },
+    {
+      "name": "environment:judge_id",
+      "status": "PASS",
+      "detail": {
+        "expected": "local_qwen3_8b",
+        "actual": "local_qwen3_8b"
+      }
+    },
+    {
+      "name": "environment:provider",
+      "status": "FAIL",
+      "detail": {
+        "expected": "local",
+        "actual": "ollama"
+      }
+    },
+    {
+      "name": "environment:model",
+      "status": "PASS",
+      "detail": {
+        "expected": "qwen3:8b",
+        "actual": "qwen3:8b"
+      }
+    },
+    {
+      "name": "environment:model_id",
+      "status": "PASS",
+      "detail": {
+        "expected": "500a1f067a9f",
+        "actual": "500a1f067a9f"
+      }
+    },
+    {
+      "name": "environment:ollama_version",
+      "status": "PASS",
+      "detail": {
+        "expected": "0.34.2",
+        "actual": "0.34.2"
+      }
+    },
+    {
+      "name": "environment:outer_fold",
+      "status": "PASS",
+      "detail": {
+        "expected": 1,
+        "actual": 1
+      }
+    },
+    {
+      "name": "environment:prompt_version",
+      "status": "PASS",
+      "detail": {
+        "expected": "baseline-factuality-v1",
+        "actual": "baseline-factuality-v1"
+      }
+    },
+    {
+      "name": "environment:seed",
+      "status": "PASS",
+      "detail": {
+        "expected": 42,
+        "actual": 42
+      }
+    },
+    {
+      "name": "environment:temperature",
+      "status": "PASS",
+      "detail": {
+        "expected": 0,
+        "actual": 0
+      }
+    },
+    {
+      "name": "environment:think",
+      "status": "PASS",
+      "detail": {
+        "expected": false,
+        "actual": false
+      }
+    },
+    {
+      "name": "environment:sentence_rows",
+      "status": "PASS",
+      "detail": {
+        "expected": 277,
+        "actual": 277
+      }
+    },
+    {
+      "name": "environment:query_rows",
+      "status": "PASS",
+      "detail": {
+        "expected": 150,
+        "actual": 150
+      }
+    },
+    {
+      "name": "environment:gold_columns_loaded",
+      "status": "PASS",
+      "detail": {
+        "expected": false,
+        "actual": false
+      }
+    },
+    {
+      "name": "environment:gold_labels_sent",
+      "status": "PASS",
+      "detail": {
+        "expected": false,
+        "actual": false
+      }
+    },
+    {
+      "name": "environment:tools_enabled",
+      "status": "PASS",
+      "detail": {
+        "expected": false,
+        "actual": false
+      }
+    },
+    {
+      "name": "environment:web_search_enabled",
+      "status": "PASS",
+      "detail": {
+        "expected": false,
+        "actual": false
+      }
+    },
+    {
+      "name": "environment:external_retrieval_enabled",
+      "status": "PASS",
+      "detail": {
+        "expected": false,
+        "actual": false
+      }
+    },
+    {
+      "name": "environment:canonical_sha256",
+      "status": "PASS",
+      "detail": {
+        "expected": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1",
+        "actual": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1"
+      }
+    },
+    {
+      "name": "environment:assignments_sha256",
+      "status": "PASS",
+      "detail": {
+        "expected": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164",
+        "actual": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164"
+      }
+    },
+    {
+      "name": "run_log:success_277",
+      "status": "FAIL",
+      "detail": "outer_fold_1_run.log"
+    },
+    {
+      "name": "run_log:failures_0",
+      "status": "FAIL",
+      "detail": "outer_fold_1_run.log"
+    },
+    {
+      "name": "run_log:successful_total_277",
+      "status": "FAIL",
+      "detail": "outer_fold_1_run.log"
+    },
+    {
+      "name": "run_log:remaining_0",
+      "status": "PASS",
+      "detail": "outer_fold_1_run.log"
+    },
+    {
+      "name": "run_log:correct_model",
+      "status": "PASS",
+      "detail": "outer_fold_1_run.log"
+    },
+    {
+      "name": "run_log:correct_judge",
+      "status": "PASS",
+      "detail": "outer_fold_1_run.log"
+    },
+    {
+      "name": "run_log:correct_fold",
+      "status": "PASS",
+      "detail": "outer_fold_1_run.log"
+    },
+    {
+      "name": "run_log:gold_labels_loaded_no",
+      "status": "PASS",
+      "detail": "outer_fold_1_run.log"
+    },
+    {
+      "name": "run_log:gold_labels_sent_no",
+      "status": "PASS",
+      "detail": "outer_fold_1_run.log"
+    },
+    {
+      "name": "run_log:tools_disabled",
+      "status": "PASS",
+      "detail": "outer_fold_1_run.log"
+    },
+    {
+      "name": "run_log:flush_fsync",
+      "status": "PASS",
+      "detail": "outer_fold_1_run.log"
+    }
+  ],
+  "diagnostics": {
+    "parse_errors": [],
+    "duplicate_output_keys": [],
+    "missing_output_keys": [],
+    "unexpected_output_keys": [],
+    "metadata_errors": [
+      {
+        "record": 1,
+        "key": [
+          "DE",
+          "1040819#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 2,
+        "key": [
+          "DE",
+          "10570817#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 3,
+        "key": [
+          "DE",
+          "10830295#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 4,
+        "key": [
+          "DE",
+          "10830295#0",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 5,
+        "key": [
+          "DE",
+          "11437936#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 6,
+        "key": [
+          "DE",
+          "11485106#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 7,
+        "key": [
+          "DE",
+          "11485106#0",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 8,
+        "key": [
+          "DE",
+          "11738985#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 9,
+        "key": [
+          "DE",
+          "11961220#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 10,
+        "key": [
+          "DE",
+          "11987635#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 11,
+        "key": [
+          "DE",
+          "11987635#0",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 12,
+        "key": [
+          "DE",
+          "11987635#0",
+          2
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 13,
+        "key": [
+          "DE",
+          "1621450#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 14,
+        "key": [
+          "DE",
+          "1621450#0",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 15,
+        "key": [
+          "DE",
+          "1621450#0",
+          2
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 16,
+        "key": [
+          "DE",
+          "1621450#0",
+          3
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 17,
+        "key": [
+          "DE",
+          "1746446#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 18,
+        "key": [
+          "DE",
+          "2062046#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 19,
+        "key": [
+          "DE",
+          "2062046#0",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 20,
+        "key": [
+          "DE",
+          "2450456#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 21,
+        "key": [
+          "DE",
+          "2673201#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 22,
+        "key": [
+          "DE",
+          "280416#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 23,
+        "key": [
+          "DE",
+          "4093492#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 24,
+        "key": [
+          "DE",
+          "4093492#0",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 25,
+        "key": [
+          "DE",
+          "4394785#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 26,
+        "key": [
+          "DE",
+          "4508726#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 27,
+        "key": [
+          "DE",
+          "4508726#0",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 28,
+        "key": [
+          "DE",
+          "4725485#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 29,
+        "key": [
+          "DE",
+          "5339208#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 30,
+        "key": [
+          "DE",
+          "5705925#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 31,
+        "key": [
+          "DE",
+          "5721250#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 32,
+        "key": [
+          "DE",
+          "5721250#0",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 33,
+        "key": [
+          "DE",
+          "5721250#0",
+          2
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 34,
+        "key": [
+          "DE",
+          "5726461#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 35,
+        "key": [
+          "DE",
+          "5978863#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 36,
+        "key": [
+          "DE",
+          "7137275#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 37,
+        "key": [
+          "DE",
+          "7137275#0",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 38,
+        "key": [
+          "DE",
+          "7723650#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 39,
+        "key": [
+          "DE",
+          "8391708#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 40,
+        "key": [
+          "DE",
+          "8391708#0",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 41,
+        "key": [
+          "DE",
+          "8538123#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 42,
+        "key": [
+          "DE",
+          "8538123#0",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 43,
+        "key": [
+          "DE",
+          "8952182#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 44,
+        "key": [
+          "DE",
+          "951095#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 45,
+        "key": [
+          "DE",
+          "9943409#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 46,
+        "key": [
+          "DE",
+          "9943409#0",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 47,
+        "key": [
+          "DE",
+          "9943409#0",
+          2
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 48,
+        "key": [
+          "EN",
+          "1722",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 49,
+        "key": [
+          "EN",
+          "1722",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 50,
+        "key": [
+          "EN",
+          "1733",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 51,
+        "key": [
+          "EN",
+          "1932",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 52,
+        "key": [
+          "EN",
+          "2182",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 53,
+        "key": [
+          "EN",
+          "226",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 54,
+        "key": [
+          "EN",
+          "2422",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 55,
+        "key": [
+          "EN",
+          "246",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 56,
+        "key": [
+          "EN",
+          "2546",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 57,
+        "key": [
+          "EN",
+          "2546",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 58,
+        "key": [
+          "EN",
+          "2635",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 59,
+        "key": [
+          "EN",
+          "271",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 60,
+        "key": [
+          "EN",
+          "271",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 61,
+        "key": [
+          "EN",
+          "2745",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 62,
+        "key": [
+          "EN",
+          "2782",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 63,
+        "key": [
+          "EN",
+          "2867",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 64,
+        "key": [
+          "EN",
+          "2867",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 65,
+        "key": [
+          "EN",
+          "2878",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 66,
+        "key": [
+          "EN",
+          "2878",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 67,
+        "key": [
+          "EN",
+          "292",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 68,
+        "key": [
+          "EN",
+          "292",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 69,
+        "key": [
+          "EN",
+          "292",
+          2
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 70,
+        "key": [
+          "EN",
+          "3028",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 71,
+        "key": [
+          "EN",
+          "3061",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 72,
+        "key": [
+          "EN",
+          "3115",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 73,
+        "key": [
+          "EN",
+          "3240",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 74,
+        "key": [
+          "EN",
+          "331",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 75,
+        "key": [
+          "EN",
+          "3346",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 76,
+        "key": [
+          "EN",
+          "3531",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 77,
+        "key": [
+          "EN",
+          "358",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 78,
+        "key": [
+          "EN",
+          "3809",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 79,
+        "key": [
+          "EN",
+          "385",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 80,
+        "key": [
+          "EN",
+          "385",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 81,
+        "key": [
+          "EN",
+          "385",
+          2
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 82,
+        "key": [
+          "EN",
+          "385",
+          3
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 83,
+        "key": [
+          "EN",
+          "385",
+          4
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 84,
+        "key": [
+          "EN",
+          "3858",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 85,
+        "key": [
+          "EN",
+          "3858",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 86,
+        "key": [
+          "EN",
+          "3858",
+          2
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 87,
+        "key": [
+          "EN",
+          "3858",
+          3
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 88,
+        "key": [
+          "EN",
+          "3858",
+          4
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 89,
+        "key": [
+          "EN",
+          "3877",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 90,
+        "key": [
+          "EN",
+          "402",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 91,
+        "key": [
+          "EN",
+          "4360",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 92,
+        "key": [
+          "EN",
+          "4360",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 93,
+        "key": [
+          "EN",
+          "4360",
+          2
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 94,
+        "key": [
+          "EN",
+          "616",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 95,
+        "key": [
+          "ES",
+          "10099710#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 96,
+        "key": [
+          "ES",
+          "104051#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 97,
+        "key": [
+          "ES",
+          "1051734#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 98,
+        "key": [
+          "ES",
+          "1167865#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 99,
+        "key": [
+          "ES",
+          "1167865#0",
+          1
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      },
+      {
+        "record": 100,
+        "key": [
+          "ES",
+          "1433944#0",
+          0
+        ],
+        "field": "provider",
+        "expected": "local",
+        "actual": "ollama"
+      }
+    ],
+    "input_errors": [],
+    "prompt_errors": [
+      {
+        "record": 1,
+        "key": [
+          "DE",
+          "1040819#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 2,
+        "key": [
+          "DE",
+          "10570817#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 3,
+        "key": [
+          "DE",
+          "10830295#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 4,
+        "key": [
+          "DE",
+          "10830295#0",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 5,
+        "key": [
+          "DE",
+          "11437936#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 6,
+        "key": [
+          "DE",
+          "11485106#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 7,
+        "key": [
+          "DE",
+          "11485106#0",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 8,
+        "key": [
+          "DE",
+          "11738985#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 9,
+        "key": [
+          "DE",
+          "11961220#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 10,
+        "key": [
+          "DE",
+          "11987635#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 11,
+        "key": [
+          "DE",
+          "11987635#0",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 12,
+        "key": [
+          "DE",
+          "11987635#0",
+          2
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 13,
+        "key": [
+          "DE",
+          "1621450#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 14,
+        "key": [
+          "DE",
+          "1621450#0",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 15,
+        "key": [
+          "DE",
+          "1621450#0",
+          2
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 16,
+        "key": [
+          "DE",
+          "1621450#0",
+          3
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 17,
+        "key": [
+          "DE",
+          "1746446#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 18,
+        "key": [
+          "DE",
+          "2062046#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 19,
+        "key": [
+          "DE",
+          "2062046#0",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 20,
+        "key": [
+          "DE",
+          "2450456#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 21,
+        "key": [
+          "DE",
+          "2673201#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 22,
+        "key": [
+          "DE",
+          "280416#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 23,
+        "key": [
+          "DE",
+          "4093492#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 24,
+        "key": [
+          "DE",
+          "4093492#0",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 25,
+        "key": [
+          "DE",
+          "4394785#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 26,
+        "key": [
+          "DE",
+          "4508726#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 27,
+        "key": [
+          "DE",
+          "4508726#0",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 28,
+        "key": [
+          "DE",
+          "4725485#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 29,
+        "key": [
+          "DE",
+          "5339208#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 30,
+        "key": [
+          "DE",
+          "5705925#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 31,
+        "key": [
+          "DE",
+          "5721250#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 32,
+        "key": [
+          "DE",
+          "5721250#0",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 33,
+        "key": [
+          "DE",
+          "5721250#0",
+          2
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 34,
+        "key": [
+          "DE",
+          "5726461#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 35,
+        "key": [
+          "DE",
+          "5978863#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 36,
+        "key": [
+          "DE",
+          "7137275#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 37,
+        "key": [
+          "DE",
+          "7137275#0",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 38,
+        "key": [
+          "DE",
+          "7723650#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 39,
+        "key": [
+          "DE",
+          "8391708#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 40,
+        "key": [
+          "DE",
+          "8391708#0",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 41,
+        "key": [
+          "DE",
+          "8538123#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 42,
+        "key": [
+          "DE",
+          "8538123#0",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 43,
+        "key": [
+          "DE",
+          "8952182#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 44,
+        "key": [
+          "DE",
+          "951095#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 45,
+        "key": [
+          "DE",
+          "9943409#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 46,
+        "key": [
+          "DE",
+          "9943409#0",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 47,
+        "key": [
+          "DE",
+          "9943409#0",
+          2
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 48,
+        "key": [
+          "EN",
+          "1722",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 49,
+        "key": [
+          "EN",
+          "1722",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 50,
+        "key": [
+          "EN",
+          "1733",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 51,
+        "key": [
+          "EN",
+          "1932",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 52,
+        "key": [
+          "EN",
+          "2182",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 53,
+        "key": [
+          "EN",
+          "226",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 54,
+        "key": [
+          "EN",
+          "2422",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 55,
+        "key": [
+          "EN",
+          "246",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 56,
+        "key": [
+          "EN",
+          "2546",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 57,
+        "key": [
+          "EN",
+          "2546",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 58,
+        "key": [
+          "EN",
+          "2635",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 59,
+        "key": [
+          "EN",
+          "271",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 60,
+        "key": [
+          "EN",
+          "271",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 61,
+        "key": [
+          "EN",
+          "2745",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 62,
+        "key": [
+          "EN",
+          "2782",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 63,
+        "key": [
+          "EN",
+          "2867",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 64,
+        "key": [
+          "EN",
+          "2867",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 65,
+        "key": [
+          "EN",
+          "2878",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 66,
+        "key": [
+          "EN",
+          "2878",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 67,
+        "key": [
+          "EN",
+          "292",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 68,
+        "key": [
+          "EN",
+          "292",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 69,
+        "key": [
+          "EN",
+          "292",
+          2
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 70,
+        "key": [
+          "EN",
+          "3028",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 71,
+        "key": [
+          "EN",
+          "3061",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 72,
+        "key": [
+          "EN",
+          "3115",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 73,
+        "key": [
+          "EN",
+          "3240",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 74,
+        "key": [
+          "EN",
+          "331",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 75,
+        "key": [
+          "EN",
+          "3346",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 76,
+        "key": [
+          "EN",
+          "3531",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 77,
+        "key": [
+          "EN",
+          "358",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 78,
+        "key": [
+          "EN",
+          "3809",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 79,
+        "key": [
+          "EN",
+          "385",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 80,
+        "key": [
+          "EN",
+          "385",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 81,
+        "key": [
+          "EN",
+          "385",
+          2
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 82,
+        "key": [
+          "EN",
+          "385",
+          3
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 83,
+        "key": [
+          "EN",
+          "385",
+          4
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 84,
+        "key": [
+          "EN",
+          "3858",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 85,
+        "key": [
+          "EN",
+          "3858",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 86,
+        "key": [
+          "EN",
+          "3858",
+          2
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 87,
+        "key": [
+          "EN",
+          "3858",
+          3
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 88,
+        "key": [
+          "EN",
+          "3858",
+          4
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 89,
+        "key": [
+          "EN",
+          "3877",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 90,
+        "key": [
+          "EN",
+          "402",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 91,
+        "key": [
+          "EN",
+          "4360",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 92,
+        "key": [
+          "EN",
+          "4360",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 93,
+        "key": [
+          "EN",
+          "4360",
+          2
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 94,
+        "key": [
+          "EN",
+          "616",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 95,
+        "key": [
+          "ES",
+          "10099710#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 96,
+        "key": [
+          "ES",
+          "104051#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 97,
+        "key": [
+          "ES",
+          "1051734#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 98,
+        "key": [
+          "ES",
+          "1167865#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 99,
+        "key": [
+          "ES",
+          "1167865#0",
+          1
+        ],
+        "error": "exact_prompt_mismatch"
+      },
+      {
+        "record": 100,
+        "key": [
+          "ES",
+          "1433944#0",
+          0
+        ],
+        "error": "exact_prompt_mismatch"
+      }
+    ],
+    "context_errors": [],
+    "response_errors": [],
+    "leakage_errors": []
+  }
+}

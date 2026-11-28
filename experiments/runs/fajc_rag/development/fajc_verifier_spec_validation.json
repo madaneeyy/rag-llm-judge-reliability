@@ -1,0 +1,30 @@
+{
+  "validation": "PASS",
+  "development_artifact": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\development\\fajc_development_calibration.parquet",
+  "development_sha256": "a9269f7d7071dd3ee3b3d7e919d29d7ff8df6e18f8db435629ce8c64f9714511",
+  "rows": 5408,
+  "outer_evaluation_folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "partitions": [
+    "calibration",
+    "development"
+  ],
+  "partition_counts": {
+    "calibration": 1842,
+    "development": 3566
+  },
+  "verifier_module": "<PROJECT_ROOT>\\src\\prompts\\fajc_verifiers.py",
+  "verifiers": {
+    "ANI": "fajc-ani-v0-development",
+    "CON": "fajc-con-v0-development"
+  },
+  "outer_test_rows_used": false,
+  "model_calls": false,
+  "api_calls": false,
+  "note": "Offline structural validation only. ANI/CON verifier wording remains a development candidate and has not been frozen."
+}

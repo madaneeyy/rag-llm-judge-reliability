@@ -1,0 +1,30 @@
+{
+  "calibration_class_counts": {
+    "ANI": 72,
+    "CON": 15,
+    "NONE": 277
+  },
+  "calibration_metrics_are_selection_metrics_not_unbiased_test_estimates": true,
+  "calibration_query_count": 150,
+  "calibration_rows": 364,
+  "calibration_selection_balanced_accuracy": 0.6017950260730044,
+  "calibration_selection_macro_f1": 0.4983737526840975,
+  "calibration_selection_special_route_rate": 0.48626373626373626,
+  "development_class_counts": {
+    "ANI": 119,
+    "CON": 25,
+    "NONE": 567
+  },
+  "development_query_count": 450,
+  "development_rows": 711,
+  "files": {
+    "frozen_routing_policy.json": "a0a2904c60ec175c939e9c2a88d4a434a62a6a341d056016f6041cc8e529018d",
+    "nli_calibration_predictions.parquet": "82844408f0e79c15ed82b34f2377d5bec24187df7652e0cdf2048d04ba2e35cc",
+    "nli_router.joblib": "ce3c3e2dad21e51901de9f562f9bcf6411366ca94f4aa359b465dab5f9005989",
+    "nli_threshold_candidates.csv": "81362eb699a3fce7db508171c3c6c6a71e59277fe7a1b911cd7bba670214bf60"
+  },
+  "outer_fold": 1,
+  "outer_test_used": false,
+  "selected_threshold": 0.34,
+  "status": "THRESHOLD_SELECTED_PENDING_AUDIT"
+}

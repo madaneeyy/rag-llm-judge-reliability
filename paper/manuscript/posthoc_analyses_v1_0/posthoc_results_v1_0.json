@@ -1,0 +1,395 @@
+{
+ "role": "POST HOC / EXPLORATORY: not part of the frozen contract; descriptive bootstrap intervals only",
+ "input_sha256": "6792b35e2d90c3b95abe71e2b3a1627b2da9f615a3342ae1628148427b8fd282",
+ "bootstrap": {
+  "B": 10000,
+  "seed": 42,
+  "cluster": "query_key within outer_fold"
+ },
+ "judges": {
+  "local_qwen3_8b": {
+   "decomposition": [
+    {
+     "route": "ANI",
+     "human_target": "ANI",
+     "n": 146,
+     "gold_NS": 146,
+     "vanilla_correct": 96,
+     "specialist_correct": 72,
+     "became_correct": 0,
+     "became_incorrect": 24,
+     "changed_NS_to_S": 24,
+     "changed_S_to_NS": 0
+    },
+    {
+     "route": "ANI",
+     "human_target": "CON",
+     "n": 16,
+     "gold_NS": 16,
+     "vanilla_correct": 12,
+     "specialist_correct": 13,
+     "became_correct": 1,
+     "became_incorrect": 0,
+     "changed_NS_to_S": 0,
+     "changed_S_to_NS": 1
+    },
+    {
+     "route": "ANI",
+     "human_target": "NONE",
+     "n": 249,
+     "gold_NS": 15,
+     "vanilla_correct": 201,
+     "specialist_correct": 204,
+     "became_correct": 10,
+     "became_incorrect": 7,
+     "changed_NS_to_S": 10,
+     "changed_S_to_NS": 7
+    },
+    {
+     "route": "CON",
+     "human_target": "ANI",
+     "n": 30,
+     "gold_NS": 30,
+     "vanilla_correct": 21,
+     "specialist_correct": 14,
+     "became_correct": 0,
+     "became_incorrect": 7,
+     "changed_NS_to_S": 7,
+     "changed_S_to_NS": 0
+    },
+    {
+     "route": "CON",
+     "human_target": "CON",
+     "n": 14,
+     "gold_NS": 14,
+     "vanilla_correct": 10,
+     "specialist_correct": 10,
+     "became_correct": 0,
+     "became_incorrect": 0,
+     "changed_NS_to_S": 0,
+     "changed_S_to_NS": 0
+    },
+    {
+     "route": "CON",
+     "human_target": "NONE",
+     "n": 132,
+     "gold_NS": 11,
+     "vanilla_correct": 99,
+     "specialist_correct": 99,
+     "became_correct": 4,
+     "became_incorrect": 4,
+     "changed_NS_to_S": 5,
+     "changed_S_to_NS": 3
+    }
+   ],
+   "correctly_routed_failures": {
+    "n": 160,
+    "vanilla_correct_rate": 0.6625,
+    "specialist_correct_rate": 0.5125,
+    "delta": -0.15,
+    "ci95": [
+     -0.22598870056497175,
+     -0.07691176470588253
+    ]
+   },
+   "false_special_routes_target_NONE": {
+    "n": 381,
+    "vanilla_correct_rate": 0.7874015748031497,
+    "specialist_correct_rate": 0.7952755905511811,
+    "delta": 0.007874015748031496,
+    "ci95": [
+     -0.020357532325907462,
+     0.0358147912693367
+    ]
+   },
+   "replace_v1_frozen": {
+    "ba_vanilla_verdict": 0.7492573626397987,
+    "ba_fajc_verdict": 0.7089360334297654,
+    "delta": -0.040321329210033285,
+    "ci95": [
+     -0.06376037221714319,
+     -0.020662278814360377
+    ]
+   },
+   "veto_posthoc": {
+    "ba_vanilla_verdict": 0.7492573626397987,
+    "ba_veto": 0.7455524889435707,
+    "delta": -0.0037048736962279616,
+    "ci95": [
+     -0.008154943934760461,
+     0.0008541926743469496
+    ]
+   },
+   "precision_oracle_posthoc": {
+    "ba_vanilla_verdict": 0.7492573626397987,
+    "ba_oracle_precision": 0.716470477393897,
+    "delta": -0.032786885245901676,
+    "ci95": [
+     -0.054054054054053946,
+     -0.015383631713554946
+    ]
+   },
+   "n_changed": {
+    "fajc_verdict": 57,
+    "veto": 11,
+    "oracle_precision": 24
+   }
+  },
+  "gemini_3_5_flash_lite": {
+   "decomposition": [
+    {
+     "route": "ANI",
+     "human_target": "ANI",
+     "n": 146,
+     "gold_NS": 146,
+     "vanilla_correct": 133,
+     "specialist_correct": 127,
+     "became_correct": 0,
+     "became_incorrect": 6,
+     "changed_NS_to_S": 6,
+     "changed_S_to_NS": 0
+    },
+    {
+     "route": "ANI",
+     "human_target": "CON",
+     "n": 16,
+     "gold_NS": 16,
+     "vanilla_correct": 16,
+     "specialist_correct": 16,
+     "became_correct": 0,
+     "became_incorrect": 0,
+     "changed_NS_to_S": 0,
+     "changed_S_to_NS": 0
+    },
+    {
+     "route": "ANI",
+     "human_target": "NONE",
+     "n": 249,
+     "gold_NS": 15,
+     "vanilla_correct": 154,
+     "specialist_correct": 175,
+     "became_correct": 28,
+     "became_incorrect": 7,
+     "changed_NS_to_S": 30,
+     "changed_S_to_NS": 5
+    },
+    {
+     "route": "CON",
+     "human_target": "ANI",
+     "n": 30,
+     "gold_NS": 30,
+     "vanilla_correct": 24,
+     "specialist_correct": 18,
+     "became_correct": 2,
+     "became_incorrect": 8,
+     "changed_NS_to_S": 8,
+     "changed_S_to_NS": 2
+    },
+    {
+     "route": "CON",
+     "human_target": "CON",
+     "n": 14,
+     "gold_NS": 14,
+     "vanilla_correct": 12,
+     "specialist_correct": 11,
+     "became_correct": 0,
+     "became_incorrect": 1,
+     "changed_NS_to_S": 1,
+     "changed_S_to_NS": 0
+    },
+    {
+     "route": "CON",
+     "human_target": "NONE",
+     "n": 132,
+     "gold_NS": 11,
+     "vanilla_correct": 91,
+     "specialist_correct": 105,
+     "became_correct": 16,
+     "became_incorrect": 2,
+     "changed_NS_to_S": 15,
+     "changed_S_to_NS": 3
+    }
+   ],
+   "correctly_routed_failures": {
+    "n": 160,
+    "vanilla_correct_rate": 0.90625,
+    "specialist_correct_rate": 0.8625,
+    "delta": -0.04375,
+    "ci95": [
+     -0.07614697562676793,
+     -0.015503875968992248
+    ]
+   },
+   "false_special_routes_target_NONE": {
+    "n": 381,
+    "vanilla_correct_rate": 0.6430446194225722,
+    "specialist_correct_rate": 0.7349081364829396,
+    "delta": 0.09186351706036745,
+    "ci95": [
+     0.05524584943020535,
+     0.13138986101389857
+    ]
+   },
+   "replace_v1_frozen": {
+    "ba_vanilla_verdict": 0.8058612930757378,
+    "ba_fajc_verdict": 0.8049911881089349,
+    "delta": -0.0008701049668029537,
+    "ci95": [
+     -0.015619495871377134,
+     0.013444620624444445
+    ]
+   },
+   "veto_posthoc": {
+    "ba_vanilla_verdict": 0.8058612930757378,
+    "ba_veto": 0.8082831776011705,
+    "delta": 0.0024218845254326826,
+    "ci95": [
+     -0.0029927362211104426,
+     0.009099184275507141
+    ]
+   },
+   "precision_oracle_posthoc": {
+    "ba_vanilla_verdict": 0.8058612930757378,
+    "ba_oracle_precision": 0.7962984515456832,
+    "delta": -0.0095628415300546,
+    "ci95": [
+     -0.01756767550297906,
+     -0.0032536200242274547
+    ]
+   },
+   "n_changed": {
+    "fajc_verdict": 70,
+    "veto": 10,
+    "oracle_precision": 7
+   }
+  },
+  "groq_gpt_oss_120b": {
+   "decomposition": [
+    {
+     "route": "ANI",
+     "human_target": "ANI",
+     "n": 146,
+     "gold_NS": 146,
+     "vanilla_correct": 126,
+     "specialist_correct": 117,
+     "became_correct": 3,
+     "became_incorrect": 12,
+     "changed_NS_to_S": 12,
+     "changed_S_to_NS": 3
+    },
+    {
+     "route": "ANI",
+     "human_target": "CON",
+     "n": 16,
+     "gold_NS": 16,
+     "vanilla_correct": 15,
+     "specialist_correct": 12,
+     "became_correct": 0,
+     "became_incorrect": 3,
+     "changed_NS_to_S": 3,
+     "changed_S_to_NS": 0
+    },
+    {
+     "route": "ANI",
+     "human_target": "NONE",
+     "n": 249,
+     "gold_NS": 15,
+     "vanilla_correct": 191,
+     "specialist_correct": 188,
+     "became_correct": 18,
+     "became_incorrect": 21,
+     "changed_NS_to_S": 24,
+     "changed_S_to_NS": 15
+    },
+    {
+     "route": "CON",
+     "human_target": "ANI",
+     "n": 30,
+     "gold_NS": 30,
+     "vanilla_correct": 21,
+     "specialist_correct": 20,
+     "became_correct": 2,
+     "became_incorrect": 3,
+     "changed_NS_to_S": 3,
+     "changed_S_to_NS": 2
+    },
+    {
+     "route": "CON",
+     "human_target": "CON",
+     "n": 14,
+     "gold_NS": 14,
+     "vanilla_correct": 14,
+     "specialist_correct": 13,
+     "became_correct": 0,
+     "became_incorrect": 1,
+     "changed_NS_to_S": 1,
+     "changed_S_to_NS": 0
+    },
+    {
+     "route": "CON",
+     "human_target": "NONE",
+     "n": 132,
+     "gold_NS": 11,
+     "vanilla_correct": 101,
+     "specialist_correct": 95,
+     "became_correct": 5,
+     "became_incorrect": 11,
+     "changed_NS_to_S": 5,
+     "changed_S_to_NS": 11
+    }
+   ],
+   "correctly_routed_failures": {
+    "n": 160,
+    "vanilla_correct_rate": 0.875,
+    "specialist_correct_rate": 0.8125,
+    "delta": -0.0625,
+    "ci95": [
+     -0.12214152342248338,
+     -0.0125
+    ]
+   },
+   "false_special_routes_target_NONE": {
+    "n": 381,
+    "vanilla_correct_rate": 0.7664041994750657,
+    "specialist_correct_rate": 0.7427821522309711,
+    "delta": -0.023622047244094488,
+    "ci95": [
+     -0.061906438631790746,
+     0.015000939849624046
+    ]
+   },
+   "replace_v1_frozen": {
+    "ba_vanilla_verdict": 0.8359962978973388,
+    "ba_fajc_verdict": 0.8071525953513118,
+    "delta": -0.028843702546026972,
+    "ci95": [
+     -0.04936789230271472,
+     -0.011239963149187257
+    ]
+   },
+   "veto_posthoc": {
+    "ba_vanilla_verdict": 0.8359962978973388,
+    "ba_veto": 0.8315155344217959,
+    "delta": -0.004480763475542826,
+    "ci95": [
+     -0.012191699639997583,
+     0.003959714422334066
+    ]
+   },
+   "precision_oracle_posthoc": {
+    "ba_vanilla_verdict": 0.8359962978973388,
+    "ba_oracle_precision": 0.8223350957115463,
+    "delta": -0.013661202185792476,
+    "ci95": [
+     -0.02737801508033638,
+     -0.0026664893617021675
+    ]
+   },
+   "n_changed": {
+    "fajc_verdict": 79,
+    "veto": 31,
+    "oracle_precision": 16
+   }
+  }
+ }
+}

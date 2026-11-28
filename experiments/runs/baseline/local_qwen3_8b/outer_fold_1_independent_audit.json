@@ -1,0 +1,330 @@
+{
+  "audit_type": "independent_baseline_output_audit",
+  "audit_version": "v2_fold_parameterized",
+  "status": "FAIL",
+  "judge_id": "local_qwen3_8b",
+  "model": "qwen3:8b",
+  "model_id": "500a1f067a9f",
+  "outer_fold": 1,
+  "expected_rows": 277,
+  "observed_rows": 277,
+  "expected_queries": 150,
+  "canonical_sha256": "8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1",
+  "assignments_sha256": "a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164",
+  "jsonl_sha256": "2fd8984b0db85685ffcd07039dc283a3e45c438775b7bc913a64c8b3c884ecc2",
+  "checks_passed": 34,
+  "checks_failed": 4,
+  "checks": [
+    {
+      "check": "file_exists:canonical",
+      "status": "PASS",
+      "detail": "/kaggle/working/rag_llm_judge/data/processed/memerag_ext_canonical.parquet"
+    },
+    {
+      "check": "file_exists:assignments",
+      "status": "PASS",
+      "detail": "/kaggle/working/rag_llm_judge/splits/memerag_ext_nested_assignments.parquet"
+    },
+    {
+      "check": "file_exists:jsonl",
+      "status": "PASS",
+      "detail": "/kaggle/working/rag_llm_judge/experiments/runs/baseline/local_qwen3_8b/outer_fold_1.jsonl"
+    },
+    {
+      "check": "file_exists:manifest",
+      "status": "PASS",
+      "detail": "/kaggle/working/rag_llm_judge/experiments/runs/baseline/local_qwen3_8b/outer_fold_1_manifest.json"
+    },
+    {
+      "check": "file_exists:environment",
+      "status": "PASS",
+      "detail": "/kaggle/working/rag_llm_judge/experiments/runs/baseline/local_qwen3_8b/outer_fold_1_environment.json"
+    },
+    {
+      "check": "file_exists:run_log",
+      "status": "PASS",
+      "detail": "/kaggle/working/rag_llm_judge/experiments/runs/baseline/local_qwen3_8b/outer_fold_1_run.log"
+    },
+    {
+      "check": "canonical_required_columns",
+      "status": "PASS",
+      "detail": "missing=[]"
+    },
+    {
+      "check": "assignment_required_columns",
+      "status": "PASS",
+      "detail": "missing=[]"
+    },
+    {
+      "check": "canonical_frozen_hash",
+      "status": "PASS",
+      "detail": "expected=8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1, actual=8ff748cee9d31600c4ac003b014c7e36d85d083c8300650c9a1c9b7ca3853ad1"
+    },
+    {
+      "check": "assignments_frozen_hash",
+      "status": "PASS",
+      "detail": "expected=a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164, actual=a5691dcb56fc793bd6356c27ce766fdbc930456176771f20713e53ae45f39164"
+    },
+    {
+      "check": "one_outer_assignment_per_query",
+      "status": "PASS",
+      "detail": "problematic_query_ids={}"
+    },
+    {
+      "check": "expected_query_count",
+      "status": "PASS",
+      "detail": "expected=150, actual=150"
+    },
+    {
+      "check": "expected_row_count",
+      "status": "PASS",
+      "detail": "expected=277, actual=277"
+    },
+    {
+      "check": "jsonl_parse",
+      "status": "PASS",
+      "detail": "errors=[]"
+    },
+    {
+      "check": "jsonl_row_count",
+      "status": "PASS",
+      "detail": "expected=277, actual=277"
+    },
+    {
+      "check": "required_output_fields",
+      "status": "FAIL",
+      "detail": "missing=['exact_prompt', 'prompt_sha256', 'context_sha256', 'request_body_sha256']"
+    },
+    {
+      "check": "unique_output_keys",
+      "status": "PASS",
+      "detail": "duplicates=[]"
+    },
+    {
+      "check": "exact_fold_keyset",
+      "status": "PASS",
+      "detail": {
+        "unexpected_count": 0,
+        "missing_count": 0,
+        "unexpected_examples": [],
+        "missing_examples": []
+      }
+    },
+    {
+      "check": "record_metadata",
+      "status": "PASS",
+      "detail": "error_count=0, examples=[]"
+    },
+    {
+      "check": "canonical_input_correspondence",
+      "status": "PASS",
+      "detail": "error_count=0, examples=[]"
+    },
+    {
+      "check": "prompt_integrity",
+      "status": "PASS",
+      "detail": "error_count=0, examples=[]"
+    },
+    {
+      "check": "context_integrity",
+      "status": "PASS",
+      "detail": "error_count=0, examples=[]"
+    },
+    {
+      "check": "raw_response_schema",
+      "status": "FAIL",
+      "detail": "error_count=1108, examples=['record 1: invalid raw verdict=None', 'record 1: rationale is not string', \"record 1: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']\", 'record 1: stored verdict != raw verdict', 'record 2: invalid raw verdict=None', 'record 2: rationale is not string', \"record 2: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']\", 'record 2: stored verdict != raw verdict', 'record 3: invalid raw verdict=None', 'record 3: rationale is not string']"
+    },
+    {
+      "check": "no_gold_or_human_label_fields",
+      "status": "PASS",
+      "detail": "error_count=0, examples=[]"
+    },
+    {
+      "check": "single_prompt_version",
+      "status": "PASS",
+      "detail": {
+        "baseline-factuality-v1": 277
+      }
+    },
+    {
+      "check": "baseline_prompt_version",
+      "status": "PASS",
+      "detail": {
+        "baseline-factuality-v1": 277
+      }
+    },
+    {
+      "check": "manifest_nonempty",
+      "status": "PASS",
+      "detail": "manifest JSON loaded successfully"
+    },
+    {
+      "check": "environment_nonempty",
+      "status": "PASS",
+      "detail": "environment JSON loaded successfully"
+    },
+    {
+      "check": "manifest_contains_outer_fold",
+      "status": "PASS",
+      "detail": "outer fold metadata inspected"
+    },
+    {
+      "check": "manifest_contains_model",
+      "status": "PASS",
+      "detail": "expected model=qwen3:8b"
+    },
+    {
+      "check": "environment_contains_model",
+      "status": "PASS",
+      "detail": "expected model=qwen3:8b"
+    },
+    {
+      "check": "environment_contains_model_id",
+      "status": "PASS",
+      "detail": "expected model_id=500a1f067a9f"
+    },
+    {
+      "check": "log_has_277_successes",
+      "status": "PASS",
+      "detail": "log=outer_fold_1_run.log"
+    },
+    {
+      "check": "log_has_zero_failures",
+      "status": "FAIL",
+      "detail": "log=outer_fold_1_run.log"
+    },
+    {
+      "check": "log_has_zero_remaining",
+      "status": "FAIL",
+      "detail": "log=outer_fold_1_run.log"
+    },
+    {
+      "check": "log_has_correct_model",
+      "status": "PASS",
+      "detail": "log=outer_fold_1_run.log"
+    },
+    {
+      "check": "log_has_correct_judge",
+      "status": "PASS",
+      "detail": "log=outer_fold_1_run.log"
+    },
+    {
+      "check": "log_has_correct_fold",
+      "status": "PASS",
+      "detail": "log=outer_fold_1_run.log"
+    }
+  ],
+  "diagnostics": {
+    "metadata_errors": [],
+    "input_mismatches": [],
+    "prompt_errors": [],
+    "context_errors": [],
+    "raw_response_errors": [
+      "record 1: invalid raw verdict=None",
+      "record 1: rationale is not string",
+      "record 1: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 1: stored verdict != raw verdict",
+      "record 2: invalid raw verdict=None",
+      "record 2: rationale is not string",
+      "record 2: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 2: stored verdict != raw verdict",
+      "record 3: invalid raw verdict=None",
+      "record 3: rationale is not string",
+      "record 3: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 3: stored verdict != raw verdict",
+      "record 4: invalid raw verdict=None",
+      "record 4: rationale is not string",
+      "record 4: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 4: stored verdict != raw verdict",
+      "record 5: invalid raw verdict=None",
+      "record 5: rationale is not string",
+      "record 5: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 5: stored verdict != raw verdict",
+      "record 6: invalid raw verdict=None",
+      "record 6: rationale is not string",
+      "record 6: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 6: stored verdict != raw verdict",
+      "record 7: invalid raw verdict=None",
+      "record 7: rationale is not string",
+      "record 7: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 7: stored verdict != raw verdict",
+      "record 8: invalid raw verdict=None",
+      "record 8: rationale is not string",
+      "record 8: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 8: stored verdict != raw verdict",
+      "record 9: invalid raw verdict=None",
+      "record 9: rationale is not string",
+      "record 9: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 9: stored verdict != raw verdict",
+      "record 10: invalid raw verdict=None",
+      "record 10: rationale is not string",
+      "record 10: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 10: stored verdict != raw verdict",
+      "record 11: invalid raw verdict=None",
+      "record 11: rationale is not string",
+      "record 11: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 11: stored verdict != raw verdict",
+      "record 12: invalid raw verdict=None",
+      "record 12: rationale is not string",
+      "record 12: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 12: stored verdict != raw verdict",
+      "record 13: invalid raw verdict=None",
+      "record 13: rationale is not string",
+      "record 13: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 13: stored verdict != raw verdict",
+      "record 14: invalid raw verdict=None",
+      "record 14: rationale is not string",
+      "record 14: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 14: stored verdict != raw verdict",
+      "record 15: invalid raw verdict=None",
+      "record 15: rationale is not string",
+      "record 15: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 15: stored verdict != raw verdict",
+      "record 16: invalid raw verdict=None",
+      "record 16: rationale is not string",
+      "record 16: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 16: stored verdict != raw verdict",
+      "record 17: invalid raw verdict=None",
+      "record 17: rationale is not string",
+      "record 17: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 17: stored verdict != raw verdict",
+      "record 18: invalid raw verdict=None",
+      "record 18: rationale is not string",
+      "record 18: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 18: stored verdict != raw verdict",
+      "record 19: invalid raw verdict=None",
+      "record 19: rationale is not string",
+      "record 19: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 19: stored verdict != raw verdict",
+      "record 20: invalid raw verdict=None",
+      "record 20: rationale is not string",
+      "record 20: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 20: stored verdict != raw verdict",
+      "record 21: invalid raw verdict=None",
+      "record 21: rationale is not string",
+      "record 21: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 21: stored verdict != raw verdict",
+      "record 22: invalid raw verdict=None",
+      "record 22: rationale is not string",
+      "record 22: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 22: stored verdict != raw verdict",
+      "record 23: invalid raw verdict=None",
+      "record 23: rationale is not string",
+      "record 23: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 23: stored verdict != raw verdict",
+      "record 24: invalid raw verdict=None",
+      "record 24: rationale is not string",
+      "record 24: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 24: stored verdict != raw verdict",
+      "record 25: invalid raw verdict=None",
+      "record 25: rationale is not string",
+      "record 25: unexpected raw keys=['created_at', 'done', 'done_reason', 'eval_count', 'eval_duration', 'load_duration', 'message', 'model', 'prompt_eval_cached_count', 'prompt_eval_count', 'prompt_eval_duration', 'total_duration']",
+      "record 25: stored verdict != raw verdict"
+    ],
+    "leakage_errors": [],
+    "duplicate_keys": {},
+    "unexpected_keys": [],
+    "missing_keys": []
+  }
+}

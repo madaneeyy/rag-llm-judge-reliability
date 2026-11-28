@@ -1,0 +1,4 @@
+judge_id,successful_judgments,historical_failure_records,nonjudgment_metadata_records,records_with_attempt_count,mean_attempts,max_attempts,mean_latency_seconds,median_latency_seconds,p95_latency_seconds,total_expected_api_cost_usd,cost_records_observed,mean_input_tokens,mean_output_tokens,mean_total_tokens,input_token_records_observed,output_token_records_observed,total_token_records_observed
+local_qwen3_8b,1352,0,0,1352,1.0,1.0,3.1340510106272226,2.760709209500419,5.934564221699202,0.0,1352,1669.2736686390533,60.20636094674556,1729.4800295857988,1352,1352,1352
+gemini_3_5_flash_lite,1352,46,3,1352,1.003698224852071,3.0,8.270674049555984,3.205567000004521,10.905114094988692,0.0,1352,,,1545.4489644970415,0,0,1352
+groq_gpt_oss_120b,1352,164,28,1352,1.007396449704142,2.0,9.846650310946512,10.47221529998933,16.05618224995269,0.0,1352,1354.3897928994083,347.04585798816566,1701.435650887574,1352,1352,1352

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the paper and the MEMERAG dataset."
+title: "When Routing Does Not Help: A Pre-Specified Evaluation of NLI-Guided Specialist Prompts for LLM Judges of RAG Faithfulness - code and data"
+version: 1.0.0
+date-released: 2026-11-28
+license: MIT
+authors:
+  - family-names: Pandey
+    given-names: Madan
+    affiliation: Independent Researcher

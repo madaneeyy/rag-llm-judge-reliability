@@ -1,0 +1,23 @@
+{
+  "run_type": "smoke",
+  "judge_id": "local_qwen3_8b",
+  "model": "qwen3:8b",
+  "prompt_version": "baseline-factuality-v1",
+  "seed": 42,
+  "temperature": 0,
+  "think": false,
+  "selection_rule": "one lowest query_id/sentence_id row per canonical language; language comparison case-normalized only for selection/validation",
+  "expected_records": 5,
+  "successful_records": 5,
+  "failed_records": 0,
+  "languages": [
+    "DE",
+    "EN",
+    "ES",
+    "FR",
+    "HI"
+  ],
+  "jsonl_path": "/kaggle/working/rag_llm_judge/experiments/runs/baseline/local_qwen3_8b/qwen3_8b_smoke.jsonl",
+  "environment_path": "/kaggle/working/rag_llm_judge/experiments/runs/baseline/local_qwen3_8b/qwen3_8b_smoke_environment.json",
+  "status": "PASS"
+}

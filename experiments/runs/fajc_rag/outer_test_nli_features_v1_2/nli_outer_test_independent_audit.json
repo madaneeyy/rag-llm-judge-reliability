@@ -1,0 +1,16 @@
+{
+  "checks_failed": 0,
+  "checks_passed": 123,
+  "experiment_id": "EXP3_FAJC_NLI_ROUTER_V1_2_OUTER_TEST_AUDIT",
+  "feature_directory": "<PROJECT_ROOT>\\experiments\\runs\\fajc_rag\\outer_test_nli_features_v1_2",
+  "gold_label_columns_loaded": false,
+  "nli_inference_performed_by_auditor": false,
+  "outer_test_labels_or_predictions_used_for_routing_or_tuning": false,
+  "performance_metrics_calculated_by_auditor": false,
+  "pinned_model_id": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+  "pinned_model_revision": "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c",
+  "problems": [],
+  "source_manifest_sha256_before_audit": "f159775c5307995b48f674b7b8bc8f5c61cc15d2c30475f24d4449db9b301304",
+  "status": "PASS",
+  "verifier_calls_made_by_auditor": false
+}

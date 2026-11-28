@@ -1,0 +1,48 @@
+{
+  "checkpoint_accounting": {
+    "failed_records_added_this_run": 0,
+    "remaining_incomplete_records_after_run": 0,
+    "skipped_existing_records_this_run": 120,
+    "successful_records_added_this_run": 149,
+    "successful_records_total_after_run": 269
+  },
+  "checks": {
+    "context_hashes": "PASS",
+    "frozen_fold_key_match": "PASS",
+    "gold_field_absence_in_artifact": "PASS",
+    "input_replay": "PASS",
+    "jsonl_structure_and_identity": "PASS",
+    "manifest": "PASS",
+    "prompt_hashes": "PASS",
+    "prompt_reconstruction": "PASS",
+    "scientific_metrics": "NOT_COMPUTED"
+  },
+  "experiment_id": "EXP1_2_BASELINE_LIVE_GEMINI_FOLD4_AUDIT",
+  "gold_nonleakage_note": "No gold-derived fields were found in the stored JSONL records, and the manifest records gold_labels_loaded_by_runner=false and gold_labels_sent_to_provider=false. This is an artifact/runner-level check, not cryptographic proof of provider-side content.",
+  "historical_failures": 0,
+  "historical_run_events": 1,
+  "jsonl_bytes": 3567569,
+  "jsonl_path": "<PROJECT_ROOT>\\experiments\\runs\\baseline\\gemini_3_5_flash_lite\\outer_fold_4.jsonl",
+  "jsonl_sha256": "b2e19f222aadc3924e15dd7ab73725fc24a6778a525da53f04bb829a7ad1924a",
+  "judge_id": "gemini_3_5_flash_lite",
+  "languages": [
+    "DE",
+    "EN",
+    "ES",
+    "FR",
+    "HI"
+  ],
+  "manifest_path": "<PROJECT_ROOT>\\experiments\\runs\\baseline\\gemini_3_5_flash_lite\\outer_fold_4_manifest.json",
+  "manifest_sha256": "cdda8890b16c9625ffc9d4ac12076b9416c4dfde2bff0176e9def1811fb4b619",
+  "model": "gemini-3.5-flash-lite",
+  "outer_fold": 4,
+  "physical_jsonl_records": 270,
+  "provider": "google_gemini",
+  "record_types": {
+    "baseline_judgment": 269,
+    "baseline_run_event": 1
+  },
+  "scientific_metrics_computed": false,
+  "status": "PASS",
+  "successful_judgments": 269
+}
