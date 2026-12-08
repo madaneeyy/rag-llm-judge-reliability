@@ -1,0 +1,6 @@
+# Only needed to re-run NLI feature extraction (scripts/32_*, scripts/outer_test/fajc_outer_test_nli_*).
+# Not needed to reproduce the paper's numbers. Install requirements.txt first.
+sentence-transformers==6.1.0
+tokenizers==0.23.2
+torch==2.14.1
+transformers==5.18.0

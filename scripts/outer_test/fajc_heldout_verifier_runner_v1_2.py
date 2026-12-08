@@ -24,7 +24,7 @@ from typing import Any
 
 import pandas as pd
 
-PROJECT_ROOT = Path(__file__).resolve().parents[0]
+PROJECT_ROOT = Path(__file__).resolve().parents[2]  # this file lives in scripts/outer_test/
 if not PROJECT_ROOT.exists():
     PROJECT_ROOT = Path.cwd()
 

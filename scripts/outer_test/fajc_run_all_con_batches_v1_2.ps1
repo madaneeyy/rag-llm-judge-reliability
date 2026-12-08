@@ -12,8 +12,9 @@ param(
 
 $ErrorActionPreference = "Stop"
 
-$ProjectRoot = Split-Path -Parent $PSCommandPath
-$Runner = Join-Path $ProjectRoot "fajc_heldout_verifier_runner_v1_2.py"
+# this script lives in scripts/outer_test/; the project root is two levels up
+$ProjectRoot = Split-Path -Parent (Split-Path -Parent (Split-Path -Parent $PSCommandPath))
+$Runner = Join-Path $ProjectRoot "scripts/outer_test/fajc_heldout_verifier_runner_v1_2.py"
 $OutputRoot = Join-Path $ProjectRoot "experiments\runs\fajc_rag\outer_test_verifiers_v1_2"
 
 $KnownJudges = @(

@@ -1,10 +1,52 @@
 cff-version: 1.2.0
 message: "If you use this material, please cite the paper and the MEMERAG dataset."
+type: software
 title: "When Routing Does Not Help: A Pre-Specified Evaluation of NLI-Guided Specialist Prompts for LLM Judges of RAG Faithfulness - code and data"
 version: 1.0.0
+doi: 10.5281/zenodo.24629141
 date-released: 2026-11-28
-license: MIT
+repository-code: "https://github.com/madaneeyy/rag-llm-judge-reliability"
+license:
+  - MIT
+  - CC-BY-NC-4.0
 authors:
   - family-names: Pandey
     given-names: Madan
     affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0000-2024-9119"
+preferred-citation:
+  type: article
+  status: preprint
+  title: "When Routing Does Not Help: A Pre-Specified Evaluation of NLI-Guided Specialist Prompts for LLM Judges of RAG Faithfulness"
+  authors:
+    - family-names: Pandey
+      given-names: Madan
+      affiliation: Independent Researcher
+      orcid: "https://orcid.org/0009-0000-2024-9119"
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.24634163
+references:
+  - type: conference-paper
+    title: "MEMERAG: A Multilingual End-to-End Meta-Evaluation Benchmark for Retrieval Augmented Generation"
+    authors:
+      - family-names: Cruz Blandón
+        given-names: María Andrea
+      - family-names: Talur
+        given-names: Jayasimha
+      - family-names: Charron
+        given-names: Bruno
+      - family-names: Liu
+        given-names: Dong
+      - family-names: Mansour
+        given-names: Saab
+      - family-names: Federico
+        given-names: Marcello
+    collection-title: "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+    publisher:
+      name: Association for Computational Linguistics
+    year: 2025
+    start: 22577
+    end: 22595
+    doi: 10.18653/v1/2025.acl-long.1101
